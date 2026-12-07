@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,7 +33,12 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add docs/data/jobs.json docs/data/market.json
-          git diff --cached --quiet || (git commit -m 'data: refresh monitored jobs' && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: refresh monitored jobs'
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
@@ -55,6 +63,8 @@ jobs:
                           return r.read().decode()
                   assert 'Career Radar' in get('')
                   assert 'function render' in get('app.js')
+                  assert 'source-filter' in get('')
+                  assert 'outlook-chart' in get('market.js')
                   data = json.loads(get('data/jobs.json'))
                   assert data['last_success'] and any(s['status']=='ok' for s in data['sources'])
                   assert all(j['url'].startswith('https://') for j in data['jobs'])
