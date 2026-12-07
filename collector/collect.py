@@ -6,12 +6,28 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'docs/data/jobs.json'
 ROLES=['Data Engineer','Analytics Engineer','Database Developer','SQL Developer','PostgreSQL Developer','ETL Developer','Data Quality Engineer','Data Analyst','AI Engineer','Generative AI Engineer','AI Evaluation Engineer','AI Quality Analyst','AI Business Analyst','AI Implementation Specialist','AI Solutions Consultant']
 ALIASES={'Data Engineer':['data engineering','big data engineer'],'AI Engineer':['machine learning engineer','ml engineer','applied ai engineer'],'Generative AI Engineer':['genai engineer','llm engineer'],'AI Evaluation Engineer':['ai evaluator','llm evaluation engineer'],'Database Developer':['database engineer'],'PostgreSQL Developer':['postgres developer'],'ETL Developer':['etl engineer'],'AI Solutions Consultant':['ai solutions architect'],'Data Quality Engineer':['data quality analyst']}
+ALIASES.update({
+'Data Engineer': ['data engineering','big data engineer','data platform engineer','cloud data engineer','data pipeline engineer','data infrastructure engineer','ingénieur de données'],
+'Analytics Engineer':['analytics engineering','dbt developer','dbt engineer','data analytics engineer'],
+'Database Developer':['database engineer','database programmer','database development'],
+'SQL Developer':['t-sql developer','pl/sql developer','sql programmer'],
+'PostgreSQL Developer':['postgres developer','postgresql engineer','postgres engineer'],
+'ETL Developer':['etl engineer','elt developer','data integration developer','data integration engineer'],
+'Data Quality Engineer':['data quality analyst','data validation engineer','data testing engineer','data quality specialist'],
+'Data Analyst':['business intelligence analyst','bi analyst','reporting analyst','analyste de données'],
+'AI Engineer':['machine learning engineer','ml engineer','applied ai engineer','ai software engineer','artificial intelligence engineer','machine learning developer','ai developer','applied machine learning engineer'],
+'Generative AI Engineer':['genai engineer','llm engineer','generative ai developer','gen ai engineer','rag engineer','llm application engineer'],
+'AI Evaluation Engineer':['ai evaluator','llm evaluation engineer','model evaluation engineer','ai evaluation specialist','llm evaluator','ai trainer','ai rater'],
+'AI Quality Analyst':['ai quality assurance analyst','ai qa analyst','ai qa engineer','llm quality analyst','ai testing engineer','ai quality engineer'],
+'AI Business Analyst':['artificial intelligence business analyst','business analyst ai','genai business analyst'],
+'AI Implementation Specialist':['ai implementation consultant','ai deployment specialist','ai integration specialist','ai adoption specialist','ai implementation engineer'],
+'AI Solutions Consultant':['ai solutions architect','ai solution consultant','ai consultant','ai solutions engineer','genai solutions architect']})
 GTA=r'toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north york|richmond hill|etobicoke|burlington|milton|pickering|ajax|oshawa'
 CAN=r'\b(?:canada|canadian|ontario|quebec|québec|british columbia|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|vancouver|burnaby|calgary|edmonton|montreal|montréal|ottawa|waterloo|kitchener|winnipeg|halifax|victoria|'+GTA+r')\b'
 SKILLS=['Python','SQL','PostgreSQL','Spark','Snowflake','Databricks','dbt','Airflow','AWS','Azure','GCP','Power BI','Tableau','ETL','RAG','LangChain','PyTorch','TensorFlow','LLM','Docker','Kubernetes','Excel']
 def role(title):
- for r in sorted(ROLES,key=len,reverse=True):
-  if any(re.search(r'\b'+re.escape(a)+r'\b',title,re.I) for a in [r]+ALIASES.get(r,[])):return r
+ matches=[(len(a),r) for r in ROLES for a in [r]+ALIASES.get(r,[]) if re.search(r'\b'+re.escape(a)+r'\b',title,re.I)]
+ if matches:return max(matches)[1]
 def canadian(loc):return bool(re.search(CAN,loc,re.I))
 def clean(s):return re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(s or ''))).strip()
 def fetch(url):
@@ -21,18 +37,28 @@ def board(src):
  try:
   if typ=='greenhouse': entries=fetch('https://boards-api.greenhouse.io/v1/boards/'+slug+'/jobs?content=true')['jobs']
   elif typ=='ashby': entries=fetch('https://api.ashbyhq.com/posting-api/job-board/'+slug)['jobs']
+  elif typ=='jobicy': entries=fetch('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada')['jobs']
+  elif typ=='smartrecruiters':
+   entries=[]
+   for offset in range(0,1000,100):
+    page=fetch('https://api.smartrecruiters.com/v1/companies/'+slug+'/postings?limit=100&offset='+str(offset))
+    entries.extend(page['content'])
+    if len(entries)>=page['totalFound'] or not page['content']:break
   else: entries=fetch('https://api.lever.co/v0/postings/'+slug+'?mode=json&limit=300')
   jobs=[]
   for j in entries:
    if typ=='greenhouse':title=j['title'];loc=(j.get('location') or {}).get('name','');url=j.get('absolute_url');desc=j.get('content');posted=None
    elif typ=='ashby':title=j['title'];loc=j.get('location','');url=j.get('jobUrl');desc=j.get('descriptionPlain');posted=j.get('publishedAt')
+   elif typ=='jobicy':title=j['jobTitle'];loc=j.get('jobGeo','');url=j.get('url');desc=j.get('jobDescription');posted=j.get('pubDate');company=j.get('companyName','Unknown')
+   elif typ=='smartrecruiters':
+    title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url='https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
    else:title=j['text'];loc='; '.join((j.get('categories') or {}).get('allLocations') or [(j.get('categories') or {}).get('location','')]);url=j.get('hostedUrl');desc=j.get('descriptionPlain');posted=datetime.fromtimestamp(j['createdAt']/1000,timezone.utc).isoformat() if j.get('createdAt') else None
    r=role(title)
    if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
-   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),remote='remote' in loc.lower() or bool(j.get('isRemote'))))
-  return jobs,dict(company=company,board=typ+':'+slug,status='ok',matches=len(jobs))
- except Exception as e:return [],dict(company=company,board=typ+':'+slug,status='error',error=str(e)[:180])
+   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),remote=typ=='jobicy' or 'remote' in loc.lower() or bool(j.get('isRemote'))))
+  return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
+ except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
 def main():
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
@@ -45,8 +71,8 @@ def main():
   for j in jobs:
    j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True);found[j['id']]=j
  for k,j in old.items():
-  if k not in found and datetime.fromisoformat(j['first_seen'])>now-timedelta(days=120):
-   if j.get('board') in good:j['active']=False
+  if k not in found and datetime.fromisoformat(j['first_seen'])>now-timedelta(days=400):
+   if j.get('board') in good and not j.get('board','').startswith('jobicy:'):j['active']=False
    found[k]=j
  OUT.parent.mkdir(parents=True,exist_ok=True)
  OUT.write_text(json.dumps(dict(updated_at=stamp,last_success=stamp if good else previous.get('last_success'),sources=health,jobs=list(found.values())),ensure_ascii=False))
