@@ -23,12 +23,13 @@ ALIASES.update({
 'AI Implementation Specialist':['ai implementation consultant','ai deployment specialist','ai integration specialist','ai adoption specialist','ai implementation engineer'],
 'AI Solutions Consultant':['ai solutions architect','ai solution consultant','ai consultant','ai solutions engineer','genai solutions architect']})
 GTA=r'toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north york|richmond hill|etobicoke|burlington|milton|pickering|ajax|oshawa'
+ONTARIO=r'\b(?:ontario|toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north york|richmond hill|etobicoke|burlington|milton|pickering|ajax|oshawa|ottawa|waterloo|kitchener|cambridge|hamilton|guelph|kingston|barrie|windsor|sudbury|thunder bay|st\.? catharines|niagara falls|peterborough|sarnia|brantford|north bay|sault ste\.? marie|orillia|belleville|cornwall|woodstock|chatham|stratford|timmins|newmarket|aurora|whitby|clarington|caledon|halton hills|orangeville|owen sound|brockville|kenora)\b|(?:,\s*ON\b)|(?:london\s*[,–-]\s*(?:on|ontario))'
 CAN=r'\b(?:canada|canadian|ontario|quebec|québec|british columbia|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|vancouver|burnaby|calgary|edmonton|montreal|montréal|ottawa|waterloo|kitchener|winnipeg|halifax|victoria|'+GTA+r')\b'
 SKILLS=['Python','SQL','PostgreSQL','Spark','Snowflake','Databricks','dbt','Airflow','AWS','Azure','GCP','Power BI','Tableau','ETL','RAG','LangChain','PyTorch','TensorFlow','LLM','Docker','Kubernetes','Excel']
 def role(title):
  matches=[(len(a),r) for r in ROLES for a in [r]+ALIASES.get(r,[]) if re.search(r'\b'+re.escape(a)+r'\b',title,re.I)]
  if matches:return max(matches)[1]
-def canadian(loc):return bool(re.search(CAN,loc,re.I))
+def canadian(loc):return bool(re.search(CAN,loc,re.I) or re.search(ONTARIO,loc,re.I))
 def clean(s):return re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(s or ''))).strip()
 def fetch(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CanadaCareerRadar/1.0','Accept':'application/json'}),timeout=20) as r:return json.load(r)
@@ -56,7 +57,7 @@ def board(src):
    r=role(title)
    if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
-   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),remote=typ=='jobicy' or 'remote' in loc.lower() or bool(j.get('isRemote'))))
+   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ=='jobicy' or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
 def main():
