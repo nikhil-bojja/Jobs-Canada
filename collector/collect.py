@@ -60,12 +60,26 @@ def board(src):
    jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ=='jobicy' or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
+def search_discoveries():
+ path=ROOT/'collector/search_discoveries.json'
+ jobs=[]
+ today=datetime.now(timezone.utc).date()
+ if not path.exists():return jobs,dict(company='Web search',board='web:manual',status='ok',matches=0)
+ for title,company,loc,url,deadline,*override in json.loads(path.read_text()):
+  if deadline and today>datetime.fromisoformat(deadline).date():continue
+  if not deadline and today>datetime(2026,12,21).date():continue
+  r=override[0] if override else role(title)
+  if not r:continue
+  key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
+  jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source='web search',board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=False,deadline=deadline))
+ return jobs,dict(company='Web search (snapshot Dec 7)',board='web:manual',status='ok',matches=len(jobs))
 def main():
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
  previous=json.loads(OUT.read_text()) if OUT.exists() else {'jobs':[]}
  old={j['id']:j for j in previous['jobs']}
  with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(board,sources))
+ results.append(search_discoveries())
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}
  found={}
  for jobs,_ in results:
