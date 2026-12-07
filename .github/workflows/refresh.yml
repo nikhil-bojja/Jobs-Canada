@@ -41,3 +41,25 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify public website and job feed
+        run: |
+          python - <<'PY'
+          import json, time, urllib.request
+          base = 'https://nikhil-bojja.github.io/Jobs-Canada/'
+          for attempt in range(12):
+              try:
+                  def get(path):
+                      with urllib.request.urlopen(base+path, timeout=15) as r:
+                          return r.read().decode()
+                  assert 'Career Radar' in get('')
+                  assert 'function render' in get('app.js')
+                  data = json.loads(get('data/jobs.json'))
+                  assert data['last_success'] and any(s['status']=='ok' for s in data['sources'])
+                  assert all(j['url'].startswith('https://') for j in data['jobs'])
+                  print('Public HTML, JavaScript and job feed verified:', len(data['jobs']), 'jobs')
+                  break
+              except Exception as e:
+                  print(e)
+                  if attempt == 11: raise
+                  time.sleep(10)
+          PY
