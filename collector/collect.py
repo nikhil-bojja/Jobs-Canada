@@ -39,6 +39,8 @@ def board(src):
   if typ=='greenhouse': entries=fetch('https://boards-api.greenhouse.io/v1/boards/'+slug+'/jobs?content=true')['jobs']
   elif typ=='ashby': entries=fetch('https://api.ashbyhq.com/posting-api/job-board/'+slug)['jobs']
   elif typ=='jobicy': entries=fetch('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada')['jobs']
+  elif typ=='arbeitnow': entries=fetch('https://www.arbeitnow.com/api/job-board-api')['data']
+  elif typ=='remoteok': entries=[j for j in fetch('https://remoteok.com/api') if j.get('position')]
   elif typ=='smartrecruiters':
    entries=[]
    for offset in range(0,1000,100):
@@ -51,13 +53,15 @@ def board(src):
    if typ=='greenhouse':title=j['title'];loc=(j.get('location') or {}).get('name','');url=j.get('absolute_url');desc=j.get('content');posted=None
    elif typ=='ashby':title=j['title'];loc=j.get('location','');url=j.get('jobUrl');desc=j.get('descriptionPlain');posted=j.get('publishedAt')
    elif typ=='jobicy':title=j['jobTitle'];loc=j.get('jobGeo','');url=j.get('url');desc=j.get('jobDescription');posted=j.get('pubDate');company=j.get('companyName','Unknown')
+   elif typ=='arbeitnow':title=j['title'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company_name','Unknown');posted=datetime.fromtimestamp(j['created_at'],timezone.utc).isoformat() if j.get('created_at') else None
+   elif typ=='remoteok':title=j['position'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company','Unknown');posted=j.get('date')
    elif typ=='smartrecruiters':
     title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url='https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
    else:title=j['text'];loc='; '.join((j.get('categories') or {}).get('allLocations') or [(j.get('categories') or {}).get('location','')]);url=j.get('hostedUrl');desc=j.get('descriptionPlain');posted=datetime.fromtimestamp(j['createdAt']/1000,timezone.utc).isoformat() if j.get('createdAt') else None
    r=role(title)
    if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
-   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ=='jobicy' or 'remote' in loc.lower() or bool(j.get('isRemote'))))
+   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
 def search_discoveries():
@@ -87,7 +91,7 @@ def main():
    j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True);found[j['id']]=j
  for k,j in old.items():
   if k not in found and datetime.fromisoformat(j['first_seen'])>now-timedelta(days=400):
-   if j.get('board') in good and not j.get('board','').startswith('jobicy:'):j['active']=False
+   if j.get('board') in good and not j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:')):j['active']=False
    found[k]=j
  OUT.parent.mkdir(parents=True,exist_ok=True)
  OUT.write_text(json.dumps(dict(updated_at=stamp,last_success=stamp if good else previous.get('last_success'),sources=health,jobs=list(found.values())),ensure_ascii=False))
