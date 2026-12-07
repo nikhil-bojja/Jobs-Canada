@@ -7,7 +7,26 @@ function recent(j,n){return Date.now()-Date.parse(j.first_seen)<n*86400000}
 function group(rows,fn){let m={};for(let j of rows)for(let x of fn(j))m[x]=(m[x]||0)+1;return Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,10)}
 function bars(id,rows){let e=$(id);e.replaceChildren();if(!rows.length)e.append(el('p','No data yet'));for(let [name,n] of rows){e.append(el('p',name+' · '+n));let b=el('div','','bar');b.style.width=(100*n/rows[0][1])+'%';e.append(b)}}
 const majorBoards=['LinkedIn','Indeed','Job Bank','Glassdoor','Jobillico','Eluta','ZipRecruiter','Monster','Talent.com','Wellfound','Workopolis'];
-function hasSource(j,s){return j.source===s||(j.also_seen_on||[]).includes(s)||Boolean(j.source_links?.[s])}
+function hasSource(j,s){return [j.source,...(j.also_seen_on||[]),...Object.keys(j.source_links||{})].some(x=>String(x).toLowerCase()===String(s).toLowerCase())}
+const overviewBoards=['LinkedIn','Indeed','Jobillico','Eluta','Himalayas','Job Bank','Glassdoor','Monster','ZipRecruiter','Talent.com','Wellfound','Workopolis'];
+function isOntario(j){return typeof j.ontario==='boolean'?j.ontario:/\b(?:ontario|toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north york|richmond hill|etobicoke|burlington|milton|pickering|ajax|oshawa|ottawa|waterloo|kitchener|cambridge|hamilton|guelph|kingston|barrie|windsor|sudbury|thunder bay|niagara falls|peterborough|sarnia|brantford|north bay|orillia|belleville|cornwall|woodstock|chatham|stratford|timmins|newmarket|aurora|whitby|clarington)\b|,\s*ON\b/i.test(j.location)}
+function overview(){
+ if(!$('canada-total'))return;
+ const all=data.jobs.filter(j=>j.active), ont=all.filter(isOntario);
+ $('canada-total').textContent=all.length.toLocaleString('en-CA');
+ $('ontario-total').textContent=ont.length.toLocaleString('en-CA');
+ $('overview-updated').textContent=data.updated_at?'Collected '+new Date(data.updated_at).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET · Counts are collected vacancies, not the entire labour market.':'No collection timestamp available.';
+ const root=$('provider-overview');root.replaceChildren();
+ const counts=overviewBoards.map(s=>({s,n:all.filter(j=>hasSource(j,s)||hasSource(j,s.toLowerCase())).length})).sort((a,b)=>b.n-a.n);
+ const max=Math.max(1,...counts.map(x=>x.n));
+ for(const {s,n} of counts){
+  const row=el('button','','source-overview-row');row.type='button';
+  const top=el('span','','source-overview-label');top.append(el('span',s),el('strong',n.toLocaleString('en-CA')+' jobs'));
+  const track=el('span','','source-overview-track'),bar=el('span','','source-overview-bar');bar.style.width=(100*n/max)+'%';track.append(bar);row.append(top,track);
+  row.onclick=()=>{$('region').value='all';$('source-filter').value=s==='Himalayas'?'himalayas':s;$('role').value='';$('query').value='';$('tracking').value='';render();$('jobs-section').scrollIntoView({behavior:'smooth',block:'start'})};
+  root.append(row)
+ }
+}
 function drawProviders(active){
  const root=$('provider-tabs');if(!root)return;root.replaceChildren();
  const selected=$('source-filter').value;
@@ -20,5 +39,5 @@ function render(){let reg=$('region').value,days=+$('period').value,query=$('que
 for(let r of roles)$('role').append(new Option(r,r));for(let id of ['region','period','query','role','tracking'])$(id).oninput=render;
 $('csv').onclick=()=>{let quote=x=>{let s=String(x??'');if(/^[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};let lines=[['Title','Company','Location','Role','First seen','URL','Status'],...visible.map(j=>[j.title,j.company,j.location,j.role,j.first_seen,j.url,status(j)])].map(row=>row.map(quote).join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines],{type:'text/csv'}));a.download='career-radar.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 for(let [name,url] of [['LinkedIn','https://www.linkedin.com/jobs/search/?keywords=data%20engineer%20OR%20AI%20engineer&location=Ontario%2C%20Canada'],['Indeed','https://ca.indeed.com/jobs?q=data+engineer+OR+AI+engineer&l=Ontario'],['Job Bank','https://www.jobbank.gc.ca/jobsearch/'],['Glassdoor','https://www.glassdoor.ca/Job/index.htm'],['Eluta','https://www.eluta.ca/'],['Jobillico','https://www.jobillico.com/'],['Wellfound','https://wellfound.com/jobs'],['Workopolis','https://www.workopolis.com/']]){let a=el('a',name,'tag');a.href=url;a.target='_blank';a.rel='noopener';$('portals').append(a)}
-function refreshJobs(){const b=$('refresh-jobs');if(b)b.disabled=true;return fetch('data/jobs.json?refresh='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;const sf=$('source-filter');if(sf){const selected=sf.value;sf.replaceChildren(new Option('All job sources',''));for(const source of [...new Set([...majorBoards,...d.jobs.flatMap(j=>[j.source,...(j.also_seen_on||[]),...Object.keys(j.source_links||{})])])].filter(Boolean).sort())sf.append(new Option(source,source));sf.value=selected;sf.onchange=render;}let good=d.sources.filter(s=>s.status==='ok').length;$('status').textContent='Last successful refresh: '+(d.last_success?new Date(d.last_success).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET':'Not yet collected')+' · '+good+'/'+d.sources.length+' sources successful';$('health').replaceChildren();for(let s of d.sources)$('health').append(el('p',s.company+' · '+s.status+(s.status==='ok'?' · '+s.matches+' matches':' · '+s.error)));render()}).catch(e=>{$('status').textContent='Refresh failed: '+e.message;render()}).finally(()=>{if(b)b.disabled=false});}
+function refreshJobs(){const b=$('refresh-jobs');if(b)b.disabled=true;return fetch('data/jobs.json?refresh='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{data=d;overview();const sf=$('source-filter');if(sf){const selected=sf.value;sf.replaceChildren(new Option('All job sources',''));for(const source of [...new Set([...majorBoards,...d.jobs.flatMap(j=>[j.source,...(j.also_seen_on||[]),...Object.keys(j.source_links||{})])])].filter(Boolean).sort())sf.append(new Option(source,source));sf.value=selected;sf.onchange=render;}let good=d.sources.filter(s=>s.status==='ok').length;$('status').textContent='Last successful refresh: '+(d.last_success?new Date(d.last_success).toLocaleString('en-CA',{timeZone:'America/Toronto'})+' ET':'Not yet collected')+' · '+good+'/'+d.sources.length+' sources successful';$('health').replaceChildren();for(let s of d.sources)$('health').append(el('p',s.company+' · '+s.status+(s.status==='ok'?' · '+s.matches+' matches':' · '+s.error)));render()}).catch(e=>{$('status').textContent='Refresh failed: '+e.message;render()}).finally(()=>{if(b)b.disabled=false});}
 const refreshButton=$('refresh-jobs');if(refreshButton)refreshButton.onclick=refreshJobs;refreshJobs();setInterval(refreshJobs,180000);
