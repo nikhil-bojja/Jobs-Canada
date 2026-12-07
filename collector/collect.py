@@ -90,7 +90,7 @@ def search_discoveries(old=None):
   except (ValueError,TypeError):continue
   if today>discovered_date+timedelta(days=14):continue
   host=urllib.parse.urlparse(url).hostname or 'unknown'
-  provider='LinkedIn' if host.endswith('linkedin.com') else 'Indeed' if host.endswith('indeed.com') else 'Job Bank' if host.endswith('jobbank.gc.ca') else host
+  provider='LinkedIn' if host.endswith('linkedin.com') else 'Indeed' if host.endswith('indeed.com') else 'Job Bank' if host.endswith('jobbank.gc.ca') else 'Jobillico' if host.endswith('jobillico.com') else 'Eluta' if host.endswith('eluta.ca') else 'Glassdoor' if host.endswith('glassdoor.ca') or host.endswith('glassdoor.com') else host
   if not url.startswith('https://') or not canadian(loc):continue
   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=provider,board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote='remote' in loc.lower(),deadline=deadline,verification='Indexed web discovery; confirm open on source',discovered_at=discovered_date.isoformat()))
  return jobs,dict(company='Web search discoveries',board='web:manual',status='ok',matches=len(jobs))
@@ -106,9 +106,11 @@ def main():
  for jobs,_ in results:
   for j in jobs:
    j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True)
+   j['source_links']={j['source']:j['url']}
    if j['id'] not in found:found[j['id']]=j
    else:
     existing=found[j['id']]
+    existing['source_links'].update(j['source_links'])
     existing['skills']=sorted(set(existing['skills']+j['skills']))
     existing['also_seen_on']=sorted(set(existing.get('also_seen_on',[])+[j['source']]))
  for k,j in old.items():
