@@ -1,4 +1,4 @@
-import json,re,html,hashlib,urllib.request
+import json,re,html,hashlib,urllib.request,urllib.parse
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from concurrent.futures import ThreadPoolExecutor
@@ -39,6 +39,11 @@ def board(src):
   if typ=='greenhouse': entries=fetch('https://boards-api.greenhouse.io/v1/boards/'+slug+'/jobs?content=true')['jobs']
   elif typ=='ashby': entries=fetch('https://api.ashbyhq.com/posting-api/job-board/'+slug)['jobs']
   elif typ=='jobicy': entries=fetch('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada')['jobs']
+  elif typ=='himalayas':
+   entries=[]
+   for target in ROLES:
+    query=urllib.parse.urlencode({'q':target,'country':'CA','exclude_worldwide':'true','sort':'recent'})
+    entries.extend(fetch('https://himalayas.app/jobs/api/search?'+query)['jobs'])
   elif typ=='arbeitnow': entries=fetch('https://www.arbeitnow.com/api/job-board-api')['data']
   elif typ=='remoteok': entries=[j for j in fetch('https://remoteok.com/api') if j.get('position')]
   elif typ=='smartrecruiters':
@@ -53,6 +58,11 @@ def board(src):
    if typ=='greenhouse':title=j['title'];loc=(j.get('location') or {}).get('name','');url=j.get('absolute_url');desc=j.get('content');posted=None
    elif typ=='ashby':title=j['title'];loc=j.get('location','');url=j.get('jobUrl');desc=j.get('descriptionPlain');posted=j.get('publishedAt')
    elif typ=='jobicy':title=j['jobTitle'];loc=j.get('jobGeo','');url=j.get('url');desc=j.get('jobDescription');posted=j.get('pubDate');company=j.get('companyName','Unknown')
+   elif typ=='himalayas':
+    title=j['title'];countries=j.get('locationRestrictions') or []
+    if not any(str(x).lower() in ('canada','ca') for x in countries):continue
+    if j.get('expiryDate') and datetime.fromtimestamp(j['expiryDate'],timezone.utc)<=datetime.now(timezone.utc):continue
+    loc='Remote — Canada';url=j.get('applicationLink') or j.get('guid');desc=j.get('description');company=j.get('companyName','Unknown');posted=None
    elif typ=='arbeitnow':title=j['title'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company_name','Unknown');posted=datetime.fromtimestamp(j['created_at'],timezone.utc).isoformat() if j.get('created_at') else None
    elif typ=='remoteok':title=j['position'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company','Unknown');posted=j.get('date')
    elif typ=='smartrecruiters':
@@ -61,37 +71,51 @@ def board(src):
    r=role(title)
    if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
-   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
+   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok','himalayas') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
-def search_discoveries():
+def search_discoveries(old=None):
+ old=old or {}
  path=ROOT/'collector/search_discoveries.json'
  jobs=[]
  today=datetime.now(timezone.utc).date()
  if not path.exists():return jobs,dict(company='Web search',board='web:manual',status='ok',matches=0)
  for title,company,loc,url,deadline,*override in json.loads(path.read_text()):
   if deadline and today>datetime.fromisoformat(deadline).date():continue
-  if not deadline and today>datetime(2026,12,21).date():continue
-  r=override[0] if override else role(title)
+  r=(override[0] if override and override[0] else role(title))
   if not r:continue
   key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
-  jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source='web search',board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=False,deadline=deadline))
- return jobs,dict(company='Web search (snapshot Dec 7)',board='web:manual',status='ok',matches=len(jobs))
+  discovered=override[1] if len(override)>1 and override[1] else old.get(key,{}).get('first_seen','2026-12-07')
+  try: discovered_date=datetime.fromisoformat(discovered).date()
+  except (ValueError,TypeError):continue
+  if today>discovered_date+timedelta(days=14):continue
+  host=urllib.parse.urlparse(url).hostname or 'unknown'
+  provider='LinkedIn' if host.endswith('linkedin.com') else 'Indeed' if host.endswith('indeed.com') else 'Job Bank' if host.endswith('jobbank.gc.ca') else host
+  if not url.startswith('https://') or not canadian(loc):continue
+  jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=provider,board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote='remote' in loc.lower(),deadline=deadline,verification='Indexed web discovery; confirm open on source',discovered_at=discovered_date.isoformat()))
+ return jobs,dict(company='Web search discoveries',board='web:manual',status='ok',matches=len(jobs))
 def main():
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
  previous=json.loads(OUT.read_text()) if OUT.exists() else {'jobs':[]}
  old={j['id']:j for j in previous['jobs']}
  with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(board,sources))
- results.append(search_discoveries())
+ results.append(search_discoveries(old))
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}
  found={}
  for jobs,_ in results:
   for j in jobs:
-   j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True);found[j['id']]=j
+   j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True)
+   if j['id'] not in found:found[j['id']]=j
+   else:
+    existing=found[j['id']]
+    existing['skills']=sorted(set(existing['skills']+j['skills']))
+    existing['also_seen_on']=sorted(set(existing.get('also_seen_on',[])+[j['source']]))
  for k,j in old.items():
   if k not in found and datetime.fromisoformat(j['first_seen'])>now-timedelta(days=400):
-   if j.get('board') in good and not j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:')):j['active']=False
+   if j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:','himalayas:')):
+    if datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=3):j['active']=False
+   elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
    found[k]=j
  OUT.parent.mkdir(parents=True,exist_ok=True)
  OUT.write_text(json.dumps(dict(updated_at=stamp,last_success=stamp if good else previous.get('last_success'),sources=health,jobs=list(found.values())),ensure_ascii=False))
