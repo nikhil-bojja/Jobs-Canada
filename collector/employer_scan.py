@@ -74,7 +74,7 @@ def objects(node):
 def texts(value):
  if isinstance(value,str):return value
  if isinstance(value,list):return '; '.join(texts(v) for v in value)
- if isinstance(value,dict):return ', '.join(str(value[k]) for k in ('name','addressLocality','addressRegion','addressCountry') if k in value and isinstance(value[k],str))
+ if isinstance(value,dict):return ', '.join(filter(None,(texts(value[k]) for k in ('name','addressLocality','addressRegion','addressCountry') if k in value)))
  return ''
 def locations(j):
  loc=j.get('jobLocation') or []
@@ -151,8 +151,8 @@ def employer_scan(row,board,role,canadian,clean,GTA,ONTARIO,SKILLS):
     if target not in seen and len(queue)<12:queue.append((target,depth+1))
   if queue:errors.append('bounded page/time limit reached')
   # No structured jobs found is not a verified zero: JavaScript-only sites may hide listings.
-  status='partial' if jobs and errors else 'ok' if jobs else 'unparsed' if career_url else 'error'
-  message='; '.join(errors)[:180] or ('No supported job data exposed in inspected pages' if not jobs else '')
+  status='partial' if jobs else 'unparsed' if career_url else 'error'
+  message='; '.join(errors)[:180] or ('No supported job data exposed in inspected pages' if not jobs else 'Bounded public-page scan; not an exhaustive listing feed')
   return jobs,dict(company=name,board=key,status=status,matches=len(jobs),**({'error':message} if status!='ok' else {})),dict(row,career_url=career_url,status=status,matches=len(jobs),checked_at=datetime.now(timezone.utc).isoformat(),note=message)
  except Exception as e:return [],dict(company=name,board=key,status='error',error=str(e)[:180]),dict(row,status='error',checked_at=datetime.now(timezone.utc).isoformat())
 def scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS):
@@ -164,8 +164,10 @@ def scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS):
   rows.append(dict(r,**{k:v for k,v in p.items() if k not in ('company','url','origin','priority')}))
  # Rotate least recently checked first; prioritize explicitly researched URLs at equal age.
  rows.sort(key=lambda r:(r.get('checked_at',''),not r.get('priority',False),r['company'].casefold()))
- batch=rows[:120]
- with ThreadPoolExecutor(max_workers=20) as pool:
+ core={'rbc','td','bmo','scotiabank','cibc','manulife','canada life','intact','bell','telus','rogers','cgi','accenture','amazon','microsoft','google','ibm','deloitte','ey','kpmg','pwc','cognizant','shopify','national bank','sun life','desjardins','thomson reuters','loblaw','canadian tire','walmart canada'}
+ core_rows=[r for r in rows if r['company'].casefold() in core]
+ batch=core_rows+[r for r in rows if r['company'].casefold() not in core][:200]
+ with ThreadPoolExecutor(max_workers=24) as pool:
   results=list(pool.map(lambda r:employer_scan(r,board,role,canadian,clean,GTA,ONTARIO,SKILLS),batch))
  updates={r['company'].casefold():r for _,_,r in results}
  rows=[updates.get(r['company'].casefold(),r) for r in rows]
