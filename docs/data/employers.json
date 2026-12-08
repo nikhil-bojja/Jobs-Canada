@@ -1,0 +1,5882 @@
+{
+  "updated_at": "2026-12-08T01:36:02.962137+00:00",
+  "candidate_count": 880,
+  "checked_count": 120,
+  "career_pages_found": 79,
+  "working_sources": 7,
+  "employers": [
+    {
+      "company": "1Password",
+      "url": "https://1password.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/1password",
+      "status": "ok",
+      "matches": 2,
+      "checked_at": "2026-12-08T01:35:02.443569+00:00"
+    },
+    {
+      "company": "3M",
+      "url": "https://www.3mcanada.ca/3M/en_CA/careers-ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:58.275388+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "7shifts",
+      "url": "https://www.7shifts.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.7shifts.com/careers/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:59.738597+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "ABB",
+      "url": "https://careers.abb/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.abb/us/en/equal-employment-opportunity-and-affirmative-action",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:03.763906+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "AbbVie",
+      "url": "https://careers.abbvie.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.abbvie.com/en/job/asset-strategy-leader-in-north-chicago-il-jid-25412",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:20.759897+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "AbCellera",
+      "url": "https://www.abcellera.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.abcellera.com/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:58.877293+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Absorb Software",
+      "url": "https://www.absorblms.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.absorbai.com/company/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:01.707363+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Accenture",
+      "url": "https://www.accenture.com/ca-en/careers/jobsearch",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.accenture.com/ae-en/blogs/blogs-careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:10.481428+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Accor",
+      "url": "https://careers.accor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.accor.com/finance-accounting-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.803037+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Acquia",
+      "url": "https://www.acquia.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/acquia/jobs/8000008",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:14.841640+00:00"
+    },
+    {
+      "company": "Ada",
+      "url": "https://www.ada.cx/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:58.882971+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Adidas",
+      "url": "https://careers.adidas-group.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:05.505930+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Adobe",
+      "url": "https://careers.adobe.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.adobe.com/us/en/c/sales-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:18.249726+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "AECOM",
+      "url": "https://aecom.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://aecom.com/careers/military-path/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:08.905953+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Aecon",
+      "url": "https://jobs.aecon.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.aecon.com/go/View-All-Aecon-Jobs/2609917/600/?q=&sortColumn=referencedate&sortDirection=desc",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:10.922707+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Affirm",
+      "url": "https://www.affirm.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.affirm.com/fr-ca/carrieres",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:07.031633+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "AGCO",
+      "url": "https://careers.agcocorp.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.agcocorp.com/job/Breganze-Manager%2C-EHS/1428968900/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:11.092327+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Agnico Eagle",
+      "url": "https://www.agnicoeagle.com/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:58.379722+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Agropur",
+      "url": "https://www.agropur.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.agropur.com/en/join-our-team/jobs-by-location",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:10.003704+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Ahrefs",
+      "url": "https://ahrefs.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6235786004",
+      "status": "ok",
+      "matches": 1,
+      "checked_at": "2026-12-08T01:35:14.986695+00:00"
+    },
+    {
+      "company": "AIG",
+      "url": "https://www.aig.com/home/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.aig.com/home/careers/military-and-veterans",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:07.960056+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Air Canada",
+      "url": "https://careers.aircanada.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.aircanada.com/ca/en",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:02.483733+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.airbnb.com/positions/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:02.934939+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Airbus",
+      "url": "https://www.airbus.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.airbus.com/en/careers/life-at-airbus/reward-and-benefits",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:22.755274+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Akamai",
+      "url": "https://www.akamai.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:34:59.860795+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Alamos Gold",
+      "url": "https://www.alamosgold.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:00.662037+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "AlayaCare",
+      "url": "https://alayacare.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://alayacare.com/ca/open-positions/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:20.120629+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Alberta Health Services",
+      "url": "https://careers.albertahealthservices.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.albertahealthservices.ca/hot-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:13.857470+00:00",
+      "note": "HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; bounded page/time "
+    },
+    {
+      "company": "Alberta Investment Management Corporation",
+      "url": "https://www.aimco.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.aimco.ca/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:07.993032+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Alectra",
+      "url": "https://alectrautilities.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:03.979546+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Alida",
+      "url": "https://www.alida.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.alida.com/explorecareers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:06.169189+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Alithya",
+      "url": "https://www.alithya.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:04.056616+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Allstate Canada",
+      "url": "https://www.allstate.ca/webpages/about/careers.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.allstate.ca/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:08.107214+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Alstom",
+      "url": "https://jobsearch.alstom.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobsearch.alstom.com/job/Barcelona-Train-Control-Engineer-B/1436010633/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:19.997406+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "AltaGas",
+      "url": "https://www.altagas.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.altagas.ca/sites/default/files/inline-files/Employee-Job%20Applicant%20Privacy%20Notice%20FINAL%20%282021-09-29%29.pdf",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:09.716269+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "AltaML",
+      "url": "https://altaml.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/altaml/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:09.335448+00:00"
+    },
+    {
+      "company": "Alteryx",
+      "url": "https://www.alteryx.com/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.alteryx.com/fr/about-us/leadership",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:30.796891+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Altus Group",
+      "url": "https://www.altusgroup.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.altusgroup.com/global/en",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:15.124650+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "AMA",
+      "url": "https://ama.ab.ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:08.895286+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Amadeus",
+      "url": "https://amadeus.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://amadeus.com/en/careers/overview",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.676085+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Amazon",
+      "url": "https://www.amazon.jobs/en/search?country=CAN",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://atoz.amazon/en-us/jobs/job-categories#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fjob-categories",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:18.733184+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "AMD",
+      "url": "https://careers.amd.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:09.587449+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Amdocs",
+      "url": "https://jobs.amdocs.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:09.780009+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "American Express",
+      "url": "https://www.americanexpress.com/en-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.americanexpress.com/en-us/careers/about-teamamex/?intlink=us-amex-career-en-us-home-aboutteamamex",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.195075+00:00",
+      "note": "robots.txt blocks automated reading; robots.txt blocks automated reading; bounded page/time limit reached"
+    },
+    {
+      "company": "Amgen",
+      "url": "https://careers.amgen.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.amgen.com/en/category/regulatory-jobs/87/8643152/1",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.049560+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Amii",
+      "url": "https://www.amii.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:11.061146+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Amplitude",
+      "url": "https://amplitude.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/amplitude",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:13.341273+00:00"
+    },
+    {
+      "company": "Anthropic",
+      "url": "https://www.anthropic.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/anthropic/jobs/4017331008",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:24.873635+00:00"
+    },
+    {
+      "company": "Aon",
+      "url": "https://jobs.aon.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:11.372618+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Apex Systems",
+      "url": "https://www.apexsystems.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.apexsystems.com/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:23.433135+00:00",
+      "note": "HTTP Error 403: Forbidden; bounded page/time limit reached"
+    },
+    {
+      "company": "Apotex",
+      "url": "https://careers.apotex.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.apotex.com/job/Mexico-City-Regulatory-Affairs-Leader-MEX-03900/605872217/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.929312+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Appen",
+      "url": "https://appen.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:11.747271+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:11.926699+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Applied Systems",
+      "url": "https://www1.appliedsystems.com/en-us/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:13.752351+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "ApplyBoard",
+      "url": "https://www.applyboard.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:13.809596+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Arcadis",
+      "url": "https://careers.arcadis.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.arcadis.com/locations/uk/early-careers/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:24.946305+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Arista Networks",
+      "url": "https://www.arista.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:13.969922+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Aritzia",
+      "url": "https://www.aritzia.com/en/aritzia/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:14.029088+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Asana",
+      "url": "https://asana.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://asana.com/jobs/engineering",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:38.753837+00:00",
+      "note": "robots.txt blocks automated reading; bounded page/time limit reached"
+    },
+    {
+      "company": "AstraZeneca",
+      "url": "https://careers.astrazeneca.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.astrazeneca.com/early-talent",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:19.683002+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "ATB Financial",
+      "url": "https://www.atb.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.atb.com/company/careers/why-atb/benefits/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:24.723571+00:00",
+      "note": "robots.txt blocks automated reading; bounded page/time limit reached"
+    },
+    {
+      "company": "ATCO",
+      "url": "https://www.atco.com/en-ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:16.584194+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "AtkinsRéalis",
+      "url": "https://careers.atkinsrealis.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:15.433463+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Atlassian",
+      "url": "https://www.atlassian.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.atlassian.com/company/careers/details/25998",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:49.181725+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "ATS Corporation",
+      "url": "https://jobs.atsautomation.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.atsautomation.com/viewalljobs/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:20.985884+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Autodesk",
+      "url": "https://www.autodesk.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:18.442296+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "AutoTrader",
+      "url": "https://www.trader.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:18.830703+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Autotrader.ca",
+      "url": "https://www.trader.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:18.977297+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Avanade",
+      "url": "https://www.avanade.com/en/career",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:19.565110+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Aviva",
+      "url": "https://careers.aviva.co.uk/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:19.256936+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "Aviva Canada",
+      "url": "https://www.aviva.ca/en/about-aviva/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:20.629774+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Baker Hughes",
+      "url": "https://careers.bakerhughes.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bakerhughes.com/global/en/early-career-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:46.973271+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bankofcanada.ca/go/All-Job-Opportunities/2400817/?q=",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:32.048183+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Barrick",
+      "url": "https://www.barrick.com/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:20.331442+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "BASF",
+      "url": "https://www.basf.com/ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://basf.jobs/?addresses%2fcountry=Canada&locale=en_US",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:27.574830+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bausch Health",
+      "url": "https://careers.bauschhealth.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bauschhealth.com/search/?q=&locationsearch=&searchResultView=LIST",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:46.577025+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bayer",
+      "url": "https://www.bayer.com/en/career",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.372445+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "BBA",
+      "url": "https://www.bba.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.177887+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "BC Hydro",
+      "url": "https://www.bchydro.com/toolbar/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.bchydro.com/energy-in-bc/projects/north-coast-bc-electrification/jobs-opportunities.html",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:48.197448+00:00",
+      "note": "HTTP Error 500: Internal Server Error; bounded page/time limit reached"
+    },
+    {
+      "company": "BC Pension Corporation",
+      "url": "https://www.pensionsbc.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:22.069540+00:00",
+      "note": "HTTP Error 404: "
+    },
+    {
+      "company": "BC Public Service",
+      "url": "https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.556373+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "BCAA",
+      "url": "https://www.bcaa.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.411462+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "BCIT",
+      "url": "https://careers.bcit.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:21.874805+00:00",
+      "note": "robots.txt blocks automated reading"
+    },
+    {
+      "company": "BDC",
+      "url": "https://www.bdc.ca/en/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.bdc.ca/en/careers/company/employees",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:43.120077+00:00",
+      "note": "robots.txt blocks automated reading; bounded page/time limit reached"
+    },
+    {
+      "company": "Bell",
+      "url": "https://jobs.bell.ca/ca/en",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.bell.ca/ca/en/c/students-graduates-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:30.502409+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "BenchSci",
+      "url": "https://www.benchsci.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/benchsci",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:23.085676+00:00"
+    },
+    {
+      "company": "Benevity",
+      "url": "https://benevity.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://benevity.com/join-the-team",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:26.746592+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bentley Systems",
+      "url": "https://jobs.bentley.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:23.582699+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Best Buy Canada",
+      "url": "https://www.bestbuy.ca/en-ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:22.985023+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "BFL Canada",
+      "url": "https://www.bflcanada.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.bflcanada.ca/fr/responsabilite-liee-aux-pratiques-demploi/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:26.773335+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "BHP",
+      "url": "https://careers.bhp.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bhp.com/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:25.091469+00:00",
+      "note": "robots.txt blocks automated reading; robots.txt blocks automated reading; robots.txt blocks automated reading; robots.txt blocks automated reading"
+    },
+    {
+      "company": "BioVectra",
+      "url": "https://www.biovectra.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.agilent.com/the-one-agilent-way/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:27.682687+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bird Construction",
+      "url": "https://www.bird.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:25.643565+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "BlackBerry",
+      "url": "https://www.blackberry.com/us/en/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.blackberry.com/en/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:26.324446+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Blue Cross",
+      "url": "https://www.bluecross.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www2.mb.bluecross.ca/about-us/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:39.784966+00:00",
+      "note": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "company": "BMO",
+      "url": "https://jobs.bmo.com/ca/en",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.bmo.com/ca/en",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:26.491313+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Boeing",
+      "url": "https://jobs.boeing.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.boeing.com/bca",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:48.287151+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Bombardier",
+      "url": "https://jobs.bombardier.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.bombardier.com/?locale=en_US",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:46.799080+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Booking.com",
+      "url": "https://jobs.booking.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:26.055816+00:00",
+      "note": "crawl delay exceeds scan budget"
+    },
+    {
+      "company": "Booz Allen Hamilton",
+      "url": "https://careers.boozallen.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.boozallen.com/jobs/JobDetail?jobId=133661",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:48.443863+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Borrowell",
+      "url": "https://borrowell.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://borrowell.com/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:28.703846+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Boston Scientific",
+      "url": "https://jobs.bostonscientific.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.bostonscientific.com/default/go/Information-Technology-Jobs/4070500/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:40.862190+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Box",
+      "url": "https://careers.box.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.box.com/en/jobs/8157981/outbound-business-representative-inside-sales/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:44.415732+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Brandt",
+      "url": "https://www.brandt.ca/Careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.brandt.ca/Careers/Career-Fairs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:48.218214+00:00",
+      "note": "robots.txt blocks automated reading; bounded page/time limit reached"
+    },
+    {
+      "company": "Braze",
+      "url": "https://www.braze.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.braze.com/company/careers/how-we-hire",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:32.413544+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Bridgestone",
+      "url": "https://www.bebridgestone.com/en_us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:28.948639+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "url": "https://careers.bms.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bms.com/blog/unique-neuroscience-career-opportunities-with-bms/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:50.068821+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "British Columbia Investment Management Corporation",
+      "url": "https://www.bci.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.bci.ca/people/careers/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:33.758269+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Broadridge",
+      "url": "https://www.broadridge.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:31.361523+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Brock Solutions",
+      "url": "https://www.brocksolutions.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.brocksolutions.com/Careers.aspx?type=CAREERSMAIN",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:39.265907+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "BrokerLink",
+      "url": "https://www.brokerlink.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.brokerlink.ca/about-us/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:37.677531+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Brookfield",
+      "url": "https://www.brookfield.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.brookfield.com/careers/team-spotlight/lina",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:49.048651+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "BRP",
+      "url": "https://careers.brp.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.brp.com/global/en/finland-jobs",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:41.517625+00:00",
+      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
+    },
+    {
+      "company": "Buhler Industries",
+      "url": "https://www.buhlerindustries.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:33.682639+00:00",
+      "note": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "company": "Bunge",
+      "url": "https://jobs.bunge.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.bunge.com/job/Amsterdam-Junior-Commodity-Trader-Amsterdam-&-Rotterdam-1013-BK/1455232433/",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:51.795793+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Bureau Veritas",
+      "url": "https://careers.bureauveritas.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.bureauveritas.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_department=&optionsFacetsDD_shifttype=",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:42.825236+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "CAA Club Group",
+      "url": "https://www.caasco.com/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": null,
+      "status": "error",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:39.736138+00:00",
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "company": "CAAT Pension Plan",
+      "url": "https://www.caatpension.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.caatpension.ca/careers",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:41.588263+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "CAE",
+      "url": "https://www.cae.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.cae.com/careers/students",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:36:02.960327+00:00",
+      "note": "The read operation timed out; The read operation timed out; bounded page/time limit reached"
+    },
+    {
+      "company": "Cameco",
+      "url": "https://www.cameco.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://www.cameco.com/careers/opportunities",
+      "status": "unparsed",
+      "matches": 0,
+      "checked_at": "2026-12-08T01:35:48.088741+00:00",
+      "note": "HTTP Error 403: Forbidden; bounded page/time limit reached"
+    },
+    {
+      "company": "Canada Deposit Insurance Corporation",
+      "url": "https://www.cdic.ca/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canada Guaranty",
+      "url": "https://www.canadaguaranty.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canada Life",
+      "url": "https://jobs.canadalife.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canada Mortgage and Housing Corporation",
+      "url": "https://careers.cmhc-schl.gc.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canada Post",
+      "url": "https://jobs.canadapost.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Blood Services",
+      "url": "https://careers.blood.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Cancer Society",
+      "url": "https://cancer.ca/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Institute for Health Information",
+      "url": "https://www.cihi.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Natural Resources",
+      "url": "https://www.cnrl.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Nuclear Laboratories",
+      "url": "https://www.cnl.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Red Cross",
+      "url": "https://www.redcross.ca/about-us/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Securities Administrators",
+      "url": "https://www.securities-administrators.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Space Agency",
+      "url": "https://www.asc-csa.gc.ca/eng/jobs/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Standards Association",
+      "url": "https://www.csagroup.org/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Tire",
+      "url": "https://corp.canadiantire.ca/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Tire Bank",
+      "url": "https://corp.canadiantire.ca/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canadian Western Bank",
+      "url": "https://www.cwbank.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canfor",
+      "url": "https://jobs.canfor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canonical",
+      "url": "https://canonical.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Canva",
+      "url": "https://www.lifeatcanva.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Capgemini",
+      "url": "https://www.capgemini.com/ca-en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Capital Power",
+      "url": "https://www.capitalpower.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CARFAX Canada",
+      "url": "https://www.carfax.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cargill",
+      "url": "https://careers.cargill.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Carleton University",
+      "url": "https://carleton.ca/hr/career-opportunities/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Carrier",
+      "url": "https://jobs.carrier.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Caterpillar",
+      "url": "https://careers.caterpillar.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CBC/Radio-Canada",
+      "url": "https://cbc.radio-canada.ca/en/working-with-us/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CBRE",
+      "url": "https://careers.cbre.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CDPQ",
+      "url": "https://www.lacaisse.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CDW",
+      "url": "https://www.cdwjobs.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Celestica",
+      "url": "https://careers.celestica.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cementation",
+      "url": "https://www.cementation.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cenovus",
+      "url": "https://www.cenovus.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CertainTeed",
+      "url": "https://www.certainteed.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CEVA Logistics",
+      "url": "https://www.cevalogistics.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CGI",
+      "url": "https://www.cgi.com/canada/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CGI Federal",
+      "url": "https://www.cgi.com/us/en-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Chemtrade",
+      "url": "https://www.chemtradelogistics.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Chevron",
+      "url": "https://careers.chevron.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Chewy",
+      "url": "https://careers.chewy.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Choice Properties",
+      "url": "https://www.choicereit.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Chubb",
+      "url": "https://careers.chubb.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CI Financial",
+      "url": "https://www.cifinancial.com/ci-financial/ca/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CIBC",
+      "url": "https://www.cibc.com/en/about-cibc/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ciena",
+      "url": "https://www.ciena.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CIMA+",
+      "url": "https://www.cima.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cisco",
+      "url": "https://jobs.cisco.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Citi",
+      "url": "https://jobs.citi.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Brampton",
+      "url": "https://www.brampton.ca/EN/City-Hall/Employment/Pages/Welcome.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Calgary",
+      "url": "https://www.calgary.ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Edmonton",
+      "url": "https://www.edmonton.ca/city_government/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Mississauga",
+      "url": "https://jobs.mississauga.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Montreal",
+      "url": "https://montreal.ca/en/topics/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Ottawa",
+      "url": "https://jobs-emplois.ottawa.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Toronto",
+      "url": "https://jobs.toronto.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Vancouver",
+      "url": "https://jobs.vancouver.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "City of Winnipeg",
+      "url": "https://www.winnipeg.ca/people-culture/our-city-our-people/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Clearco",
+      "url": "https://clear.co/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "ClickHouse",
+      "url": "https://clickhouse.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Clio",
+      "url": "https://www.clio.com/about/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cloudera",
+      "url": "https://www.cloudera.com/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cloudflare",
+      "url": "https://www.cloudflare.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CN",
+      "url": "https://www.cn.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CNH Industrial",
+      "url": "https://www.cnh.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Co-operators",
+      "url": "https://www.cooperators.ca/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Coca-Cola Canada Bottling",
+      "url": "https://careers.cokecanada.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cockroach Labs",
+      "url": "https://www.cockroachlabs.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cogeco",
+      "url": "https://careers.cogeco.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cognizant",
+      "url": "https://careers.cognizant.com/ca-en/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cohere",
+      "url": "https://cohere.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Colliers",
+      "url": "https://www.colliers.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Communications Security Establishment",
+      "url": "https://www.cse-cst.gc.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Compugen",
+      "url": "https://www.compugen.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Concordia University",
+      "url": "https://www.concordia.ca/hr/jobs.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Confluent",
+      "url": "https://www.confluent.io/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Constant Contact",
+      "url": "https://www.constantcontact.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Constellation Software",
+      "url": "https://www.csisoftware.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Contentful",
+      "url": "https://www.contentful.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Continental",
+      "url": "https://jobs.continental.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Corus Entertainment",
+      "url": "https://www.corusent.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Costco Canada",
+      "url": "https://www.costco.ca/jobs.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Couchbase",
+      "url": "https://www.couchbase.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Coveo",
+      "url": "https://www.coveo.com/en/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CPKC",
+      "url": "https://careers.cpkcr.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CPP Investments",
+      "url": "https://www.cppinvestments.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Crawford & Company",
+      "url": "https://www.crawco.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CRH",
+      "url": "https://jobs.crh.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CrowdStrike",
+      "url": "https://www.crowdstrike.com/en-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "CSA Group",
+      "url": "https://www.csagroup.org/about-csa-group/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Cushman & Wakefield",
+      "url": "https://careers.cushmanwakefield.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "D2L",
+      "url": "https://www.d2l.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Daikin",
+      "url": "https://www.daikin.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dalhousie University",
+      "url": "https://dal.peopleadmin.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Danone",
+      "url": "https://careers.danone.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dash Social",
+      "url": "https://www.dashsocial.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DataAnnotation",
+      "url": "https://www.dataannotation.tech/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Databricks",
+      "url": "https://www.databricks.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Datadog",
+      "url": "https://careers.datadoghq.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dataiku",
+      "url": "https://www.dataiku.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DB Schenker",
+      "url": "https://www.dbschenker.com/global/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "dbt Labs",
+      "url": "https://www.getdbt.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Definity",
+      "url": "https://www.definityfinancial.com/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dell Technologies",
+      "url": "https://jobs.dell.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Deloitte",
+      "url": "https://careers.deloitte.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Descartes Systems Group",
+      "url": "https://www.descartes.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Desjardins",
+      "url": "https://www.desjardinslifeinsurance.com/en/about-Desjardins-Insurance/career",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Devoteam",
+      "url": "https://www.devoteam.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DHL",
+      "url": "https://careers.dhl.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Digital Realty",
+      "url": "https://www.digitalrealty.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Disney",
+      "url": "https://jobs.disneycareers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Docebo",
+      "url": "https://www.docebo.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dollarama",
+      "url": "https://www.dollarama.com/en-CA/corp/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Domtar",
+      "url": "https://careers.domtar.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DoorDash",
+      "url": "https://careersatdoordash.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dow",
+      "url": "https://corporate.dow.com/en-us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dream",
+      "url": "https://dream.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dremio",
+      "url": "https://www.dremio.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dropbox",
+      "url": "https://jobs.dropbox.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Duck Creek Technologies",
+      "url": "https://www.duckcreek.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dun & Bradstreet",
+      "url": "https://www.dnb.com/about-us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DuPont",
+      "url": "https://careers.dupont.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "DXC Technology",
+      "url": "https://careers.dxc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dynacare",
+      "url": "https://www.dynacare.ca/careers.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Dynatrace",
+      "url": "https://careers.dynatrace.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Eastlink",
+      "url": "https://www.eastlink.ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "eBay",
+      "url": "https://jobs.ebayinc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ecobee",
+      "url": "https://www.ecobee.com/en-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EDB",
+      "url": "https://www.enterprisedb.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Elastic",
+      "url": "https://www.elastic.co/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Eldorado Gold",
+      "url": "https://www.eldoradogold.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Electronic Arts",
+      "url": "https://www.ea.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EllisDon",
+      "url": "https://www.ellisdon.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Emera",
+      "url": "https://www.emera.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Emerson",
+      "url": "https://www.emerson.com/en-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Empire Life",
+      "url": "https://www.empire.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Enbridge",
+      "url": "https://www.enbridge.com/work-with-enbridge/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Endava",
+      "url": "https://careers.endava.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Enghouse Systems",
+      "url": "https://www.enghouse.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EPAM",
+      "url": "https://www.epam.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EPCOR",
+      "url": "https://www.epcor.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Epic Games",
+      "url": "https://www.epicgames.com/site/en-US/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Epiroc",
+      "url": "https://www.epirocgroup.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Equifax",
+      "url": "https://careers.equifax.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Equinix",
+      "url": "https://careers.equinix.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Equitable Bank",
+      "url": "https://www.eqbank.ca/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Equitable Life of Canada",
+      "url": "https://www.equitable.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ericsson",
+      "url": "https://www.ericsson.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Esri Canada",
+      "url": "https://www.esri.ca/en-ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Etsy",
+      "url": "https://careers.etsy.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Evertz",
+      "url": "https://evertz.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EXP",
+      "url": "https://www.exp.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Expedia Group",
+      "url": "https://careers.expediagroup.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Experian",
+      "url": "https://www.experian.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Export Development Canada",
+      "url": "https://www.edc.ca/en/about-us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "ExxonMobil",
+      "url": "https://jobs.exxonmobil.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "EY",
+      "url": "https://www.ey.com/en_ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "F5",
+      "url": "https://www.f5.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Faire",
+      "url": "https://www.faire.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fairfax Financial",
+      "url": "https://www.fairfax.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fairmont",
+      "url": "https://careers.accor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fairstone",
+      "url": "https://www.fairstone.ca/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "FedEx",
+      "url": "https://careers.fedex.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fengate",
+      "url": "https://fengate.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fidelity Canada",
+      "url": "https://www.fidelity.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Figma",
+      "url": "https://www.figma.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Financial Services Regulatory Authority of Ontario",
+      "url": "https://www.fsrao.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Finastra",
+      "url": "https://www.finastra.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Finning",
+      "url": "https://www.finning.com/en_CA/company/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "First Capital REIT",
+      "url": "https://fcr.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "First National Financial",
+      "url": "https://www.firstnational.ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "First Quantum Minerals",
+      "url": "https://www.first-quantum.com/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "FIS",
+      "url": "https://careers.fisglobal.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fiserv",
+      "url": "https://www.careers.fiserv.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Five9",
+      "url": "https://www.five9.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fivetran",
+      "url": "https://www.fivetran.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Flight Centre Travel Group",
+      "url": "https://www.fctgcareers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Float",
+      "url": "https://floatfinancial.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ford",
+      "url": "https://www.careers.ford.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fortinet",
+      "url": "https://www.fortinet.com/corporate/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fortis",
+      "url": "https://www.fortisinc.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "FortisBC",
+      "url": "https://careers.fortisbc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Four Seasons",
+      "url": "https://careers.fourseasons.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Franco-Nevada",
+      "url": "https://www.franco-nevada.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fraser Health",
+      "url": "https://careers.fraserhealth.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "FreshBooks",
+      "url": "https://www.freshbooks.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fujitsu",
+      "url": "https://www.fujitsu.com/global/about/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Fullscript",
+      "url": "https://fullscript.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "FundThrough",
+      "url": "https://www.fundthrough.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "G Adventures",
+      "url": "https://www.gadventures.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Gallagher",
+      "url": "https://jobs.ajg.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GardaWorld",
+      "url": "https://jobs.garda.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GE HealthCare",
+      "url": "https://careers.gehealthcare.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "General Dynamics Mission Systems Canada",
+      "url": "https://gdmissionsystems.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "General Motors",
+      "url": "https://search-careers.gm.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Genesys",
+      "url": "https://www.genesys.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GeoComply",
+      "url": "https://www.geocomply.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "George Brown College",
+      "url": "https://www.georgebrown.ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Geotab",
+      "url": "https://www.geotab.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GFL Environmental",
+      "url": "https://gflenv.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GHD",
+      "url": "https://www.ghd.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Giant Tiger",
+      "url": "https://www.gianttiger.com/pages/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GitLab",
+      "url": "https://about.gitlab.com/jobs/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Glencore",
+      "url": "https://www.glencore.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Global Payments",
+      "url": "https://jobs.globalpayments.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Globant",
+      "url": "https://career.globant.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Goeasy",
+      "url": "https://www.goeasy.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Goldman Sachs",
+      "url": "https://www.goldmansachs.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Goodyear",
+      "url": "https://jobs.goodyear.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Google",
+      "url": "https://www.google.com/about/careers/applications/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Gordon Food Service",
+      "url": "https://gfs.ca/en-ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Government of Alberta",
+      "url": "https://jobpostings.alberta.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Government of Canada",
+      "url": "https://www.canada.ca/en/services/jobs/opportunities/government.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Grafana Labs",
+      "url": "https://grafana.com/about/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Graham Construction",
+      "url": "https://www.grahambuilds.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Great-West Lifeco",
+      "url": "https://www.greatwestlifeco.com/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Green Shield Canada",
+      "url": "https://www.greenshield.ca/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GroupM",
+      "url": "https://www.groupm.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "GSK",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Guidewire",
+      "url": "https://careers.guidewire.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Halliburton",
+      "url": "https://jobs.halliburton.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Harris Computer",
+      "url": "https://www.harriscomputer.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HashiCorp",
+      "url": "https://www.hashicorp.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hatch",
+      "url": "https://jobs.hatch.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hays",
+      "url": "https://www.hays.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HCLTech",
+      "url": "https://www.hcltech.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Heart and Stroke",
+      "url": "https://www.heartandstroke.ca/what-we-do/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Heidelberg Materials",
+      "url": "https://www.heidelbergmaterials.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Helcim",
+      "url": "https://www.helcim.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HelloFresh",
+      "url": "https://careers.hellofresh.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Heroku",
+      "url": "https://careers.salesforce.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hexagon",
+      "url": "https://hexagon.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hilton",
+      "url": "https://jobs.hilton.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Home Depot Canada",
+      "url": "https://careers.homedepot.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Home Trust",
+      "url": "https://www.hometrust.ca/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Honda Canada",
+      "url": "https://www.honda.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Honeywell",
+      "url": "https://careers.honeywell.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HOOPP",
+      "url": "https://hoopp.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hootsuite",
+      "url": "https://www.hootsuite.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hopper",
+      "url": "https://hopper.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HP",
+      "url": "https://jobs.hp.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HPE",
+      "url": "https://careers.hpe.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HUB International",
+      "url": "https://careers.hubinternational.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "HubSpot",
+      "url": "https://www.hubspot.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hudbay Minerals",
+      "url": "https://hudbayminerals.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hugging Face",
+      "url": "https://huggingface.co/join-us",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Humber Polytechnic",
+      "url": "https://careers.humber.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hyatt",
+      "url": "https://careers.hyatt.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hydro One",
+      "url": "https://jobs.hydroone.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hydro Ottawa",
+      "url": "https://hydroottawa.com/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Hydro Québec",
+      "url": "https://www.hydroquebec.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "iA Financial Group",
+      "url": "https://ia.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IAMGOLD",
+      "url": "https://www.iamgold.com/English/careers/default.aspx",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IBM",
+      "url": "https://www.ibm.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "ICBC",
+      "url": "https://careers.icbc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IG Wealth Management",
+      "url": "https://www.ig.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IHG",
+      "url": "https://careers.ihg.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IKEA Canada",
+      "url": "https://www.ikea.com/ca/en/this-is-ikea/work-with-us/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IKO",
+      "url": "https://www.iko.com/na/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IMAX",
+      "url": "https://www.imax.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Imperial Oil",
+      "url": "https://www.imperialoil.ca/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Indigo",
+      "url": "https://www.indigo.ca/en-ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Informatica",
+      "url": "https://www.informatica.com/about-us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Infosys",
+      "url": "https://www.infosys.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Insight Enterprises",
+      "url": "https://jobs.insight.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Insight Global",
+      "url": "https://insightglobal.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Instacart",
+      "url": "https://instacart.careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Intact",
+      "url": "https://careers.intactfc.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Intel",
+      "url": "https://jobs.intel.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Interac",
+      "url": "https://www.interac.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Interfor",
+      "url": "https://interfor.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Intertek",
+      "url": "https://www.intertek.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Intuit",
+      "url": "https://www.intuit.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Invisible Technologies",
+      "url": "https://www.invisible.co/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ipsos",
+      "url": "https://www.ipsos.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "iQmetrix",
+      "url": "https://www.iqmetrix.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "IQVIA",
+      "url": "https://jobs.iqvia.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Irving Oil",
+      "url": "https://www.irvingoil.com/en-CA/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "J.D. Irving",
+      "url": "https://careers.jdirving.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Jacobs",
+      "url": "https://careers.jacobs.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Jane",
+      "url": "https://jane.app/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "JBS Canada",
+      "url": "https://jobs.jbsfoodsgroup.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "JLL",
+      "url": "https://www.jll.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Jobber",
+      "url": "https://www.getjobber.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "John Deere",
+      "url": "https://jobs.deere.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Johnson & Johnson",
+      "url": "https://www.careers.jnj.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Johnson Controls",
+      "url": "https://jobs.johnsoncontrols.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "JPMorgan Chase",
+      "url": "https://careers.jpmorgan.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Juniper Networks",
+      "url": "https://careers.juniper.net/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kainos",
+      "url": "https://www.kainos.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Keyera",
+      "url": "https://www.keyera.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kids Help Phone",
+      "url": "https://kidshelpphone.ca/get-involved/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kiewit",
+      "url": "https://kiewitcareers.kiewit.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kijiji",
+      "url": "https://www.kijiji.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kinaxis",
+      "url": "https://www.kinaxis.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kinross",
+      "url": "https://jobs.kinross.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Klaviyo",
+      "url": "https://www.klaviyo.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "KOHO",
+      "url": "https://www.koho.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Komatsu",
+      "url": "https://www.komatsu.com/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "KONE",
+      "url": "https://www.kone.com/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "KPMG",
+      "url": "https://kpmg.com/ca/en/home/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kraft Heinz",
+      "url": "https://careers.kraftheinz.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kruger",
+      "url": "https://www.kruger.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kuehne+Nagel",
+      "url": "https://jobs.kuehne-nagel.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Kyndryl",
+      "url": "https://www.kyndryl.com/us/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "L3Harris",
+      "url": "https://careers.l3harris.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lactalis Canada",
+      "url": "https://www.lactalis.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lafarge Canada",
+      "url": "https://www.lafarge.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ledcor",
+      "url": "https://jobs.ledcor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lenovo",
+      "url": "https://jobs.lenovo.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "LG Electronics",
+      "url": "https://www.lg.com/global/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "LifeLabs",
+      "url": "https://jobs.lifelabs.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lightspeed",
+      "url": "https://www.lightspeedhq.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Linamar",
+      "url": "https://www.linamar.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Loblaw",
+      "url": "https://www.loblaw.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lockheed Martin Canada",
+      "url": "https://www.lockheedmartin.com/en-ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Long View Systems",
+      "url": "https://www.longviewsystems.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Loopio",
+      "url": "https://loopio.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "lululemon",
+      "url": "https://careers.lululemon.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lundin Mining",
+      "url": "https://lundinmining.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Lyft",
+      "url": "https://www.lyft.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "MacDon",
+      "url": "https://www.macdon.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mackenzie Investments",
+      "url": "https://www.mackenzieinvestments.com/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Maersk",
+      "url": "https://www.maersk.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Magna",
+      "url": "https://www.magna.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mailchimp",
+      "url": "https://mailchimp.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Manitoba Hydro",
+      "url": "https://www.hydro.mb.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Manitoba Public Insurance",
+      "url": "https://www.mpi.mb.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Manulife",
+      "url": "https://careers.manulife.com/global/en/search-results",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Maple Leaf Foods",
+      "url": "https://www.mapleleaffoods.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Marriott",
+      "url": "https://careers.marriott.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Marsh McLennan",
+      "url": "https://careers.marshmclennan.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Martinrea",
+      "url": "https://www.martinrea.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mastercard",
+      "url": "https://careers.mastercard.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mattamy Homes",
+      "url": "https://mattamyhomes.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "MCAP",
+      "url": "https://www.mcap.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McCain Foods",
+      "url": "https://careers.mccain.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McDonald's Canada",
+      "url": "https://www.mcdonalds.com/ca/en-ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McGill University",
+      "url": "https://www.mcgill.ca/hr/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McInnis Cement",
+      "url": "https://mcinniscement.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McKesson Canada",
+      "url": "https://careers.mckesson.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "McMaster University",
+      "url": "https://hr.mcmaster.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "MDA Space",
+      "url": "https://mda.space/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Medavie",
+      "url": "https://www.medavie.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mediagrif / mdf commerce",
+      "url": "https://www.mdfcommerce.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Medtronic",
+      "url": "https://www.medtronic.com/en-us/our-company/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Memorial University",
+      "url": "https://www.mun.ca/hr/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Merck",
+      "url": "https://jobs.merck.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mercor",
+      "url": "https://www.mercor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Meridian Credit Union",
+      "url": "https://www.meridiancu.ca/about-meridian/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Meta",
+      "url": "https://www.metacareers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Metro",
+      "url": "https://careers.metro.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Metrolinx",
+      "url": "https://www.metrolinx.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Michelin",
+      "url": "https://jobs.michelin.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Microsoft",
+      "url": "https://careers.microsoft.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mila",
+      "url": "https://mila.quebec/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "MindBridge",
+      "url": "https://www.mindbridge.ai/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Miro",
+      "url": "https://miro.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mitsubishi Electric",
+      "url": "https://www.mitsubishielectric.com/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mixpanel",
+      "url": "https://mixpanel.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Moderna",
+      "url": "https://www.modernatx.com/en-US/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Mohawk College",
+      "url": "https://www.mohawkcollege.ca/about-mohawk/careers-at-mohawk",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Monday.com",
+      "url": "https://monday.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Moneris",
+      "url": "https://www.moneris.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "MongoDB",
+      "url": "https://www.mongodb.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Morgan Stanley",
+      "url": "https://www.morganstanley.com/people-opportunities",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Munich Re",
+      "url": "https://www.munichre.com/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NAIT",
+      "url": "https://www.nait.ca/nait/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nalcor Energy",
+      "url": "https://nalcorenergy.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nasdaq",
+      "url": "https://www.nasdaq.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "National Bank",
+      "url": "https://www.nbc.ca/about-us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "National Research Council Canada",
+      "url": "https://nrc.canada.ca/en/corporate/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NB Power",
+      "url": "https://www.nbpower.com/en/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "nCino",
+      "url": "https://www.ncino.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Neo Financial",
+      "url": "https://www.neofinancial.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Neo4j",
+      "url": "https://neo4j.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nestlé Canada",
+      "url": "https://www.corporate.nestle.ca/en/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Netflix",
+      "url": "https://jobs.netflix.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Netlify",
+      "url": "https://www.netlify.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "New Flyer",
+      "url": "https://www.newflyer.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "New Relic",
+      "url": "https://newrelic.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Newfoundland Power",
+      "url": "https://www.newfoundlandpower.com/Careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Newmont",
+      "url": "https://jobs.newmont.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NFI Group",
+      "url": "https://www.nfigroup.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NICE",
+      "url": "https://www.nice.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NielsenIQ",
+      "url": "https://nielseniq.com/global/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nike",
+      "url": "https://jobs.nike.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nokia",
+      "url": "https://www.nokia.com/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Notion",
+      "url": "https://www.notion.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nova Scotia Health",
+      "url": "https://jobs.nshealth.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nova Scotia Power",
+      "url": "https://www.nspower.ca/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Novartis",
+      "url": "https://www.novartis.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NTT DATA",
+      "url": "https://careers.nttdata.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Nutrien",
+      "url": "https://jobs.nutrien.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Office of the Superintendent of Financial Institutions",
+      "url": "https://www.osfi-bsif.gc.ca/en/about-osfi/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Okta",
+      "url": "https://www.okta.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OMERS",
+      "url": "https://www.omers.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Onex",
+      "url": "https://www.onex.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ontario Health",
+      "url": "https://www.ontariohealth.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ontario Power Generation",
+      "url": "https://jobs.opg.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ontario Public Service",
+      "url": "https://www.gojobs.gov.on.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ontario Securities Commission",
+      "url": "https://www.osc.ca/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ontario Teachers' Pension Plan",
+      "url": "https://www.otpp.com/en-ca/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OnX",
+      "url": "https://www.onx.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OpenAI",
+      "url": "https://openai.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OpenTable",
+      "url": "https://www.opentable.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OpenText",
+      "url": "https://careers.opentext.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Optimizely",
+      "url": "https://www.optimizely.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "OPTrust",
+      "url": "https://www.optrust.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Oracle",
+      "url": "https://www.oracle.com/ca-en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Otis",
+      "url": "https://www.otis.com/en/us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Outlier",
+      "url": "https://outlier.ai/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Owens Corning",
+      "url": "https://jobs.owenscorning.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Oxford Properties",
+      "url": "https://www.oxfordproperties.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Paccar",
+      "url": "https://jobs.paccar.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PagerDuty",
+      "url": "https://careers.pagerduty.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Paladin Security",
+      "url": "https://paladinsecurity.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Palo Alto Networks",
+      "url": "https://jobs.paloaltonetworks.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pan American Silver",
+      "url": "https://panamericansilver.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Panasonic Canada",
+      "url": "https://www.panasonic.com/ca/corporate/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Paramount",
+      "url": "https://careers.paramount.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Payments Canada",
+      "url": "https://www.payments.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PayPal",
+      "url": "https://careers.pypl.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Payworks",
+      "url": "https://www.payworks.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PCL",
+      "url": "https://careers.pcl.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pelmorex",
+      "url": "https://www.pelmorex.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pembina Pipeline",
+      "url": "https://careers.pembina.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "People Corporation",
+      "url": "https://www.peoplecorporation.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PepsiCo",
+      "url": "https://www.pepsicojobs.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Percona",
+      "url": "https://www.percona.com/about-percona/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Perimeter Institute",
+      "url": "https://perimeterinstitute.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pet Valu",
+      "url": "https://www.petvalu.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pfizer",
+      "url": "https://www.pfizer.com/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Philips",
+      "url": "https://www.careers.philips.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pinterest",
+      "url": "https://www.pinterestcareers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Plooto",
+      "url": "https://www.plooto.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PointClickCare",
+      "url": "https://pointclickcare.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Polaris",
+      "url": "https://www.polaris.com/en-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pomerleau",
+      "url": "https://pomerleau.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Postmedia",
+      "url": "https://www.postmedia.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Power Corporation",
+      "url": "https://www.powercorporation.com/en/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Pratt & Whitney",
+      "url": "https://careers.rtx.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Presidio",
+      "url": "https://www.presidio.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Procom",
+      "url": "https://www.procomservices.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Proposify",
+      "url": "https://www.proposify.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Provincial Health Services Authority",
+      "url": "https://jobs.phsa.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PSP Investments",
+      "url": "https://www.investpsp.com/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Publicis",
+      "url": "https://careers.publicisgroupe.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Purolator",
+      "url": "https://careers.purolator.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "PwC",
+      "url": "https://www.pwc.com/ca/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Qlik",
+      "url": "https://www.qlik.com/us/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "QuadReal",
+      "url": "https://www.quadreal.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Qualcomm",
+      "url": "https://careers.qualcomm.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Quebecor",
+      "url": "https://www.quebecor.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Queen's University",
+      "url": "https://www.queensu.ca/humanresources/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Rackspace",
+      "url": "https://www.rackspace.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Randstad",
+      "url": "https://www.randstad.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "RBC",
+      "url": "https://jobs.rbc.com/ca/en/search-results",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Red Hat",
+      "url": "https://www.redhat.com/en/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Reddit",
+      "url": "https://redditinc.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Redgate",
+      "url": "https://www.red-gate.com/our-company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Redis",
+      "url": "https://redis.io/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Relay",
+      "url": "https://relayfi.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Restaurant Brands International",
+      "url": "https://careers.rbi.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Revolut",
+      "url": "https://www.revolut.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Richardson International",
+      "url": "https://www.richardson.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "RingCentral",
+      "url": "https://www.ringcentral.com/company/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Rio Tinto",
+      "url": "https://www.riotinto.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "RioCan",
+      "url": "https://www.riocan.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ritchie Bros.",
+      "url": "https://careers.rbglobal.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Robert Half",
+      "url": "https://www.roberthalf.com/ca/en/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Roblox",
+      "url": "https://careers.roblox.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Roche",
+      "url": "https://careers.roche.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Rockwell Automation",
+      "url": "https://www.rockwellautomation.com/en-us/company/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Rogers",
+      "url": "https://jobs.rogers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Roku",
+      "url": "https://www.weareroku.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Roots",
+      "url": "https://www.roots.com/ca/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ross Video",
+      "url": "https://www.rossvideo.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "RSA Canada",
+      "url": "https://careers.intactfc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "RWS",
+      "url": "https://www.rws.com/about/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sabre",
+      "url": "https://www.sabre.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Safe Software",
+      "url": "https://www.safe.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Safran",
+      "url": "https://www.safran-group.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sage",
+      "url": "https://www.sage.com/en-ca/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sagen",
+      "url": "https://www.sagen.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Saint-Gobain",
+      "url": "https://joinus.saint-gobain.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SAIT",
+      "url": "https://www.sait.ca/about-sait/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Salesforce",
+      "url": "https://careers.salesforce.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Samsara",
+      "url": "https://www.samsara.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Samsung Canada",
+      "url": "https://www.samsung.com/ca/about-us/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sandvik",
+      "url": "https://www.home.sandvik/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sanofi",
+      "url": "https://jobs.sanofi.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SAP",
+      "url": "https://jobs.sap.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Saputo",
+      "url": "https://www.saputo.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SAS",
+      "url": "https://www.sas.com/en_us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Saskatchewan Health Authority",
+      "url": "https://www.saskhealthauthority.ca/careers-volunteering",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SaskPower",
+      "url": "https://jobs.saskpower.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SaskTel",
+      "url": "https://www.sasktel.com/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Scale AI",
+      "url": "https://scale.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Schindler",
+      "url": "https://group.schindler.com/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Schneider Electric",
+      "url": "https://www.se.com/ca/en/about-us/careers/overview.jsp",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Scotiabank",
+      "url": "https://www.scotiabank.com/careers/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Searce",
+      "url": "https://www.searce.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Securitas",
+      "url": "https://www.securitas.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sedgwick",
+      "url": "https://www.sedgwick.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Segment",
+      "url": "https://www.twilio.com/en-us/company/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Semrush",
+      "url": "https://www.semrush.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Seneca Polytechnic",
+      "url": "https://www.senecapolytechnic.ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sentry",
+      "url": "https://sentry.io/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sephora",
+      "url": "https://jobs.sephora.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "ServiceNow",
+      "url": "https://careers.servicenow.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SGI",
+      "url": "https://sgi.sk.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SGS",
+      "url": "https://www.sgs.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Shared Health Manitoba",
+      "url": "https://sharedhealthmb.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Shell Canada",
+      "url": "https://www.shell.ca/en_ca/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sheridan College",
+      "url": "https://www.sheridancollege.ca/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Shopify",
+      "url": "https://www.shopify.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "ShopKeep",
+      "url": "https://www.lightspeedhq.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SickKids",
+      "url": "https://www.sickkids.ca/en/careers-volunteer/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Siemens",
+      "url": "https://jobs.siemens.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Siemens Healthineers",
+      "url": "https://jobs.siemens-healthineers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Similarweb",
+      "url": "https://www.similarweb.com/corp/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Simon Fraser University",
+      "url": "https://www.sfu.ca/human-resources/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SingleStore",
+      "url": "https://www.singlestore.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sitecore",
+      "url": "https://www.sitecore.com/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Skip",
+      "url": "https://careers.justeattakeaway.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Slalom",
+      "url": "https://www.slalom.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SLB",
+      "url": "https://careers.slb.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Smartsheet",
+      "url": "https://www.smartsheet.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Snap",
+      "url": "https://careers.snap.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Snowflake",
+      "url": "https://careers.snowflake.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sobeys",
+      "url": "https://jobs.sobeyscareers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Softchoice",
+      "url": "https://careers.softchoice.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Solace",
+      "url": "https://solace.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Solink",
+      "url": "https://solink.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sony",
+      "url": "https://www.sony.com/en/SonyInfo/Careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sopra Steria",
+      "url": "https://careers.soprasteria.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SOTI",
+      "url": "https://soti.net/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Splunk",
+      "url": "https://www.splunk.com/en_us/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Spotify",
+      "url": "https://www.lifeatspotify.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sprout Social",
+      "url": "https://sproutsocial.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Square",
+      "url": "https://block.xyz/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "SS&C",
+      "url": "https://www.ssctech.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "StackAdapt",
+      "url": "https://www.stackadapt.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Stantec",
+      "url": "https://www.stantec.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Staples Canada",
+      "url": "https://careers.staples.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Starbucks",
+      "url": "https://careers.starbucks.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Starburst",
+      "url": "https://www.starburst.io/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Statistics Canada",
+      "url": "https://www.statcan.gc.ca/en/employment",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Stellantis",
+      "url": "https://careers.stellantis.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "STEMCELL Technologies",
+      "url": "https://jobs.stemcell.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Stripe",
+      "url": "https://stripe.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Stryker",
+      "url": "https://careers.stryker.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Suez",
+      "url": "https://www.suez.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sun Life",
+      "url": "https://www.sunlife.ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Suncor",
+      "url": "https://www.suncor.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sunnybrook",
+      "url": "https://sunnybrook.ca/content/?page=careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Swiss Re",
+      "url": "https://careers.swissre.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Symcor",
+      "url": "https://www.symcor.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Sysco Canada",
+      "url": "https://careers.sysco.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Talkdesk",
+      "url": "https://www.talkdesk.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tata Consultancy Services",
+      "url": "https://www.tcs.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TC Energy",
+      "url": "https://www.tcenergy.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TD",
+      "url": "https://careers.td.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Teck",
+      "url": "https://jobs.teck.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tecsys",
+      "url": "https://www.tecsys.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TEKsystems",
+      "url": "https://www.teksystems.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Telesat",
+      "url": "https://www.telesat.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TELUS",
+      "url": "https://www.telus.com/en/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TELUS Digital",
+      "url": "https://jobs.telusdigital.com/search/jobs/in/country/canada",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TELUS International AI",
+      "url": "https://www.telusdigital.com/careers/ai-community",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Temenos",
+      "url": "https://www.temenos.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Teradata",
+      "url": "https://www.teradata.com/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tetra Tech",
+      "url": "https://www.tetratech.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/about/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "url": "https://jobs.thermofisher.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Thomson Reuters",
+      "url": "https://careers.thomsonreuters.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Thoughtworks",
+      "url": "https://www.thoughtworks.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TikTok",
+      "url": "https://careers.tiktok.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tim Hortons",
+      "url": "https://www.timhortons.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TK Elevator",
+      "url": "https://www.tkelevator.com/global-en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TMX",
+      "url": "https://www.tmx.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toast",
+      "url": "https://careers.toasttab.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tolko",
+      "url": "https://tolko.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toromont",
+      "url": "https://www.toromontcat.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toronto Hydro",
+      "url": "https://jobs.torontohydro.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toronto Metropolitan University",
+      "url": "https://www.torontomu.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toronto Stock Exchange",
+      "url": "https://www.tmx.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Torstar",
+      "url": "https://www.torstar.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Toyota Canada",
+      "url": "https://www.toyota.ca/toyota/en/about/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Trane Technologies",
+      "url": "https://careers.tranetechnologies.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TransAlta",
+      "url": "https://transalta.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TransUnion",
+      "url": "https://www.transunion.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Travelers Canada",
+      "url": "https://careers.travelers.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Travelport",
+      "url": "https://www.travelport.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Trillium Health Partners",
+      "url": "https://www.thp.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Trimble",
+      "url": "https://careers.trimble.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Tripadvisor",
+      "url": "https://careers.tripadvisor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "TRIUMF",
+      "url": "https://www.triumf.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Trulioo",
+      "url": "https://www.trulioo.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Twilio",
+      "url": "https://www.twilio.com/en-us/company/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Twitch",
+      "url": "https://www.twitch.tv/jobs/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Uber",
+      "url": "https://www.uber.com/ca/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Ubisoft",
+      "url": "https://www.ubisoft.com/en-us/company/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "UL Solutions",
+      "url": "https://www.ul.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Unity",
+      "url": "https://careers.unity.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Unity Health Toronto",
+      "url": "https://unityhealth.to/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University Health Network",
+      "url": "https://www.uhn.ca/corporate/Careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Alberta",
+      "url": "https://www.careers.ualberta.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of British Columbia",
+      "url": "https://www.hr.ubc.ca/careers-and-job-postings",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Calgary",
+      "url": "https://careers.ucalgary.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Manitoba",
+      "url": "https://umanitoba.ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Ottawa",
+      "url": "https://www.uottawa.ca/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Saskatchewan",
+      "url": "https://careers.usask.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Toronto",
+      "url": "https://jobs.utoronto.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "University of Waterloo",
+      "url": "https://uwaterloo.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Université de Montréal",
+      "url": "https://rh.umontreal.ca/emplois/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Université Laval",
+      "url": "https://www.rh.ulaval.ca/emplois",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "UPS",
+      "url": "https://www.jobs-ups.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vale Base Metals",
+      "url": "https://www.vale.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vancity",
+      "url": "https://www.vancity.com/AboutVancity/Careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vancouver Airport Authority",
+      "url": "https://careers.yvr.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vancouver Coastal Health",
+      "url": "https://careers.vch.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vector Institute",
+      "url": "https://vectorinstitute.ai/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vela Software",
+      "url": "https://www.velasoftwaregroup.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vena",
+      "url": "https://www.venasolutions.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vendasta",
+      "url": "https://www.vendasta.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Veolia",
+      "url": "https://www.veolia.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vercel",
+      "url": "https://vercel.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Verint",
+      "url": "https://www.verint.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Versapay",
+      "url": "https://www.versapay.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vertafore",
+      "url": "https://www.vertafore.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Videotron",
+      "url": "https://www.videotron.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Visa",
+      "url": "https://corporate.visa.com/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Visier",
+      "url": "https://www.visier.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Volaris Group",
+      "url": "https://www.volarisgroup.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Volvo Group",
+      "url": "https://www.volvogroup.com/en/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Vonage",
+      "url": "https://www.vonage.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Waabi",
+      "url": "https://waabi.ai/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wajax",
+      "url": "https://www.wajax.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Walmart Canada",
+      "url": "https://careers.walmart.ca/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Warner Bros. Discovery",
+      "url": "https://careers.wbd.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Waste Connections",
+      "url": "https://careers.wasteconnections.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Waste Management",
+      "url": "https://careers.wm.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wawanesa",
+      "url": "https://jobs.wawanesa.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wayfair",
+      "url": "https://www.aboutwayfair.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WCB Alberta",
+      "url": "https://www.wcb.ab.ca/about-wcb/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wealthsimple",
+      "url": "https://www.wealthsimple.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Weatherford",
+      "url": "https://careers.weatherford.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Welocalize",
+      "url": "https://www.welocalize.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "West Fraser",
+      "url": "https://www.westfraser.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Western University",
+      "url": "https://www.uwo.ca/hr/working/staff/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WestJet",
+      "url": "https://www.westjet.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Westland Insurance",
+      "url": "https://www.westlandinsurance.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wheaton Precious Metals",
+      "url": "https://www.wheatonpm.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wipro",
+      "url": "https://careers.wipro.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wise",
+      "url": "https://wise.jobs/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wish",
+      "url": "https://www.wish.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Wood",
+      "url": "https://careers.woodplc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Workday",
+      "url": "https://www.workday.com/en-us/company/careers.html",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WorkplaceNL",
+      "url": "https://workplacenl.ca/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WorkSafeBC",
+      "url": "https://www.worksafebc.com/en/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "World Vision Canada",
+      "url": "https://www.worldvision.ca/about-us/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Worley",
+      "url": "https://www.worley.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WPP",
+      "url": "https://www.wpp.com/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WSIB",
+      "url": "https://www.wsib.ca/en/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WSP",
+      "url": "https://www.wsp.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "WTW",
+      "url": "https://careers.wtwco.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Xanadu",
+      "url": "https://www.xanadu.ai/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Xero",
+      "url": "https://www.xero.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "York University",
+      "url": "https://www.yorku.ca/jobs/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Yugabyte",
+      "url": "https://www.yugabyte.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Zendesk",
+      "url": "https://jobs.zendesk.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Zoom",
+      "url": "https://careers.zoom.us/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "Zurich Canada",
+      "url": "https://www.zurichcanada.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true
+    },
+    {
+      "company": "1QBit",
+      "url": "http://1qbit.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "360insights",
+      "url": "https://360insights.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "360pi",
+      "url": "https://www.360pi.com/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "500px Inc.",
+      "url": "https://about.500px.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "A Thinking Ape",
+      "url": "http://www.athinkingape.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "AdGear",
+      "url": "http://adgear.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Aeryon Labs",
+      "url": "https://www.aeryon.com/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Affinity",
+      "url": "http://www.affsys.com/company/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "airG",
+      "url": "http://corp.airg.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Algolux",
+      "url": "https://algolux.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Amazon Toronto",
+      "url": "https://www.amazon.jobs/en/locations/toronto-canada?base_query=&loc_query=&job_count=10&result_limit=10&sort=relevant&location%5B%5D=toronto-canada&cache",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Amazon Vancouver",
+      "url": "https://www.amazon.jobs/location/vancouvervictoria-canada?base_query=&loc_query=&job_count=10&result_limit=10&sort=relevant&location%5B%5D=vancouvervictoria-canada&cache",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Anahita Tribe",
+      "url": "https://www.getanahita.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Analyze Re",
+      "url": "http://analyzere.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "AppDirect",
+      "url": "https://careers.appdirect.com",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "AppNeta",
+      "url": "https://www.appneta.com/about/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Askuity",
+      "url": "https://www.askuity.com/company/hiring/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "AxiomZen",
+      "url": "https://www.axiomzen.co/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Bench",
+      "url": "https://bench.co/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "BioWare",
+      "url": "http://www.bioware.com/en/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Capcom Vancouver",
+      "url": "https://www.capcomvancouver.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Control",
+      "url": "https://www.getcontrol.co/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Creaform",
+      "url": "https://careers.creaform3d.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "CWP Energy",
+      "url": "http://cwpenergy.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "D+H",
+      "url": "http://www.dh.com/careers/life-dh",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "D-Wave",
+      "url": "https://www.dwavesys.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Daisy Intelligence",
+      "url": "http://www.daisyintelligence.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "DarkVision",
+      "url": "https://darkvisiontech.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "deepgenomics",
+      "url": "https://www.deepgenomics.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "DeepMind",
+      "url": "https://deepmind.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "DNN software",
+      "url": "http://www.dnnsoftware.com/about/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Drop",
+      "url": "https://www.earnwithdrop.com/pages/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "EA Vancouver",
+      "url": "http://www2.ea.com/locations/vancouver",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "eSentire",
+      "url": "https://www.esentire.com/about-us/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Eventbase",
+      "url": "https://www.eventbase.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Finn.ai",
+      "url": "https://Finn.ai",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "FLIR",
+      "url": "http://www.flir.com/careers/?id=64835",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "fuze",
+      "url": "https://www.fuze.com/careers#!/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Genetec",
+      "url": "http://www.genetec.com/about-us/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Google Waterloo",
+      "url": "https://careers.google.com/locations/waterloo/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Harmonic Fund Services",
+      "url": "http://harmonicfundservices.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Hockeystick",
+      "url": "https://hockeystick.co/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "IC Group LP",
+      "url": "https://icgrouplp.com",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "imageworks",
+      "url": "http://www.imageworks.com/jobs.php",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Influitive",
+      "url": "https://influitive.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "InfoVista",
+      "url": "http://www.infovista.com/company/Career-Opportunities",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Invenia",
+      "url": "https://www.invenia.ca/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "IUGO Mobile Entertainment",
+      "url": "http://www.iugome.com/careers.html",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "kindred.ai",
+      "url": "https://www.kindred.ai/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "League",
+      "url": "https://league.com/ca/join-league",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "LMI3D",
+      "url": "http://lmi3d.com/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Macadamian",
+      "url": "http://www.macadamian.com/careers-ux-designer/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Maplesoft",
+      "url": "http://www.maplesoftgroup.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Microsoft Vancouver",
+      "url": "https://mcec.microsoft.ca/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Mirillion",
+      "url": "http://www.mirillion.ca/#content-mass-bottom",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Mobify",
+      "url": "https://www.mobify.com/jobs/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Mogo",
+      "url": "https://www.mogo.ca/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Move, Inc",
+      "url": "http://careers.move.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "NetWorkers",
+      "url": "https://www.networkerstechnology.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "NexJ Systems",
+      "url": "https://careers.nexj.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Nuance",
+      "url": "https://jobs.nuance.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Nudge",
+      "url": "https://nudge.ai/careers/#open-positions",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "PerfectMind",
+      "url": "http://www.perfectmind.com",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Plenty Of Fish",
+      "url": "http://www.pof.com/careers.aspx?api=1",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Rakuten Kobo",
+      "url": "https://www.kobo.com/ca/en/p/careers?style=onestore&store=CA",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "RealDecoy",
+      "url": "https://www.realdecoy.com/careers-en/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "REDSpace",
+      "url": "https://www.redspace.com",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Sensibill",
+      "url": "https://getsensibill.com/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Skip the Dishes",
+      "url": "https://www.skipthedishes.com/jobs",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "SMART",
+      "url": "https://careers.smarttech.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Thalmic Labs",
+      "url": "https://www.thalmic.com/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "The Coalition",
+      "url": "http://thecoalitionstudio.com/#Home",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Thinkbox Software",
+      "url": "http://www.thinkboxsoftware.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Tipping Canoe",
+      "url": "http://www.tippingcanoe.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Top Hat",
+      "url": "https://tophat.com/work-with-us/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Via Science",
+      "url": "http://www.viascience.com/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Vidyard",
+      "url": "https://www.vidyard.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Vigilant",
+      "url": "http://www.vigilantglobal.com/en/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Visier Inc",
+      "url": "https://www.visier.com/about/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Wiivv",
+      "url": "https://wiivv.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "wrnch",
+      "url": "https://wrnch.com/jobs/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "XIRIS",
+      "url": "http://www.xiris.com/about-us/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Zoocasa",
+      "url": "https://www.zoocasa.com/company/careers",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    },
+    {
+      "company": "Zoom.ai",
+      "url": "https://zoom.ai/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false
+    }
+  ]
+}
