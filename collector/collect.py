@@ -136,6 +136,11 @@ def main():
  old={j['id']:j for j in previous['jobs']}
  with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(board,sources))
  results.append(search_discoveries(old))
+ try:
+  from employer_scan import scan
+  results.extend(scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS))
+ except Exception as exc:
+  results.append(([],dict(company='Official career directory',board='employer:directory',status='error',error=str(exc)[:180])))
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}
  found={}
  for jobs,_ in results:
