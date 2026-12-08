@@ -1,4 +1,4 @@
-import json,re,html,hashlib,urllib.request,urllib.parse
+import json,re,html,hashlib,urllib.request,urllib.parse,urllib.error
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from concurrent.futures import ThreadPoolExecutor
@@ -26,33 +26,68 @@ GTA=r'toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north yo
 ONTARIO=r'\b(?:ontario|toronto|mississauga|brampton|markham|vaughan|oakville|scarborough|north york|richmond hill|etobicoke|burlington|milton|pickering|ajax|oshawa|ottawa|waterloo|kitchener|cambridge|hamilton|guelph|kingston|barrie|windsor|sudbury|thunder bay|st\.? catharines|niagara falls|peterborough|sarnia|brantford|north bay|sault ste\.? marie|orillia|belleville|cornwall|woodstock|chatham|stratford|timmins|newmarket|aurora|whitby|clarington|caledon|halton hills|orangeville|owen sound|brockville|kenora)\b|(?:,\s*ON\b)|(?:london\s*[,–-]\s*(?:on|ontario))'
 CAN=r'\b(?:canada|canadian|ontario|quebec|québec|british columbia|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|vancouver|burnaby|calgary|edmonton|montreal|montréal|ottawa|waterloo|kitchener|winnipeg|halifax|victoria|'+GTA+r')\b'
 SKILLS=['Python','SQL','PostgreSQL','Spark','Snowflake','Databricks','dbt','Airflow','AWS','Azure','GCP','Power BI','Tableau','ETL','RAG','LangChain','PyTorch','TensorFlow','LLM','Docker','Kubernetes','Excel']
+ALIASES['Data Engineer'] += ['big data developer','ingénieur de données','ingénieur des données','data and ai engineer','data & ai engineer','data warehouse engineer']
+ALIASES['Database Developer'] += ['database analyst','database administrator','database application developer','développeur de bases de données']
+ALIASES['PostgreSQL Developer'] += ['postgresql database engineer','postgresql database administrator','postgresql dba','postgres dba','administrateur de bases de données postgresql']
+ALIASES['Data Analyst'] += ['business data analyst','information technology data analyst','analyste des données']
+ALIASES['AI Business Analyst'] += ['business analyst - genai','business analyst – genai','business analyst - ai','business analyst, ai','data & ai business analyst','ai business consultant']
+ALIASES['AI Implementation Specialist'] += ['ai implementation strategist','ai implementation and integration manager','ai process lead']
+ALIASES['AI Engineer'] += ['ai/ml engineer','ml/ai engineer','system software engineer - ai','forward deployed ai engineer']
+ALIASES['AI Evaluation Engineer'] += ['ai model evaluation','ai evaluation analyst','ai evaluation researcher']
+ALIASES['ETL Developer'] += ['data migration engineer','etl senior developer','etl/elt developer']
 def role(title):
  matches=[(len(a),r) for r in ROLES for a in [r]+ALIASES.get(r,[]) if re.search(r'\b'+re.escape(a)+r'\b',title,re.I)]
  if matches:return max(matches)[1]
-def canadian(loc):return bool(re.search(CAN,loc,re.I) or re.search(ONTARIO,loc,re.I))
+def canadian(loc):
+ if not loc:return False
+ if re.search(r'\b(?:canada|canadian)\b',loc,re.I):return True
+ # A US state/country suffix must not turn Ontario, California into Ontario, Canada.
+ if re.search(r'\b(?:united states|usa|california)\b|,\s*(?:CA|NY|TX|MA|WA|FL|IL|NJ|OH|MI|PA|GA|NC|OR|AZ|CO|VA|MD|IN|WI|MN|TN|UT)\b',loc):return False
+ return bool(re.search(CAN,loc,re.I) or re.search(ONTARIO,loc,re.I) or re.search(r'\b(?:yukon|nunavut|northwest territories|prince edward island|regina|saskatoon|fredericton|moncton|saint john|kelowna|surrey|richmond|whitehorse|yellowknife|iqaluit|charlottetown|st\.? john.s|red deer|lethbridge|kamloops|nanaimo|gatineau|laval|sherbrooke|trois-rivières)\b|,\s*(?:BC|AB|SK|MB|ON|QC|NB|NS|PE|NL|NT|NU|YT)\b',loc,re.I))
+def himalayas_entries():
+ entries=[]; warnings=[]
+ # Page fairly across all titles before reading deeper pages; public allowance is shared.
+ pending=set(ROLES)
+ for page_no in range(1,6):
+  for target in ROLES:
+   if target not in pending:continue
+   query=urllib.parse.urlencode({'q':target,'country':'CA','exclude_worldwide':'true','sort':'recent','page':page_no})
+   try:
+    response=fetch('https://himalayas.app/jobs/api/search?'+query)
+   except Exception as err:
+    warnings.append(str(err)[:120]);return entries,warnings
+   batch=response['jobs'];entries.extend(batch)
+   if not batch or page_no*int(response.get('limit') or 20)>=int(response.get('totalCount') or 0):pending.discard(target)
+  if not pending:break
+ if pending:warnings.append('Five-page per-role cap reached for '+str(len(pending))+' searches')
+ return entries,warnings
 def clean(s):return re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(s or ''))).strip()
 def fetch(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CanadaCareerRadar/1.0','Accept':'application/json'}),timeout=20) as r:return json.load(r)
 def board(src):
  company,typ,slug=src
+ warnings=[]
  try:
   if typ=='greenhouse': entries=fetch('https://boards-api.greenhouse.io/v1/boards/'+slug+'/jobs?content=true')['jobs']
   elif typ=='ashby': entries=fetch('https://api.ashbyhq.com/posting-api/job-board/'+slug)['jobs']
   elif typ=='jobicy': entries=fetch('https://jobicy.com/api/v2/remote-jobs?count=100&geo=canada')['jobs']
   elif typ=='himalayas':
-   entries=[]
-   for target in ROLES:
-    query=urllib.parse.urlencode({'q':target,'country':'CA','exclude_worldwide':'true','sort':'recent'})
-    entries.extend(fetch('https://himalayas.app/jobs/api/search?'+query)['jobs'])
+   entries,warnings=himalayas_entries()
   elif typ=='arbeitnow': entries=fetch('https://www.arbeitnow.com/api/job-board-api')['data']
   elif typ=='remoteok': entries=[j for j in fetch('https://remoteok.com/api') if j.get('position')]
   elif typ=='smartrecruiters':
    entries=[]
    for offset in range(0,1000,100):
-    page=fetch('https://api.smartrecruiters.com/v1/companies/'+slug+'/postings?limit=100&offset='+str(offset))
+    page=fetch('https://api.smartrecruiters.com/v1/companies/'+slug+'/postings?country=ca&limit=100&offset='+str(offset))
     entries.extend(page['content'])
     if len(entries)>=page['totalFound'] or not page['content']:break
-  else: entries=fetch('https://api.lever.co/v0/postings/'+slug+'?mode=json&limit=300')
+  else:
+   entries=[]
+   for skip in range(0,3000,100):
+    batch=fetch('https://api.lever.co/v0/postings/'+slug+'?mode=json&limit=100&skip='+str(skip))
+    entries.extend(batch)
+    if len(batch)<100:break
+   else:warnings.append('Lever 3000-posting cap reached')
   jobs=[]
   for j in entries:
    if typ=='greenhouse':title=j['title'];loc=(j.get('location') or {}).get('name','');url=j.get('absolute_url');desc=j.get('content');posted=None
@@ -66,13 +101,13 @@ def board(src):
    elif typ=='arbeitnow':title=j['title'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company_name','Unknown');posted=datetime.fromtimestamp(j['created_at'],timezone.utc).isoformat() if j.get('created_at') else None
    elif typ=='remoteok':title=j['position'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company','Unknown');posted=j.get('date')
    elif typ=='smartrecruiters':
-    title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url='https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
+    title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url=j.get('postingUrl') or 'https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
    else:title=j['text'];loc='; '.join((j.get('categories') or {}).get('allLocations') or [(j.get('categories') or {}).get('location','')]);url=j.get('hostedUrl');desc=j.get('descriptionPlain');posted=datetime.fromtimestamp(j['createdAt']/1000,timezone.utc).isoformat() if j.get('createdAt') else None
    r=role(title)
    if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
    jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok','himalayas') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
-  return jobs,dict(company=src[0],board=typ+':'+slug,status='ok',matches=len(jobs))
+  return jobs,dict(company=src[0],board=typ+':'+slug,status='partial' if warnings else 'ok',matches=len(jobs),**({'error':'; '.join(warnings)} if warnings else {}))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
 def search_discoveries(old=None):
  old=old or {}
