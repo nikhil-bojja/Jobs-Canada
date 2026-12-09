@@ -129,6 +129,30 @@ def search_discoveries(old=None):
   if not url.startswith('https://') or not canadian(loc):continue
   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=provider,board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote='remote' in loc.lower(),deadline=deadline,verification='Indexed web discovery; confirm open on source',discovered_at=discovered_date.isoformat()))
  return jobs,dict(company='Web search discoveries',board='web:manual',status='ok',matches=len(jobs))
+def parse_time(value):
+ if not isinstance(value,str):return None
+ try:
+  t=datetime.fromisoformat(value.replace('Z','+00:00'))
+  return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+ except ValueError:return None
+def expired(job,now):
+ value=job.get('deadline')
+ if not value:return False
+ try:return datetime.fromisoformat(str(value).replace('Z','+00:00')).date()<now.date()
+ except ValueError:return False
+def validate_snapshot(snapshot):
+ now=parse_time(snapshot['updated_at'])
+ if not now:raise ValueError('Missing collection timestamp')
+ seen=set()
+ for j in snapshot['jobs']:
+  if not j.get('id') or j['id'] in seen:raise ValueError('Duplicate or missing job ID')
+  seen.add(j['id'])
+  first,last=parse_time(j.get('first_seen')),parse_time(j.get('last_seen'))
+  if not first or not last or not first<=last<=now:raise ValueError('Invalid discovery timestamps for '+j['id'])
+  if j.get('role') not in ROLES or not isinstance(j.get('active'),bool):raise ValueError('Invalid job classification')
+  if any(not isinstance(j.get(k),bool) for k in ('ontario','gta','remote')):raise ValueError('Invalid region flags')
+  if not str(j.get('url','')).startswith('https://'):raise ValueError('Invalid job URL')
+  if j['active'] and expired(j,now):raise ValueError('Expired job still active')
 def main():
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
@@ -145,21 +169,39 @@ def main():
  found={}
  for jobs,_ in results:
   for j in jobs:
-   j.update(first_seen=old.get(j['id'],{}).get('first_seen',stamp),last_seen=stamp,active=True)
+   if expired(j,now):continue
+   prior=old.get(j['id'],{})
+   first=parse_time(prior.get('first_seen'))
+   j.update(first_seen=prior['first_seen'] if first and first<=now else stamp,last_seen=stamp,active=True)
    j['source_links']={j['source']:j['url']}
    if j['id'] not in found:found[j['id']]=j
    else:
     existing=found[j['id']]
     existing['source_links'].update(j['source_links'])
     existing['skills']=sorted(set(existing['skills']+j['skills']))
+    if not existing.get('posted_at') and j.get('posted_at'):existing['posted_at']=j['posted_at']
     existing['also_seen_on']=sorted(set(existing.get('also_seen_on',[])+[j['source']]))
  for k,j in old.items():
-  if k not in found and datetime.fromisoformat(j['first_seen'])>now-timedelta(days=400):
+  first=parse_time(j.get('first_seen'))
+  if k not in found and first and first>now-timedelta(days=400):
    if j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:','himalayas:')):
     if datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=3):j['active']=False
    elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
+   if expired(j,now):j['active']=False
    found[k]=j
  OUT.parent.mkdir(parents=True,exist_ok=True)
- OUT.write_text(json.dumps(dict(updated_at=stamp,last_success=stamp if good else previous.get('last_success'),sources=health,jobs=list(found.values())),ensure_ascii=False))
+ finished=datetime.now(timezone.utc);completed=finished.isoformat()
+ observed=[parse_time(j.get('first_seen')) for j in found.values()]
+ prior_start=parse_time(previous.get('history_started_at'))
+ if prior_start:observed.append(prior_start)
+ start=min([x for x in observed if x and x<=finished],default=now)
+ # A cached web-search file alone is not evidence that a live feed succeeded.
+ live_good={h['board'] for h in health if h['status']=='ok' and h['board']!='web:manual'}
+ if not live_good and previous.get('jobs'):raise RuntimeError('No live sources responded; retain previous published snapshot')
+ runs=[r for r in previous.get('collection_runs',[]) if parse_time(r.get('completed_at')) and parse_time(r['completed_at'])>finished-timedelta(days=400)]
+ runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old for k in found)))
+ snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()))
+ validate_snapshot(snapshot)
+ temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
  print(f'{len(good)}/{len(sources)} sources successful; {sum(j["active"] for j in found.values())} active jobs')
 if __name__=='__main__':main()
