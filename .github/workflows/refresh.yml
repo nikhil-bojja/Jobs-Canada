@@ -30,6 +30,7 @@ jobs:
       - run: python collector/market.py
       - run: node --check docs/app.js && node --check docs/market.js && node --check docs/company.js
       - run: node tests/test_company.js
+      - run: node tests/test_dashboard.js
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -70,8 +71,13 @@ jobs:
                   assert 'company-intelligence' in get('')
                   assert 'CompanyIntel' in get('company.js')
                   assert 'CompanyIntel.render' in get('app.js')
+                  assert 'historyInfo' in get('company.js?v=2')
+                  assert 'Refresh overdue' in get('app.js?v=9')
+                  assert 'company.js?v=2' in get('')
                   data = json.loads(get('data/jobs.json'))
                   assert data['last_success'] and any(s['status']=='ok' for s in data['sources'])
+                  assert data['history_started_at'] and data['collection_runs']
+                  assert len({j['id'] for j in data['jobs']}) == len(data['jobs'])
                   assert all(j['url'].startswith('https://') for j in data['jobs'])
                   print('Public HTML, JavaScript and job feed verified:', len(data['jobs']), 'jobs')
                   break
