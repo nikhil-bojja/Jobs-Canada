@@ -1740,5 +1740,23 @@
     null,
     "Data Analyst",
     "2026-12-12"
+  ],
+  [
+    "Data Engineer",
+    "Davies North America",
+    "Halifax, Nova Scotia",
+    "https://ca.linkedin.com/jobs/view/data-engineer-at-davies-north-america-4501528379",
+    "2026-12-31",
+    null,
+    "2026-12-12"
+  ],
+  [
+    "Azure Data Engineer",
+    "Pacer Group",
+    "Toronto, Ontario",
+    "https://ca.linkedin.com/jobs/view/azure-data-engineer-at-pacer-group-4494859657",
+    "2026-12-31",
+    "Data Engineer",
+    "2026-12-12"
   ]
 ]
