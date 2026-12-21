@@ -290,8 +290,8 @@ def validate_snapshot(snapshot):
   if not str(j.get('url','')).startswith('https://'):raise ValueError('Invalid job URL')
   if j['active'] and expired(j,now):raise ValueError('Expired job still active')
 def main():
- try:from .intelligence import enrich_jobs,planning
- except ImportError:from intelligence import enrich_jobs,planning
+ try:from .intelligence import enrich_jobs,planning,normalize_agent_runs
+ except ImportError:from intelligence import enrich_jobs,planning,normalize_agent_runs
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
  discovery_path=ROOT/'collector/search_discoveries.json'
@@ -361,7 +361,10 @@ def main():
  if not live_good and previous.get('jobs'):raise RuntimeError('No live sources responded; retain previous published snapshot')
  runs=[r for r in previous.get('collection_runs',[]) if parse_time(r.get('completed_at')) and parse_time(r['completed_at'])>finished-timedelta(days=400)]
  runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old and not j.get('duplicate_of') for k,j in found.items())))
- snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health),search_plan=planning(found.values(),ROLES,finished))
+ agent_path=ROOT/'collector/agent_runs.json'
+ try:agent_runs=normalize_agent_runs(json.loads(agent_path.read_text())) if agent_path.exists() else []
+ except (OSError,ValueError):agent_runs=normalize_agent_runs(previous.get('agent_runs',[]))
+ snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health),search_plan=planning(found.values(),ROLES,finished,agent_runs),agent_runs=agent_runs)
  validate_snapshot(snapshot)
  temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
  print(f'{len(good)}/{len(sources)} sources successful; {sum(j["active"] for j in found.values())} active jobs')

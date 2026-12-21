@@ -40,7 +40,36 @@ def enrich_jobs(jobs):
  for j in jobs:
   j['province_codes']=provinces(j)
   j['seniority_hint']=seniority(j.get('title'))
-def planning(jobs,roles,now):
+def normalize_agent_runs(rows):
+ # Use recorded executions, never planned queries as search outcomes.
+ clean=[];seen=set()
+ for r in rows if isinstance(rows,list) else []:
+  if not isinstance(r,dict):continue
+  try:
+   stamp=datetime.fromisoformat(r['completed_at'].replace('Z','+00:00'))
+   if not stamp.tzinfo:continue
+   key=stamp.astimezone(timezone.utc).isoformat()
+  except (KeyError,ValueError,TypeError,AttributeError):continue
+  if key in seen:continue
+  lanes={}
+  for name,counts in (r.get('by_provider') or {}).items() if isinstance(r.get('by_provider'),dict) else []:
+   if not isinstance(name,str) or not isinstance(counts,dict):continue
+   keys=('queries','checked','new_urls','new_vacancies','reconfirmed','duplicates','rejected')
+   if any(type(counts.get(k)) is not int or counts[k]<0 for k in keys):continue
+   if counts['new_vacancies']>counts['new_urls'] or sum(counts[k] for k in ('new_urls','reconfirmed','duplicates','rejected'))>counts['checked']:continue
+   lanes[name[:80]]={k:counts[k] for k in keys}
+  if not lanes:continue
+  seen.add(key)
+  clean.append(dict(completed_at=key,by_provider=lanes,summary=str(r.get('summary',''))[:300],next_action=str(r.get('next_action',''))[:300],commit=str(r.get('commit',''))[:64]))
+ return sorted(clean,key=lambda x:x['completed_at'])[-80:]
+def search_learning(runs):
+ totals={}
+ for r in normalize_agent_runs(runs)[-24:]:
+  for p,lane in r['by_provider'].items():
+   t=totals.setdefault(p,Counter())
+   t.update(lane)
+ return {p:dict(v,verified_yield=round(v['new_vacancies']/v['queries'],3) if v['queries'] else None) for p,v in totals.items()}
+def planning(jobs,roles,now,agent_runs=None):
  active=[j for j in jobs if j.get('active')]
  by_region={r:0 for r in REGIONS}
  by_role={r:0 for r in roles}
@@ -71,4 +100,11 @@ def planning(jobs,roles,now):
  for i,host in enumerate(('job-boards.greenhouse.io','jobs.ashbyhq.com','jobs.lever.co','jobs.smartrecruiters.com','apply.workable.com','recruitee.com','pinpointhq.com')):
   r=role_order[(slot+i)%len(role_order)]
   queries.append(dict(provider='Employer ATS',role=r,region='remote' if i%2 else 'ON',query='site:'+host+' "'+r+'" '+('Canada remote' if i%2 else 'Ontario Canada'),priority='new employer'))
- return dict(generated_at=now.isoformat(),active_by_region=by_region,active_by_provider=by_provider,active_by_role=by_role,queries=queries)
+ # Preserve provider exploration; add a bounded measured-yield lane.
+ learning=search_learning(agent_runs or [])
+ productive=sorted((p for p,v in learning.items() if p in PROVIDERS and v['queries']>=3 and v['new_vacancies']>0),key=lambda p:(-learning[p]['verified_yield'],by_provider[p],p))
+ for n,p in enumerate(productive[:3]):
+  r=role_order[(slot+n+3)%len(role_order)]
+  g=main_regions[(slot+n+2)%len(main_regions)]
+  queries.append(dict(provider=p,role=r,region=g,query='site:'+PROVIDERS[p]+' "'+r+'" '+REGIONS[g]+' hiring',priority='measured yield'))
+ return dict(generated_at=now.isoformat(),active_by_region=by_region,active_by_provider=by_provider,active_by_role=by_role,queries=queries,learning=learning)

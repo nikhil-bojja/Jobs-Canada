@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timezone
-from collector.intelligence import provinces, seniority, enrich_jobs, planning
+from collector.intelligence import provinces, seniority, enrich_jobs, planning, normalize_agent_runs, search_learning
 from collector.collect import ROLES, expand_sources, real_vacancy
 class TestIntelligence(unittest.TestCase):
  def test_provinces(self):
@@ -32,3 +32,12 @@ class TestIntelligence(unittest.TestCase):
   self.assertFalse(real_vacancy('AI Trainer - Physician'))
   self.assertTrue(real_vacancy('AI Evaluation Engineer','Build evaluation pipelines with Python.'))
   self.assertTrue(real_vacancy('Data Engineer','We have a current opening.'))
+
+ def test_learning_from_actual_runs(self):
+  row=dict(completed_at='2026-12-20T18:00:00+00:00',by_provider={'Job Bank':dict(queries=4,checked=5,new_urls=2,new_vacancies=2,reconfirmed=1,duplicates=1,rejected=1)})
+  self.assertEqual(len(normalize_agent_runs([row,row,{}])),1)
+  self.assertEqual(search_learning([row])['Job Bank']['verified_yield'],0.5)
+  p=planning([],ROLES,datetime(2026,12,20,tzinfo=timezone.utc),[row])
+  self.assertEqual(len(p['queries']),21)
+  self.assertEqual(p['queries'][-1]['priority'],'measured yield')
+  self.assertEqual(len(planning([],ROLES,datetime(2026,12,20,tzinfo=timezone.utc),[])['queries']),20)
