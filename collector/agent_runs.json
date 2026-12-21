@@ -1,1 +1,136 @@
-[]
+[
+  {
+    "completed_at": "2026-12-21T13:45:20.332Z",
+    "by_provider": {
+      "Workopolis": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Job Bank": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Jobillico": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Wellfound": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Glassdoor": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "ZipRecruiter": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Eluta": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Monster": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Talent.com": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "LinkedIn": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Indeed": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "CareerBeacon": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Jobs.ca": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Employer ATS": {
+        "queries": 5,
+        "checked": 5,
+        "new_urls": 3,
+        "new_vacancies": 2,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 2
+      }
+    },
+    "summary": "18 public queries; five employer postings inspected, three verified application forms committed, one of these a probable alternate link; Conviva rejected for conflicting US onsite requirement, Aleph application evidence insufficient.",
+    "next_action": "Verify older December 7–10 rows and prioritize Saskatchewan and Atlantic Canada; inspect newly triggered CI.",
+    "commit": "1ac0972912caccf6a3d6db8d49143a3a4cc114f9"
+  }
+]
