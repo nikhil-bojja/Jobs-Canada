@@ -1,5 +1,5 @@
 import unittest
-from collector.collect import role,canadian,clean,validate_snapshot,expired
+from collector.collect import role,canadian,clean,validate_snapshot,expired,expand_sources,canonical_posting_url,deduplicate_active_urls
 from datetime import datetime,timezone
 class TestCollector(unittest.TestCase):
  def test_roles(self):
@@ -10,6 +10,24 @@ class TestCollector(unittest.TestCase):
   self.assertEqual(role('GenAI Business Analyst'),'AI Business Analyst')
   self.assertEqual(role('PostgreSQL Database Engineer'),'PostgreSQL Developer')
   self.assertEqual(role('Ingénieur des données'),'Data Engineer')
+ def test_extended_aliases(self):
+  self.assertEqual(role('Développeur SQL'),'SQL Developer')
+  self.assertEqual(role('Ingenieur qualite des donnees'),'Data Quality Engineer')
+  self.assertEqual(role('AI Enablement Specialist'),'AI Implementation Specialist')
+  self.assertEqual(role('Senior Data Analytics Developer'),'Analytics Engineer')
+ def test_curated_ats_expansion(self):
+  seeds=[['Example','greenhouse','example']]
+  discoveries=[['Data Engineer','Example','Canada','https://job-boards.greenhouse.io/example/jobs/1'],['Data Analyst','New','Canada','https://jobs.ashbyhq.com/new/123'],['Data Analyst','Fake','Canada','https://jobs.ashbyhq.com.evil.com/fake/123']]
+  self.assertEqual(expand_sources(seeds,discoveries),seeds+[['New','ashby','new']])
+ def test_canonical_duplicate(self):
+  self.assertEqual(canonical_posting_url('https://ca.indeed.com/viewjob?utm_source=x&jk=123#top'),'https://ca.indeed.com/viewjob?jk=123')
+  self.assertNotEqual(canonical_posting_url('https://ca.indeed.com/viewjob?jk=123'),canonical_posting_url('https://ca.indeed.com/viewjob?jk=456'))
+  j=dict(active=True,source='Official career page',source_links={},skills=[],first_seen='2026-12-01',url='https://example.com/job/1')
+  a={'a':dict(j,id='a'),'b':dict(j,id='b',url=j['url']+'?utm_source=test')}
+  deduplicate_active_urls(a)
+  self.assertTrue(a['a']['active'])
+  self.assertFalse(a['b']['active'])
+  self.assertEqual(a['b']['duplicate_of'],'a')
  def test_location(self):
   self.assertTrue(canadian('Toronto, Ontario'))
   self.assertTrue(canadian('Remote - Canada'))

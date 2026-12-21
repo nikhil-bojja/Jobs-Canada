@@ -1,4 +1,4 @@
-import json,re,html,hashlib,urllib.request,urllib.parse,urllib.error
+import json,re,html,hashlib,unicodedata,urllib.request,urllib.parse,urllib.error
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from concurrent.futures import ThreadPoolExecutor
@@ -35,8 +35,29 @@ ALIASES['AI Implementation Specialist'] += ['ai implementation strategist','ai i
 ALIASES['AI Engineer'] += ['ai/ml engineer','ml/ai engineer','system software engineer - ai','forward deployed ai engineer']
 ALIASES['AI Evaluation Engineer'] += ['ai model evaluation','ai evaluation analyst','ai evaluation researcher']
 ALIASES['ETL Developer'] += ['data migration engineer','etl senior developer','etl/elt developer']
+EXTRA_ALIASES={
+ 'Analytics Engineer':['analytics developer','data analytics developer','bi developer','bi systems developer','développeur bi','ingénieur analytique'],
+ 'SQL Developer':['développeur sql','développeur pl/sql'],
+ 'PostgreSQL Developer':['développeur postgresql','administrateur postgresql'],
+ 'ETL Developer':['développeur etl','développeur elt'],
+ 'Data Quality Engineer':['ingénieur qualité des données','analyste qualité des données'],
+ 'Data Analyst':['analyste bi','analyste données','analyste en données','analyste en intelligence d’affaires'],
+ 'AI Engineer':['ingénieur ia','ingénieur en intelligence artificielle','développeur ia','développeur en intelligence artificielle','ai platform engineer','ai enablement engineer'],
+ 'Generative AI Engineer':['ingénieur ia générative','développeur ia générative'],
+ 'AI Evaluation Engineer':['ingénieur évaluation ia','llm evaluation specialist','ai model evaluator','ai evaluation developer'],
+ 'AI Quality Analyst':['analyste qualité ia','ai qa specialist','ai quality assurance engineer','ai qa engineers'],
+ 'AI Business Analyst':['analyste d’affaires ia','analyste affaires intelligence artificielle','data analytics and ai business consultant'],
+ 'AI Implementation Specialist':['ai enablement specialist','ai adoption lead','ai enablement lead','ai adoption and enablement','ai automation specialist','spécialiste ia et automatisation','spécialiste adoption ia','spécialiste intégration ia'],
+ 'AI Solutions Consultant':['consultant solutions ia','conseiller intelligence artificielle','architecte de solutions ia','ai advisory consultant'],
+ 'Data Engineer':['ingénieur données','développeur de données','data operations engineer','data developer']}
+for _r,_aliases in EXTRA_ALIASES.items():ALIASES[_r].extend(_aliases)
+def normalized_title(value):
+ value=unicodedata.normalize('NFKD',str(value).casefold())
+ value=''.join(ch for ch in value if not unicodedata.combining(ch))
+ return re.sub(r'[^\w]+',' ',value).strip()
 def role(title):
- matches=[(len(a),r) for r in ROLES for a in [r]+ALIASES.get(r,[]) if re.search(r'\b'+re.escape(a)+r'\b',title,re.I)]
+ title=normalized_title(title)
+ matches=[(len(normalized_title(a)),r) for r in ROLES for a in [r]+ALIASES.get(r,[]) if re.search(r'\b'+re.escape(normalized_title(a))+r'\b',title)]
  if matches:return max(matches)[1]
 def canadian(loc):
  if not loc:return False
@@ -109,6 +130,42 @@ def board(src):
    jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok','himalayas') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='partial' if warnings else 'ok',matches=len(jobs),**({'error':'; '.join(warnings)} if warnings else {}))
  except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
+def expand_sources(sources, discoveries):
+ # Only known public ATS APIs, inferred from curated direct posting URLs.
+ hosts={'job-boards.greenhouse.io':'greenhouse','boards.greenhouse.io':'greenhouse','jobs.ashbyhq.com':'ashby','jobs.lever.co':'lever','jobs.smartrecruiters.com':'smartrecruiters'}
+ result=list(sources)
+ seen={(typ,slug.casefold()) for _,typ,slug in result}
+ for row in discoveries:
+  if not isinstance(row,list) or len(row)<4 or not isinstance(row[3],str):continue
+  p=urllib.parse.urlsplit(row[3]);bits=p.path.strip('/').split('/')
+  typ=hosts.get(p.hostname)
+  if p.scheme!='https' or not typ or len(bits)<2 or not re.fullmatch(r'[A-Za-z0-9_-]+',bits[0]):continue
+  key=(typ,bits[0].casefold())
+  if key not in seen:
+   result.append([row[1],typ,bits[0]]);seen.add(key)
+ return result
+def canonical_posting_url(url):
+ # Remove only tracking parameters, preserving vacancy identifiers.
+ p=urllib.parse.urlsplit(url)
+ tracking={'trk','trackingid','refid','gclid','fbclid','mc_cid','mc_eid'}
+ query=[(k,v) for k,v in urllib.parse.parse_qsl(p.query,keep_blank_values=True) if not k.casefold().startswith('utm_') and k.casefold() not in tracking]
+ return urllib.parse.urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip('/') or '/',urllib.parse.urlencode(sorted(query)),''))
+def deduplicate_active_urls(found):
+ groups={}
+ for j in found.values():
+  if j.get('active'):
+   j.pop('duplicate_of',None)
+   groups.setdefault(canonical_posting_url(j['url']),[]).append(j)
+ for jobs in groups.values():
+  if len(jobs)<2:continue
+  jobs.sort(key=lambda j:(j['first_seen'],j['id']))
+  keep=jobs[0]
+  for j in jobs[1:]:
+   keep.setdefault('source_links',{}).update({k:v for k,v in j.get('source_links',{}).items() if k not in keep.get('source_links',{})})
+   keep['also_seen_on']=sorted(set(keep.get('also_seen_on',[])+j.get('also_seen_on',[])+[j['source']]))
+   keep['skills']=sorted(set(keep.get('skills',[])+j.get('skills',[])))
+   j['active']=False;j['duplicate_of']=keep['id']
+ return found
 def search_discoveries(old=None):
  old=old or {}
  path=ROOT/'collector/search_discoveries.json'
@@ -156,6 +213,8 @@ def validate_snapshot(snapshot):
 def main():
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
+ discovery_path=ROOT/'collector/search_discoveries.json'
+ sources=expand_sources(sources,json.loads(discovery_path.read_text()) if discovery_path.exists() else [])
  previous=json.loads(OUT.read_text()) if OUT.exists() else {'jobs':[]}
  old={j['id']:j for j in previous['jobs']}
  with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(board,sources))
@@ -172,13 +231,19 @@ def main():
    if expired(j,now):continue
    prior=old.get(j['id'],{})
    first=parse_time(prior.get('first_seen'))
-   j.update(first_seen=prior['first_seen'] if first and first<=now else stamp,last_seen=stamp,active=True)
+   # A cached discovery is not a new live verification.
+   evidence=parse_time(j.get('discovered_at')) if j.get('board')=='web:manual' else now
+   evidence=min(evidence or now,now)
+   first=min(first,evidence) if first and first<=now else evidence
+   j.update(first_seen=first.isoformat(),last_seen=evidence.isoformat(),active=True)
    j['source_links']={j['source']:j['url']}
    if j['id'] not in found:found[j['id']]=j
    else:
     existing=found[j['id']]
     existing['source_links'].update(j['source_links'])
     existing['skills']=sorted(set(existing['skills']+j['skills']))
+    existing['first_seen']=min(existing['first_seen'],j['first_seen'])
+    existing['last_seen']=max(existing['last_seen'],j['last_seen'])
     if not existing.get('posted_at') and j.get('posted_at'):existing['posted_at']=j['posted_at']
     existing['also_seen_on']=sorted(set(existing.get('also_seen_on',[])+[j['source']]))
  for k,j in old.items():
@@ -189,6 +254,7 @@ def main():
    elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
    if expired(j,now):j['active']=False
    found[k]=j
+ deduplicate_active_urls(found)
  OUT.parent.mkdir(parents=True,exist_ok=True)
  finished=datetime.now(timezone.utc);completed=finished.isoformat()
  observed=[parse_time(j.get('first_seen')) for j in found.values()]
@@ -199,7 +265,7 @@ def main():
  live_good={h['board'] for h in health if h['status']=='ok' and h['board']!='web:manual'}
  if not live_good and previous.get('jobs'):raise RuntimeError('No live sources responded; retain previous published snapshot')
  runs=[r for r in previous.get('collection_runs',[]) if parse_time(r.get('completed_at')) and parse_time(r['completed_at'])>finished-timedelta(days=400)]
- runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old for k in found)))
+ runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old and not j.get('duplicate_of') for k,j in found.items())))
  snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()))
  validate_snapshot(snapshot)
  temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
