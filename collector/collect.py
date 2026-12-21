@@ -1,4 +1,4 @@
-import json,re,html,hashlib,unicodedata,time,urllib.request,urllib.parse,urllib.error
+import json,re,html,hashlib,unicodedata,time,email.utils,urllib.request,urllib.parse,urllib.error
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from concurrent.futures import ThreadPoolExecutor
@@ -170,7 +170,16 @@ def board(src):
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
    jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok','himalayas') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='partial' if warnings else 'ok',matches=len(jobs),**({'error':'; '.join(warnings)} if warnings else {}))
- except Exception as e:return [],dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
+ except Exception as e:
+  failure=dict(company=src[0],board=typ+':'+slug,status='error',error=str(e)[:180])
+  if isinstance(e,urllib.error.HTTPError):
+   value=e.headers.get('Retry-After') if e.headers else None
+   if value:
+    try:
+     retry=datetime.now(timezone.utc)+timedelta(seconds=max(0,int(value))) if value.isdigit() else email.utils.parsedate_to_datetime(value)
+     if retry.tzinfo:failure['retry_after']=retry.isoformat()
+    except (ValueError,TypeError,OverflowError):pass
+  return [],failure
 def expand_sources(sources, discoveries):
  # Only known public ATS APIs, inferred from curated direct posting URLs.
  hosts={'job-boards.greenhouse.io':'greenhouse','boards.greenhouse.io':'greenhouse','jobs.ashbyhq.com':'ashby','jobs.lever.co':'lever','jobs.smartrecruiters.com':'smartrecruiters'}
@@ -292,17 +301,32 @@ def validate_snapshot(snapshot):
 def main():
  try:from .intelligence import enrich_jobs,planning,normalize_agent_runs
  except ImportError:from intelligence import enrich_jobs,planning,normalize_agent_runs
+ try:from .source_health import prepare,update,source_key
+ except ImportError:from source_health import prepare,update,source_key
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
  discovery_path=ROOT/'collector/search_discoveries.json'
  sources=expand_sources(sources,json.loads(discovery_path.read_text()) if discovery_path.exists() else [])
  previous=json.loads(OUT.read_text()) if OUT.exists() else {'jobs':[]}
  old={j['id']:j for j in previous['jobs']}
- with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(board,sources))
+ source_memory,due_sources,deferred=prepare(sources,previous,now)
+ with ThreadPoolExecutor(max_workers=8) as pool: direct_results=list(pool.map(board,due_sources))
+ source_memory,source_intelligence=update(source_memory,[h for _,h in direct_results],sources,deferred,datetime.now(timezone.utc))
+ # Avoid repeating a configured ATS request during the employer directory scan.
+ direct_cache={source_key(src):result for src,result in zip(due_sources,direct_results)}
+ deferred_set=set(deferred)
+ def employer_board(src):
+  k=source_key(src)
+  if k in deferred_set:return [],dict(company=src[0],board=k,status='error',error='Configured feed deferred by source cooldown')
+  if k in direct_cache:
+   jobs,health=direct_cache[k]
+   return [dict(j) for j in jobs],dict(health)
+  return board(src)
+ results=list(direct_results)
  results.append(search_discoveries(old))
  try:
   from employer_scan import scan
-  results.extend(scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy))
+  results.extend(scan(employer_board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy))
  except Exception as exc:
   results.append(([],dict(company='Official career directory',board='employer:directory',status='error',error=str(exc)[:180])))
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}
@@ -364,7 +388,7 @@ def main():
  agent_path=ROOT/'collector/agent_runs.json'
  try:agent_runs=normalize_agent_runs(json.loads(agent_path.read_text())) if agent_path.exists() else []
  except (OSError,ValueError):agent_runs=normalize_agent_runs(previous.get('agent_runs',[]))
- snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health),search_plan=planning(found.values(),ROLES,finished,agent_runs),agent_runs=agent_runs)
+ snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health),search_plan=planning(found.values(),ROLES,finished,agent_runs),agent_runs=agent_runs,source_memory=source_memory,source_intelligence=source_intelligence)
  validate_snapshot(snapshot)
  temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
  print(f'{len(good)}/{len(sources)} sources successful; {sum(j["active"] for j in found.values())} active jobs')

@@ -72,7 +72,7 @@ jobs:
                   assert 'CompanyIntel' in get('company.js')
                   assert 'CompanyIntel.render' in get('app.js')
                   assert 'historyInfo' in get('company.js?v=3')
-                  assert 'Refresh overdue' in get('app.js?v=11')
+                  assert 'Refresh overdue' in get('app.js?v=12')
                   assert 'company.js?v=3' in get('')
                   data = json.loads(get('data/jobs.json'))
                   assert data['last_success'] and any(s['status']=='ok' for s in data['sources'])
@@ -82,6 +82,9 @@ jobs:
                   assert 'quality-intelligence' in get('')
                   assert 'agent-intelligence' in get('') and 'quick-actions' in get('')
                   assert isinstance(data['agent_runs'],list)
+                  assert 'source-intelligence' in get('')
+                  assert 'source_intelligence' in data and isinstance(data['source_memory'],dict)
+                  assert data['source_intelligence']['attempted']+data['source_intelligence']['deferred']==data['source_intelligence']['configured']
                   assert len({j['id'] for j in data['jobs']}) == len(data['jobs'])
                   assert all(j['url'].startswith('https://') for j in data['jobs'])
                   print('Public HTML, JavaScript and job feed verified:', len(data['jobs']), 'jobs')
