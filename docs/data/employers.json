@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:20:14.818001+00:00",
+  "updated_at": "2026-12-21T03:27:53.020177+00:00",
   "candidate_count": 880,
   "checked_count": 880,
   "career_pages_found": 535,
@@ -9072,146 +9072,14 @@
       "note": "bounded page/time limit reached"
     },
     {
-      "company": "Redgate",
-      "url": "https://www.red-gate.com/our-company/careers/",
+      "company": "Plooto",
+      "url": "https://www.plooto.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/red-gate/5f52d499-4518-42fc-81c8-22e2e3cc1b4b/application",
+      "career_url": "https://jobs.lever.co/plooto",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.038634+00:00",
-      "note": "No supported job data exposed in inspected pages"
-    },
-    {
-      "company": "KOHO",
-      "url": "https://www.koho.ca/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/koho",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.031267+00:00"
-    },
-    {
-      "company": "Percona",
-      "url": "https://www.percona.com/about-percona/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.082285+00:00"
-    },
-    {
-      "company": "Starburst",
-      "url": "https://www.starburst.io/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/starbursttalentcommunity/jobs/5406533008",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.782520+00:00"
-    },
-    {
-      "company": "Netlify",
-      "url": "https://www.netlify.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/netlify/jobs/4224129002",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.764911+00:00"
-    },
-    {
-      "company": "Acquia",
-      "url": "https://www.acquia.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/acquia/jobs/8000008",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.774078+00:00"
-    },
-    {
-      "company": "Visier Inc",
-      "url": "https://www.visier.com/about/careers/",
-      "origin": "CanadianTech (MIT; legacy candidate)",
-      "priority": false,
-      "career_url": "https://jobs.ashbyhq.com/visier/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.958972+00:00"
-    },
-    {
-      "company": "BenchSci",
-      "url": "https://www.benchsci.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/benchsci",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.848395+00:00"
-    },
-    {
-      "company": "Visier",
-      "url": "https://www.visier.com/company/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/visier/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.969422+00:00"
-    },
-    {
-      "company": "Sentry",
-      "url": "https://sentry.io/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/sentry/26d9789b-7546-4091-83de-c7f3410f616a/application",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.865810+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Relay",
-      "url": "https://relayfi.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/relayfi",
-      "status": "ok",
-      "matches": 3,
-      "checked_at": "2026-12-21T03:20:07.251915+00:00"
-    },
-    {
-      "company": "Ahrefs",
-      "url": "https://ahrefs.com/jobs",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6235786004",
-      "status": "ok",
-      "matches": 1,
-      "checked_at": "2026-12-21T03:20:06.820108+00:00"
-    },
-    {
-      "company": "Yugabyte",
-      "url": "https://www.yugabyte.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/yugabyte",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.923330+00:00"
-    },
-    {
-      "company": "SingleStore",
-      "url": "https://www.singlestore.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/singlestore/jobs/609602",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.943050+00:00"
+      "checked_at": "2026-12-21T03:27:45.663459+00:00"
     },
     {
       "company": "deepgenomics",
@@ -9221,7 +9089,138 @@
       "career_url": "https://jobs.lever.co/deepgenomics",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.759752+00:00"
+      "checked_at": "2026-12-21T03:27:45.156685+00:00"
+    },
+    {
+      "company": "Netlify",
+      "url": "https://www.netlify.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/netlify/jobs/4224129002",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.068581+00:00"
+    },
+    {
+      "company": "Acquia",
+      "url": "https://www.acquia.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/acquia/jobs/8000008",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.079290+00:00"
+    },
+    {
+      "company": "Starburst",
+      "url": "https://www.starburst.io/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/starbursttalentcommunity/jobs/5406533008",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.065547+00:00"
+    },
+    {
+      "company": "Wealthsimple",
+      "url": "https://www.wealthsimple.com/en-ca/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/wealthsimple",
+      "status": "ok",
+      "matches": 1,
+      "checked_at": "2026-12-21T03:27:44.989236+00:00"
+    },
+    {
+      "company": "Ahrefs",
+      "url": "https://ahrefs.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/ahrefsjobs/jobs/6235786004",
+      "status": "ok",
+      "matches": 1,
+      "checked_at": "2026-12-21T03:27:45.165963+00:00"
+    },
+    {
+      "company": "AltaML",
+      "url": "https://altaml.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/altaml/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.233289+00:00"
+    },
+    {
+      "company": "BenchSci",
+      "url": "https://www.benchsci.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/benchsci",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.157366+00:00"
+    },
+    {
+      "company": "Sentry",
+      "url": "https://sentry.io/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/sentry/26d9789b-7546-4091-83de-c7f3410f616a/application",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.156400+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Yugabyte",
+      "url": "https://www.yugabyte.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/yugabyte",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.144667+00:00"
+    },
+    {
+      "company": "SingleStore",
+      "url": "https://www.singlestore.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/singlestore/jobs/609602",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.341755+00:00"
+    },
+    {
+      "company": "Visier Inc",
+      "url": "https://www.visier.com/about/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false,
+      "career_url": "https://jobs.ashbyhq.com/visier/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.022243+00:00"
+    },
+    {
+      "company": "Visier",
+      "url": "https://www.visier.com/company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/visier/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.021825+00:00"
+    },
+    {
+      "company": "Tripadvisor",
+      "url": "https://careers.tripadvisor.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/tripadvisor/jobs/4936629",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.281000+00:00"
     },
     {
       "company": "Continental",
@@ -9231,7 +9230,7 @@
       "career_url": "https://jobs.smartrecruiters.com/Continental/744000155826001-bestdrive-non-cdl-delivery-driver?oga=true",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.990406+00:00",
+      "checked_at": "2026-12-21T03:27:45.267108+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9242,48 +9241,7 @@
       "career_url": "https://job-boards.greenhouse.io/similarweb/jobs/4880149",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.010906+00:00"
-    },
-    {
-      "company": "Tripadvisor",
-      "url": "https://careers.tripadvisor.com/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/tripadvisor/jobs/4936629",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.979608+00:00"
-    },
-    {
-      "company": "Wealthsimple",
-      "url": "https://www.wealthsimple.com/en-ca/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/wealthsimple",
-      "status": "ok",
-      "matches": 1,
-      "checked_at": "2026-12-21T03:20:06.803532+00:00"
-    },
-    {
-      "company": "NielsenIQ",
-      "url": "https://nielseniq.com/global/en/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165801743-software-engineer-nodejs-java-spring-boot-",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.120517+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Plooto",
-      "url": "https://www.plooto.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/plooto",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.750665+00:00"
+      "checked_at": "2026-12-21T03:27:45.337060+00:00"
     },
     {
       "company": "Dataiku",
@@ -9293,17 +9251,38 @@
       "career_url": "https://job-boards.greenhouse.io/dataiku",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.025694+00:00"
+      "checked_at": "2026-12-21T03:27:45.278886+00:00"
     },
     {
-      "company": "Talkdesk",
-      "url": "https://www.talkdesk.com/careers/",
+      "company": "KOHO",
+      "url": "https://www.koho.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/7613717",
+      "career_url": "https://jobs.ashbyhq.com/koho",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.178771+00:00"
+      "checked_at": "2026-12-21T03:27:45.036600+00:00"
+    },
+    {
+      "company": "Redgate",
+      "url": "https://www.red-gate.com/our-company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/red-gate/5f52d499-4518-42fc-81c8-22e2e3cc1b4b/application",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.045832+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Percona",
+      "url": "https://www.percona.com/about-percona/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/percona/01fe8a03-ba07-4419-b8d5-42c3c74c0b4b",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.071636+00:00"
     },
     {
       "company": "Canva",
@@ -9313,28 +9292,28 @@
       "career_url": "https://jobs.smartrecruiters.com/Canva/6000000001589703-head-of-social-north-america?oga=true",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.103913+00:00",
+      "checked_at": "2026-12-21T03:27:45.337202+00:00",
       "note": "bounded page/time limit reached"
     },
     {
-      "company": "AltaML",
-      "url": "https://altaml.com/careers/",
+      "company": "Versapay",
+      "url": "https://www.versapay.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.lever.co/altaml/",
+      "career_url": "https://jobs.lever.co/versapay",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:06.836635+00:00"
+      "checked_at": "2026-12-21T03:27:45.384543+00:00"
     },
     {
-      "company": "Paramount",
-      "url": "https://careers.paramount.com/",
+      "company": "NielsenIQ",
+      "url": "https://nielseniq.com/global/en/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.lever.co/skydance/",
+      "career_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165801743-software-engineer-nodejs-java-spring-boot-",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.833510+00:00",
+      "checked_at": "2026-12-21T03:27:45.291712+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9345,18 +9324,17 @@
       "career_url": "https://jobs.ashbyhq.com/jane",
       "status": "ok",
       "matches": 3,
-      "checked_at": "2026-12-21T03:20:07.173807+00:00"
+      "checked_at": "2026-12-21T03:27:45.022305+00:00"
     },
     {
-      "company": "SAP",
-      "url": "https://jobs.sap.com/",
+      "company": "Talkdesk",
+      "url": "https://www.talkdesk.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165850659-sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc?oga=true",
+      "career_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/7613717",
       "status": "ok",
-      "matches": 1,
-      "checked_at": "2026-12-21T03:20:07.325484+00:00",
-      "note": "bounded page/time limit reached"
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.420693+00:00"
     },
     {
       "company": "Mixpanel",
@@ -9366,47 +9344,28 @@
       "career_url": "https://job-boards.greenhouse.io/mixpanel",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.207289+00:00"
+      "checked_at": "2026-12-21T03:27:45.036670+00:00"
     },
     {
-      "company": "Fullscript",
-      "url": "https://fullscript.com/careers",
+      "company": "Relay",
+      "url": "https://relayfi.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.lever.co/fullscript/0011a5a5-66ef-4bb8-aca5-fc2e2294b1f2",
+      "career_url": "https://jobs.ashbyhq.com/relayfi",
       "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.508643+00:00"
+      "matches": 3,
+      "checked_at": "2026-12-21T03:27:45.636815+00:00"
     },
     {
-      "company": "Pelmorex",
-      "url": "https://www.pelmorex.com/careers/",
+      "company": "SAP",
+      "url": "https://jobs.sap.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.lever.co/pelmorex",
+      "career_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165850659-sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc?oga=true",
       "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.131882+00:00"
-    },
-    {
-      "company": "Verint",
-      "url": "https://www.verint.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/verint",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.636939+00:00"
-    },
-    {
-      "company": "Versapay",
-      "url": "https://www.versapay.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/versapay",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.111016+00:00"
+      "matches": 1,
+      "checked_at": "2026-12-21T03:27:45.566988+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Smartsheet",
@@ -9416,8 +9375,18 @@
       "career_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8399893",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.485996+00:00",
+      "checked_at": "2026-12-21T03:27:45.628557+00:00",
       "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Verint",
+      "url": "https://www.verint.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/verint",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.745097+00:00"
     },
     {
       "company": "StackAdapt",
@@ -9427,7 +9396,7 @@
       "career_url": "https://job-boards.greenhouse.io/stackadapt",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.637355+00:00"
+      "checked_at": "2026-12-21T03:27:45.071685+00:00"
     },
     {
       "company": "Amplitude",
@@ -9437,17 +9406,17 @@
       "career_url": "https://jobs.ashbyhq.com/amplitude",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.669272+00:00"
+      "checked_at": "2026-12-21T03:27:45.740582+00:00"
     },
     {
-      "company": "Geotab",
-      "url": "https://www.geotab.com/careers/",
+      "company": "Paramount",
+      "url": "https://careers.paramount.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/geotab/jobs/5440939008/",
+      "career_url": "https://jobs.lever.co/skydance/",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:07.931598+00:00",
+      "checked_at": "2026-12-21T03:27:45.266587+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9458,37 +9427,28 @@
       "career_url": "https://jobs.ashbyhq.com/hopper/00393593-765a-44d7-8787-3226e40e1470",
       "status": "ok",
       "matches": 4,
-      "checked_at": "2026-12-21T03:20:07.867076+00:00"
+      "checked_at": "2026-12-21T03:27:45.144771+00:00"
     },
     {
-      "company": "Xero",
-      "url": "https://www.xero.com/careers/",
+      "company": "Geotab",
+      "url": "https://www.geotab.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/xero/form/xero-talent-community",
+      "career_url": "https://job-boards.greenhouse.io/geotab/jobs/5440939008/",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.339837+00:00"
+      "checked_at": "2026-12-21T03:27:45.144799+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
-      "company": "Scale AI",
-      "url": "https://scale.com/careers",
+      "company": "Pelmorex",
+      "url": "https://www.pelmorex.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/scaleai/jobs/4488520005",
+      "career_url": "https://jobs.lever.co/pelmorex",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.392568+00:00"
-    },
-    {
-      "company": "Figma",
-      "url": "https://www.figma.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.555197+00:00"
+      "checked_at": "2026-12-21T03:27:45.433393+00:00"
     },
     {
       "company": "Grafana Labs",
@@ -9498,18 +9458,8 @@
       "career_url": "https://job-boards.greenhouse.io/grafanalabs",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.167908+00:00",
+      "checked_at": "2026-12-21T03:27:45.156470+00:00",
       "note": "No supported job data exposed in inspected pages"
-    },
-    {
-      "company": "Waabi",
-      "url": "https://waabi.ai/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/waabi",
-      "status": "ok",
-      "matches": 1,
-      "checked_at": "2026-12-21T03:20:09.930437+00:00"
     },
     {
       "company": "1Password",
@@ -9519,7 +9469,47 @@
       "career_url": "https://jobs.ashbyhq.com/1password",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:08.182088+00:00"
+      "checked_at": "2026-12-21T03:27:45.156497+00:00"
+    },
+    {
+      "company": "Xero",
+      "url": "https://www.xero.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/xero/form/xero-talent-community",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.914752+00:00"
+    },
+    {
+      "company": "Scale AI",
+      "url": "https://scale.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/scaleai/jobs/4488520005",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.156765+00:00"
+    },
+    {
+      "company": "Fullscript",
+      "url": "https://fullscript.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/fullscript/0011a5a5-66ef-4bb8-aca5-fc2e2294b1f2",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.156794+00:00"
+    },
+    {
+      "company": "Figma",
+      "url": "https://www.figma.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.156827+00:00"
     },
     {
       "company": "Reddit",
@@ -9529,7 +9519,7 @@
       "career_url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
       "status": "ok",
       "matches": 2,
-      "checked_at": "2026-12-21T03:20:09.046220+00:00"
+      "checked_at": "2026-12-21T03:27:45.156861+00:00"
     },
     {
       "company": "Cohere",
@@ -9539,17 +9529,7 @@
       "career_url": "https://jobs.ashbyhq.com/cohere",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:09.089927+00:00"
-    },
-    {
-      "company": "GitLab",
-      "url": "https://about.gitlab.com/jobs/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/gitlab/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-21T03:20:09.676800+00:00"
+      "checked_at": "2026-12-21T03:27:45.156889+00:00"
     },
     {
       "company": "Notion",
@@ -9559,17 +9539,27 @@
       "career_url": "https://jobs.ashbyhq.com/notion/00960f3c-46b6-4ad5-ae6b-4175035b3cb9",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:09.631777+00:00"
+      "checked_at": "2026-12-21T03:27:46.295559+00:00"
     },
     {
-      "company": "OpenAI",
-      "url": "https://openai.com/careers/",
+      "company": "GitLab",
+      "url": "https://about.gitlab.com/jobs/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/openai/form/openai-emt-talent-community",
+      "career_url": "https://job-boards.greenhouse.io/gitlab/",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:11.512149+00:00"
+      "checked_at": "2026-12-21T03:27:45.157421+00:00"
+    },
+    {
+      "company": "Waabi",
+      "url": "https://waabi.ai/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/waabi",
+      "status": "ok",
+      "matches": 1,
+      "checked_at": "2026-12-21T03:27:46.111485+00:00"
     },
     {
       "company": "Long View Systems",
@@ -9579,7 +9569,17 @@
       "career_url": "https://jobs.lever.co/lvs1",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:11.033173+00:00"
+      "checked_at": "2026-12-21T03:27:45.904021+00:00"
+    },
+    {
+      "company": "OpenAI",
+      "url": "https://openai.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/openai/form/openai-emt-talent-community",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-21T03:27:45.233363+00:00"
     },
     {
       "company": "Cloudflare",
@@ -9589,7 +9589,7 @@
       "career_url": "https://boards.greenhouse.io/cloudflare",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:12.086586+00:00",
+      "checked_at": "2026-12-21T03:27:45.233389+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9600,28 +9600,17 @@
       "career_url": "https://job-boards.greenhouse.io/anthropic/jobs/4017331008",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-21T03:20:13.071289+00:00"
+      "checked_at": "2026-12-21T03:27:45.233409+00:00"
     },
     {
       "company": "Cognizant",
       "url": "https://careers.cognizant.com/ca-en/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.cognizant.com/ca-fr/offres-demploi/00071617951/senior-ai-engineer-python/",
+      "career_url": "https://careers.cognizant.com/emea-de/arbeitsplaetze/00071617951/senior-ai-engineer-python/",
       "status": "partial",
       "matches": 8,
-      "checked_at": "2026-12-21T03:20:13.448924+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "RSA Canada",
-      "url": "https://careers.intactfc.com/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://careers.intactfc.com/bilingual-coordinator-human-resources/job/R157328",
-      "status": "partial",
-      "matches": 2,
-      "checked_at": "2026-12-21T03:20:14.816659+00:00",
+      "checked_at": "2026-12-21T03:27:50.624323+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9629,21 +9618,32 @@
       "url": "https://careers.equifax.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.equifax.com/en/jobs/j00180736/data-quality-analyst/",
+      "career_url": "https://careers.equifax.com/en/jobs/j00179893/product-owner-career/",
       "status": "partial",
       "matches": 1,
-      "checked_at": "2026-12-21T03:20:14.331179+00:00",
-      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
+      "checked_at": "2026-12-21T03:27:51.181183+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Intact",
       "url": "https://careers.intactfc.com/jobs",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.intactfc.com/bilingual-coordinator-human-resources/job/R157328",
+      "career_url": "https://careers.intactfc.com/bilingual-associate-sales-customer-service-travel-insurance/job/R157254",
       "status": "partial",
       "matches": 2,
-      "checked_at": "2026-12-21T03:20:14.693441+00:00",
+      "checked_at": "2026-12-21T03:27:53.010918+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "RSA Canada",
+      "url": "https://careers.intactfc.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.intactfc.com/bilingual-associate-sales-customer-service-travel-insurance/job/R157254",
+      "status": "partial",
+      "matches": 2,
+      "checked_at": "2026-12-21T03:27:53.018708+00:00",
       "note": "bounded page/time limit reached"
     }
   ]
