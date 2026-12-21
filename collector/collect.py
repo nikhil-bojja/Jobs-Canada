@@ -1,4 +1,4 @@
-import json,re,html,hashlib,unicodedata,urllib.request,urllib.parse,urllib.error
+import json,re,html,hashlib,unicodedata,time,urllib.request,urllib.parse,urllib.error
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from concurrent.futures import ThreadPoolExecutor
@@ -84,7 +84,15 @@ def himalayas_entries():
  return entries,warnings
 def clean(s):return re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',html.unescape(s or ''))).strip()
 def fetch(url):
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CanadaCareerRadar/1.0','Accept':'application/json'}),timeout=20) as r:return json.load(r)
+ # Retry only short transient outages; never retry rate limits or access denials.
+ for attempt in range(2):
+  try:
+   with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'CanadaCareerRadar/1.0','Accept':'application/json'}),timeout=20) as r:return json.load(r)
+  except urllib.error.HTTPError as err:
+   if attempt or err.code not in (502,503,504) or err.headers.get('Retry-After'):raise
+  except (TimeoutError,urllib.error.URLError):
+   if attempt:raise
+  time.sleep(1)
 def board(src):
  company,typ,slug=src
  warnings=[]
@@ -102,6 +110,7 @@ def board(src):
     page=fetch('https://api.smartrecruiters.com/v1/companies/'+slug+'/postings?country=ca&limit=100&offset='+str(offset))
     entries.extend(page['content'])
     if len(entries)>=page['totalFound'] or not page['content']:break
+   else:warnings.append('SmartRecruiters 1000-posting cap reached')
   else:
    entries=[]
    for skip in range(0,3000,100):
@@ -147,9 +156,41 @@ def expand_sources(sources, discoveries):
 def canonical_posting_url(url):
  # Remove only tracking parameters, preserving vacancy identifiers.
  p=urllib.parse.urlsplit(url)
- tracking={'trk','trackingid','refid','gclid','fbclid','mc_cid','mc_eid'}
+ tracking={'trk','trackingid','refid','gclid','fbclid','mc_cid','mc_eid','gh_src','lever-source'}
  query=[(k,v) for k,v in urllib.parse.parse_qsl(p.query,keep_blank_values=True) if not k.casefold().startswith('utm_') and k.casefold() not in tracking]
  return urllib.parse.urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip('/') or '/',urllib.parse.urlencode(sorted(query)),''))
+def job_urls(j):
+ return set(filter(None,[j.get('url'),*j.get('source_links',{}).values(),*j.get('source_urls',[])]))
+def url_index(jobs):
+ # Historical duplicate rows cannot steal a surviving vacancy's ID.
+ index={}
+ for j in sorted(jobs,key=lambda j:(not j.get('active'),bool(j.get('duplicate_of')),j.get('first_seen',''),j['id'])):
+  if j.get('duplicate_of'):continue
+  for url in job_urls(j):index.setdefault(canonical_posting_url(url),j['id'])
+ return index
+def resolve_job_id(j,old,found,index):
+ # Keep existing IDs for known URLs. Split same-provider different requisitions.
+ base=j['id'];url=canonical_posting_url(j['url'])
+ if url in index:return index[url]
+ prior=found.get(base) or old.get(base)
+ if prior:
+  same_source=j['source']==prior['source'] or j['source'] in prior.get('source_links',{})
+  host=urllib.parse.urlsplit(url).hostname
+  same_host=any(urllib.parse.urlsplit(x).hostname==host for x in job_urls(prior))
+  if (same_source or same_host) and url not in {canonical_posting_url(x) for x in job_urls(prior)}:
+   return hashlib.sha256((base+'|'+url).encode()).hexdigest()[:24]
+ return base
+def quality_summary(found,health):
+ jobs=[j for j in found.values() if j.get('active')]
+ statuses={}
+ for h in health:
+  k=h['status'];statuses[k]=statuses.get(k,0)+1
+ freshness={}
+ for j in jobs:
+  k=j.get('freshness','unconfirmed');freshness[k]=freshness.get(k,0)+1
+ roles={}
+ for j in jobs:roles[j['role']]=roles.get(j['role'],0)+1
+ return dict(active_records=len(jobs),distinct_employers=len({j['company'].casefold() for j in jobs}),freshness=freshness,source_statuses=statuses,active_by_role=roles,duplicate_history=sum(bool(j.get('duplicate_of')) for j in found.values()))
 def deduplicate_active_urls(found):
  groups={}
  for j in found.values():
@@ -164,6 +205,7 @@ def deduplicate_active_urls(found):
    keep.setdefault('source_links',{}).update({k:v for k,v in j.get('source_links',{}).items() if k not in keep.get('source_links',{})})
    keep['also_seen_on']=sorted(set(keep.get('also_seen_on',[])+j.get('also_seen_on',[])+[j['source']]))
    keep['skills']=sorted(set(keep.get('skills',[])+j.get('skills',[])))
+   keep['source_urls']=sorted(job_urls(keep)|job_urls(j))
    j['active']=False;j['duplicate_of']=keep['id']
  return found
 def search_discoveries(old=None):
@@ -225,10 +267,12 @@ def main():
  except Exception as exc:
   results.append(([],dict(company='Official career directory',board='employer:directory',status='error',error=str(exc)[:180])))
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}
- found={}
+ found={};index=url_index(old.values())
  for jobs,_ in results:
   for j in jobs:
    if expired(j,now):continue
+   j['id']=resolve_job_id(j,old,found,index)
+   index[canonical_posting_url(j['url'])]=j['id']
    prior=old.get(j['id'],{})
    first=parse_time(prior.get('first_seen'))
    # A cached discovery is not a new live verification.
@@ -237,10 +281,17 @@ def main():
    first=min(first,evidence) if first and first<=now else evidence
    j.update(first_seen=first.isoformat(),last_seen=evidence.isoformat(),active=True)
    j['source_links']={j['source']:j['url']}
+   j['source_urls']=[j['url']]
+   j['freshness']='recent_web_discovery' if j.get('board')=='web:manual' else 'observed_in_feed'
    if j['id'] not in found:found[j['id']]=j
    else:
     existing=found[j['id']]
     existing['source_links'].update(j['source_links'])
+    existing['source_urls']=sorted(job_urls(existing)|job_urls(j))
+    if j['freshness']=='observed_in_feed':
+     existing['freshness']=j['freshness']
+     if existing.get('board')=='web:manual':
+      existing.update(board=j['board'],url=j['url'],source=j['source']);existing.pop('verification',None)
     existing['skills']=sorted(set(existing['skills']+j['skills']))
     existing['first_seen']=min(existing['first_seen'],j['first_seen'])
     existing['last_seen']=max(existing['last_seen'],j['last_seen'])
@@ -253,6 +304,10 @@ def main():
     if datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=3):j['active']=False
    elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
    if expired(j,now):j['active']=False
+   if j.get('active'):
+    j['freshness']='cached_unconfirmed'
+    j['verification']='Not observed in latest collection; confirm availability on source'
+   else:j['freshness']='inactive'
    found[k]=j
  deduplicate_active_urls(found)
  OUT.parent.mkdir(parents=True,exist_ok=True)
@@ -266,7 +321,7 @@ def main():
  if not live_good and previous.get('jobs'):raise RuntimeError('No live sources responded; retain previous published snapshot')
  runs=[r for r in previous.get('collection_runs',[]) if parse_time(r.get('completed_at')) and parse_time(r['completed_at'])>finished-timedelta(days=400)]
  runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old and not j.get('duplicate_of') for k,j in found.items())))
- snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()))
+ snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health))
  validate_snapshot(snapshot)
  temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
  print(f'{len(good)}/{len(sources)} sources successful; {sum(j["active"] for j in found.values())} active jobs')

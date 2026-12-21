@@ -1,5 +1,5 @@
 import unittest
-from collector.collect import role,canadian,clean,validate_snapshot,expired,expand_sources,canonical_posting_url,deduplicate_active_urls
+from collector.collect import role,canadian,clean,validate_snapshot,expired,expand_sources,canonical_posting_url,deduplicate_active_urls,resolve_job_id,url_index,quality_summary
 from datetime import datetime,timezone
 class TestCollector(unittest.TestCase):
  def test_roles(self):
@@ -28,6 +28,21 @@ class TestCollector(unittest.TestCase):
   self.assertTrue(a['a']['active'])
   self.assertFalse(a['b']['active'])
   self.assertEqual(a['b']['duplicate_of'],'a')
+ def test_distinct_requisitions(self):
+  a=dict(id='base',source='greenhouse',url='https://job-boards.greenhouse.io/acme/jobs/1',active=True,first_seen='2026-12-01')
+  b=dict(a,url='https://job-boards.greenhouse.io/acme/jobs/2')
+  index=url_index([a])
+  new=resolve_job_id(b,{'base':a},{},index)
+  self.assertNotEqual(new,'base')
+  self.assertEqual(resolve_job_id(a,{'base':a},{},index),'base')
+  b['id']=new
+  self.assertEqual(url_index([a,b])[b['url']],new)
+ def test_quality_summary(self):
+  jobs={'a':dict(active=True,company='Example',role='Data Engineer',freshness='observed_in_feed'),'b':dict(active=False,duplicate_of='a')}
+  q=quality_summary(jobs,[dict(status='ok'),dict(status='error')])
+  self.assertEqual(q['active_records'],1)
+  self.assertEqual(q['freshness'],{'observed_in_feed':1})
+  self.assertEqual(q['duplicate_history'],1)
  def test_location(self):
   self.assertTrue(canadian('Toronto, Ontario'))
   self.assertTrue(canadian('Remote - Canada'))
