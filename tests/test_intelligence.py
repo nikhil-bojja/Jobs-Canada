@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 from collector.intelligence import provinces, seniority, enrich_jobs, planning
-from collector.collect import ROLES, expand_sources
+from collector.collect import ROLES, expand_sources, real_vacancy
 class TestIntelligence(unittest.TestCase):
  def test_provinces(self):
   self.assertEqual(provinces({'location':'Montréal, QC; Toronto, Ontario'}),['ON','QC'])
@@ -25,3 +25,10 @@ class TestIntelligence(unittest.TestCase):
  def test_expand_new_ats(self):
   rows=[['Data Engineer','Example','Canada','https://example.pinpointhq.com/en/postings/123'],['Data Engineer','Another','Canada','https://another.recruitee.com/o/data-engineer'],['Data Engineer','Third','Canada','https://apply.workable.com/third/j/123']]
   self.assertEqual(expand_sources([],rows),[['Example','pinpoint','example'],['Another','recruitee','another'],['Third','workable','third']])
+
+ def test_real_vacancy(self):
+  self.assertFalse(real_vacancy('Data Engineer - Talent Pool'))
+  self.assertFalse(real_vacancy('Senior Data Engineer','These opportunities are not associated with a guaranteed placement.'))
+  self.assertFalse(real_vacancy('AI Trainer - Physician'))
+  self.assertTrue(real_vacancy('AI Evaluation Engineer','Build evaluation pipelines with Python.'))
+  self.assertTrue(real_vacancy('Data Engineer','We have a current opening.'))

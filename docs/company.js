@@ -7,7 +7,7 @@
  function inPeriod(v,asOf,days){const t=timestamp(v);return t!==null&&t<=asOf&&t>asOf-days*86400000}
  function countBy(rows,fn){const m=new Map();for(const j of rows){const k=fn(j);if(k)m.set(k,(m.get(k)||0)+1)}return [...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
  const DAY=86400000;
- function uniqueJobs(jobs){const seen=new Set();return (Array.isArray(jobs)?jobs:[]).filter(j=>j&&j.id&&!seen.has(j.id)&&(seen.add(j.id),true))}
+ function uniqueJobs(jobs){const seen=new Set();return (Array.isArray(jobs)?jobs:[]).filter(j=>j&&j.id&&!j.duplicate_of&&!seen.has(j.id)&&(seen.add(j.id),true))}
  function regionJobs(jobs,region){return uniqueJobs(jobs).filter(j=>region==='all'||(region==='ontario'?j.ontario===true:region==='gta'?j.gta===true:region==='remote'?j.remote===true:(j.province_codes||[]).includes(region)))}
  function historyInfo(feed,now=Date.now()){
   const asOf=timestamp(feed.updated_at), candidates=uniqueJobs(feed.jobs).map(j=>timestamp(j.first_seen)).filter(t=>t!==null&&asOf!==null&&t<=asOf);

@@ -42,12 +42,12 @@ EXTRA_ALIASES={
  'ETL Developer':['développeur etl','développeur elt'],
  'Data Quality Engineer':['ingénieur qualité des données','analyste qualité des données'],
  'Data Analyst':['analyste bi','analyste données','analyste en données','analyste en intelligence d’affaires'],
- 'AI Engineer':['ingénieur ia','ingénieur en intelligence artificielle','développeur ia','développeur en intelligence artificielle','ai platform engineer','ai enablement engineer'],
+ 'AI Engineer':['ingénieur ia','ingénieur en intelligence artificielle','développeur ia','développeur en intelligence artificielle','ai platform engineer','ai enablement engineer','engineer agentic ai','engineer agentic artificial intelligence','software engineer backend ai products'],
  'Generative AI Engineer':['ingénieur ia générative','développeur ia générative'],
  'AI Evaluation Engineer':['ingénieur évaluation ia','llm evaluation specialist','ai model evaluator','ai evaluation developer'],
  'AI Quality Analyst':['analyste qualité ia','ai qa specialist','ai quality assurance engineer','ai qa engineers'],
  'AI Business Analyst':['analyste d’affaires ia','analyste affaires intelligence artificielle','data analytics and ai business consultant'],
- 'AI Implementation Specialist':['ai enablement specialist','ai adoption lead','ai enablement lead','ai adoption and enablement','ai automation specialist','spécialiste ia et automatisation','spécialiste adoption ia','spécialiste intégration ia'],
+ 'AI Implementation Specialist':['ai enablement specialist','engineer ai driven software automation','ai adoption lead','ai enablement lead','ai adoption and enablement','ai automation specialist','spécialiste ia et automatisation','spécialiste adoption ia','spécialiste intégration ia'],
  'AI Solutions Consultant':['consultant solutions ia','conseiller intelligence artificielle','architecte de solutions ia','ai advisory consultant'],
  'Data Engineer':['ingénieur données','développeur de données','data operations engineer','data developer']}
 for _r,_aliases in EXTRA_ALIASES.items():ALIASES[_r].extend(_aliases)
@@ -93,6 +93,14 @@ def fetch(url):
   except (TimeoutError,urllib.error.URLError):
    if attempt:raise
   time.sleep(1)
+def real_vacancy(title,description=''):
+ text=clean(description).casefold()
+ title=str(title).casefold()
+ if re.search(r'\b(?:talent pool|talent community|expression of interest|future opportunities|general application|open application|candidature spontanée|banque de candidatures)\b',title):return False
+ if re.search(r'\b(?:not associated with a guaranteed placement|not a current vacancy|not an active vacancy|no current opening|no immediate vacancy|not a live vacancy|not a specific vacancy)\b',text):return False
+ # Reject generic non-technical training/gig roles only when the title itself signals that.
+ if re.search(r'\b(?:ai trainer|ai rater|ai evaluator|llm evaluator)\b',title) and re.search(r'\b(?:physician|dentist|nurse|lawyer|legal expert|clinical|medical doctor|translation|linguist|language tutor|accountant|financial advisor)\b',title) and not re.search(r'\b(?:engineer|software|developer|programmer|qa)\b',title):return False
+ return True
 def board(src):
  company,typ,slug=src
  warnings=[]
@@ -158,7 +166,7 @@ def board(src):
     title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url=j.get('postingUrl') or 'https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
    else:title=j['text'];loc='; '.join((j.get('categories') or {}).get('allLocations') or [(j.get('categories') or {}).get('location','')]);url=j.get('hostedUrl');desc=j.get('descriptionPlain');posted=datetime.fromtimestamp(j['createdAt']/1000,timezone.utc).isoformat() if j.get('createdAt') else None
    r=role(title)
-   if not r or not canadian(loc) or not url or not url.startswith('https://'):continue
+   if not r or not canadian(loc) or not url or not url.startswith('https://') or not real_vacancy(title,desc):continue
    d=clean(desc);key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
    jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=typ,board=typ+':'+slug,posted_at=posted,skills=[s for s in SKILLS if re.search(r'\b'+re.escape(s)+r'\b',d,re.I)],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote=typ in ('jobicy','remoteok','himalayas') or (typ=='arbeitnow' and bool(j.get('remote'))) or 'remote' in loc.lower() or bool(j.get('isRemote'))))
   return jobs,dict(company=src[0],board=typ+':'+slug,status='partial' if warnings else 'ok',matches=len(jobs),**({'error':'; '.join(warnings)} if warnings else {}))
@@ -246,7 +254,7 @@ def search_discoveries(old=None):
  for title,company,loc,url,deadline,*override in json.loads(path.read_text()):
   if deadline and today>datetime.fromisoformat(deadline).date():continue
   r=(override[0] if override and override[0] else role(title))
-  if not r:continue
+  if not r or not real_vacancy(title):continue
   key=hashlib.sha256((company.lower()+'|'+title.lower()+'|'+loc.lower()).encode()).hexdigest()[:24]
   discovered=override[1] if len(override)>1 and override[1] else old.get(key,{}).get('first_seen','2026-12-07')
   try: discovered_date=datetime.fromisoformat(discovered).date()
@@ -294,7 +302,7 @@ def main():
  results.append(search_discoveries(old))
  try:
   from employer_scan import scan
-  results.extend(scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS))
+  results.extend(scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy))
  except Exception as exc:
   results.append(([],dict(company='Official career directory',board='employer:directory',status='error',error=str(exc)[:180])))
  health=[h for _,h in results];good={h['board'] for h in health if h['status']=='ok'}

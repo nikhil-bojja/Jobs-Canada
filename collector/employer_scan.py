@@ -103,7 +103,7 @@ def same_site(base,target):
  b=(urllib.parse.urlsplit(target).hostname or '').removeprefix('www.')
  return a==b or b.endswith('.'+a) or a.endswith('.'+b)
 def canonical(url):return urllib.parse.urldefrag(url)[0]
-def employer_scan(row,board,role,canadian,clean,GTA,ONTARIO,SKILLS):
+def employer_scan(row,board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy=lambda title,desc:True):
  name=row['company'];start=row.get('career_url') or row['url'];key='employer:'+hashlib.sha256(name.casefold().encode()).hexdigest()[:16]
  jobs=[];seen=set();errors=[];career_url=None;processed=0;matches=0
  # Only follow explicitly linked career pages and relevant individual posting links.
@@ -138,7 +138,7 @@ def employer_scan(row,board,role,canadian,clean,GTA,ONTARIO,SKILLS):
      # ISO-2 country code is allowed only in structured address context.
      loc=re.sub(r',\s*CA(?=;|$)',', Canada',loc)
      if loc=='CA':loc='Canada'
-     if not r or not canadian(loc):continue
+     if not r or not canadian(loc) or not real_vacancy(title,j.get('description') or ''):continue
      until=j.get('validThrough')
      if until:
       try:
@@ -179,7 +179,7 @@ def eligible_for_scan(row,now):
  elif row.get('status')=='unparsed':delay=timedelta(days=2)
  else:return True
  return now-checked>=delay
-def scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS):
+def scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy=lambda title,desc:True):
  seeds=json.loads(SEEDS.read_text());old=json.loads(STATE.read_text()) if STATE.exists() else {}
  prior={r['company'].casefold():r for r in old.get('employers',[])}
  rows=[]
@@ -193,7 +193,7 @@ def scan(board,role,canadian,clean,GTA,ONTARIO,SKILLS):
  core_rows=[r for r in eligible if r['company'].casefold() in core]
  batch=core_rows+[r for r in eligible if r['company'].casefold() not in core][:200]
  with ThreadPoolExecutor(max_workers=24) as pool:
-  results=list(pool.map(lambda r:employer_scan(r,board,role,canadian,clean,GTA,ONTARIO,SKILLS),batch))
+  results=list(pool.map(lambda r:employer_scan(r,board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy),batch))
  updates={r['company'].casefold():r for _,_,r in results}
  rows=[updates.get(r['company'].casefold(),r) for r in rows]
  state=dict(updated_at=datetime.now(timezone.utc).isoformat(),candidate_count=len(rows),checked_count=sum(bool(r.get('checked_at')) for r in rows),career_pages_found=sum(bool(r.get('career_url')) for r in rows),working_sources=sum(r.get('status')=='ok' for r in rows),deferred_sources=len(rows)-len(eligible),scanned_this_run=len(batch),employers=rows)

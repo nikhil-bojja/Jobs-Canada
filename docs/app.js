@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id),roles=['Data Engineer','Analytics Engineer','Database Developer','SQL Developer','PostgreSQL Developer','ETL Developer','Data Quality Engineer','Data Analyst','AI Engineer','Generative AI Engineer','AI Evaluation Engineer','AI Quality Analyst','AI Business Analyst','AI Implementation Specialist','AI Solutions Consultant'];
 let data={jobs:[],sources:[]},visible=[],companyFilter=null;
-function openCompany(key,name){companyFilter={key,name};$('query').value='';$('role').value='';$('tracking').value='';$('source-filter').value='';render();$('jobs-section').scrollIntoView({behavior:'smooth',block:'start'})}
+function openCompany(key,name){companyFilter={key,name};$('query').value='';$('role').value='';$('tracking').value='';$('source-filter').value='';if($('freshness-filter'))$('freshness-filter').value='';if($('seniority-filter'))$('seniority-filter').value='';render();$('jobs-section').scrollIntoView({behavior:'smooth',block:'start'})}
 function companyBanner(){const b=$('company-filter-banner');if(!b)return;b.hidden=!companyFilter;$('company-filter-label').textContent=companyFilter?'Company: '+companyFilter.name:'';}
 $('clear-company-filter')?.addEventListener('click',()=>{companyFilter=null;render()});
 function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
