@@ -93,6 +93,10 @@ def locations(j):
 def ats(url):
  p=urllib.parse.urlsplit(url);bits=p.path.strip('/').split('/')
  if p.hostname in ATS and bits[0] and re.fullmatch(r'[a-zA-Z0-9_-]+',bits[0]):return ATS[p.hostname],bits[0]
+ host=p.hostname or ''
+ for suffix,kind in (('.pinpointhq.com','pinpoint'),('.recruitee.com','recruitee')):
+  if host.endswith(suffix) and re.fullmatch(r'[A-Za-z0-9_-]+',host[:-len(suffix)]):return kind,host[:-len(suffix)]
+ if host=='apply.workable.com' and bits[0] not in ('','j','jobs') and re.fullmatch(r'[a-zA-Z0-9_-]+',bits[0]):return 'workable',bits[0]
  return None
 def same_site(base,target):
  a=(urllib.parse.urlsplit(base).hostname or '').removeprefix('www.')

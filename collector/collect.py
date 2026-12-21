@@ -104,6 +104,9 @@ def board(src):
    entries,warnings=himalayas_entries()
   elif typ=='arbeitnow': entries=fetch('https://www.arbeitnow.com/api/job-board-api')['data']
   elif typ=='remoteok': entries=[j for j in fetch('https://remoteok.com/api') if j.get('position')]
+  elif typ=='pinpoint':entries=fetch('https://'+slug+'.pinpointhq.com/postings.json?utm_source=careerradar&utm_medium=job_board')['data']
+  elif typ=='recruitee':entries=fetch('https://'+slug+'.recruitee.com/api/offers/')['offers']
+  elif typ=='workable':entries=fetch('https://www.workable.com/api/accounts/'+slug+'?details=true')['jobs']
   elif typ=='smartrecruiters':
    entries=[]
    for offset in range(0,1000,100):
@@ -130,6 +133,27 @@ def board(src):
     loc='Remote — Canada';url=j.get('applicationLink') or j.get('guid');desc=j.get('description');company=j.get('companyName','Unknown');posted=None
    elif typ=='arbeitnow':title=j['title'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company_name','Unknown');posted=datetime.fromtimestamp(j['created_at'],timezone.utc).isoformat() if j.get('created_at') else None
    elif typ=='remoteok':title=j['position'];loc=j.get('location','');url=j.get('url');desc=j.get('description');company=j.get('company','Unknown');posted=j.get('date')
+   elif typ=='pinpoint':
+    title=j['title'];loc=(j.get('location') or {}).get('name','');url=j.get('url');desc=j.get('description') or j.get('key_responsibilities');posted=None
+    if j.get('workplace_type')=='remote' and loc:loc='Remote — '+loc
+   elif typ=='recruitee':
+    title=j['title'];parts=[]
+    for place in j.get('locations') or []:
+     if not isinstance(place,dict):continue
+     parts.append(', '.join(str(x) for x in (place.get('city'),place.get('state'), 'Canada' if str(place.get('country_code','')).upper()=='CA' else place.get('country')) if x))
+    loc='; '.join(filter(None,parts)) or j.get('location') or ''
+    if not isinstance(loc,str):continue
+    if j.get('remote') and loc:loc='Remote — '+loc
+    if j.get('kind') in ('talent_pool','talentpool'):continue
+    url=j.get('careers_url');desc=j.get('description');posted=j.get('published_at')
+   elif typ=='workable':
+    title=j['title'];place=j.get('location') or {}
+    if isinstance(place,dict):
+     loc=place.get('location_str') or ', '.join(str(x) for x in (place.get('city'),place.get('region'),place.get('country')) if x)
+     if str(place.get('country_code','')).upper()=='CA' and 'canada' not in loc.lower():loc+=', Canada'
+     if place.get('telecommuting') and loc:loc='Remote — '+loc
+    else:loc=str(place)
+    url=j.get('url') or j.get('shortlink') or j.get('application_url');desc=j.get('description');posted=j.get('published_at')
    elif typ=='smartrecruiters':
     title=j['name'];place=j.get('location',{});loc=', '.join(str(place.get(k) or '') for k in ('city','region','country'));loc=loc.replace(', ca',', Canada').replace(', CA',', Canada');url=j.get('postingUrl') or 'https://jobs.smartrecruiters.com/'+slug+'/'+str(j['id']);desc='';posted=j.get('releasedDate')
    else:title=j['text'];loc='; '.join((j.get('categories') or {}).get('allLocations') or [(j.get('categories') or {}).get('location','')]);url=j.get('hostedUrl');desc=j.get('descriptionPlain');posted=datetime.fromtimestamp(j['createdAt']/1000,timezone.utc).isoformat() if j.get('createdAt') else None
@@ -148,6 +172,11 @@ def expand_sources(sources, discoveries):
   if not isinstance(row,list) or len(row)<4 or not isinstance(row[3],str):continue
   p=urllib.parse.urlsplit(row[3]);bits=p.path.strip('/').split('/')
   typ=hosts.get(p.hostname)
+  host=p.hostname or ''
+  for suffix,kind in (('.pinpointhq.com','pinpoint'),('.recruitee.com','recruitee')):
+   if host.endswith(suffix) and re.fullmatch(r'[A-Za-z0-9_-]+',host[:-len(suffix)]):
+    typ=kind;bits=[host[:-len(suffix)],*bits];break
+  if host=='apply.workable.com' and bits[0] not in ('j','jobs') and len(bits)>=3 and bits[1]=='j':typ='workable'
   if p.scheme!='https' or not typ or len(bits)<2 or not re.fullmatch(r'[A-Za-z0-9_-]+',bits[0]):continue
   key=(typ,bits[0].casefold())
   if key not in seen:
@@ -253,6 +282,8 @@ def validate_snapshot(snapshot):
   if not str(j.get('url','')).startswith('https://'):raise ValueError('Invalid job URL')
   if j['active'] and expired(j,now):raise ValueError('Expired job still active')
 def main():
+ try:from .intelligence import enrich_jobs,planning
+ except ImportError:from intelligence import enrich_jobs,planning
  now=datetime.now(timezone.utc);stamp=now.isoformat()
  sources=json.loads((ROOT/'collector/sources.json').read_text())
  discovery_path=ROOT/'collector/search_discoveries.json'
@@ -310,6 +341,7 @@ def main():
    else:j['freshness']='inactive'
    found[k]=j
  deduplicate_active_urls(found)
+ enrich_jobs(found.values())
  OUT.parent.mkdir(parents=True,exist_ok=True)
  finished=datetime.now(timezone.utc);completed=finished.isoformat()
  observed=[parse_time(j.get('first_seen')) for j in found.values()]
@@ -321,7 +353,7 @@ def main():
  if not live_good and previous.get('jobs'):raise RuntimeError('No live sources responded; retain previous published snapshot')
  runs=[r for r in previous.get('collection_runs',[]) if parse_time(r.get('completed_at')) and parse_time(r['completed_at'])>finished-timedelta(days=400)]
  runs.append(dict(started_at=stamp,completed_at=completed,successful_sources=len(live_good),partial_sources=sum(h['status']=='partial' for h in health),failed_sources=sum(h['status'] not in ('ok','partial') for h in health),active_count=sum(j['active'] for j in found.values()),new_count=sum(k not in old and not j.get('duplicate_of') for k,j in found.items())))
- snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health))
+ snapshot=dict(updated_at=completed,last_success=completed if live_good else previous.get('last_success'),history_started_at=start.isoformat(),collection_runs=runs,sources=health,jobs=list(found.values()),quality=quality_summary(found,health),search_plan=planning(found.values(),ROLES,finished))
  validate_snapshot(snapshot)
  temp=OUT.with_suffix('.tmp');temp.write_text(json.dumps(snapshot,ensure_ascii=False));temp.replace(OUT)
  print(f'{len(good)}/{len(sources)} sources successful; {sum(j["active"] for j in found.values())} active jobs')

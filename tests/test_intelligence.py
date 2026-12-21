@@ -1,0 +1,27 @@
+import unittest
+from datetime import datetime, timezone
+from collector.intelligence import provinces, seniority, enrich_jobs, planning
+from collector.collect import ROLES, expand_sources
+class TestIntelligence(unittest.TestCase):
+ def test_provinces(self):
+  self.assertEqual(provinces({'location':'Montréal, QC; Toronto, Ontario'}),['ON','QC'])
+  self.assertEqual(provinces({'location':'Remote — Canada'}),[])
+  self.assertEqual(provinces({'location':'Ontario, CA'}),[])
+  self.assertEqual(provinces({'location':'Halifax, Nova Scotia'}),['NS'])
+ def test_seniority(self):
+  self.assertEqual(seniority('Senior AI Engineer'),'senior')
+  self.assertEqual(seniority('Junior Data Engineer'),'entry')
+  self.assertEqual(seniority('Data Engineer'),'unspecified')
+ def test_plan(self):
+  j=[dict(active=True,location='Toronto, Ontario',role='Data Engineer',source='LinkedIn',title='Data Engineer')]
+  enrich_jobs(j)
+  now=datetime(2026,12,20,tzinfo=timezone.utc)
+  p=planning(j,ROLES,now)
+  self.assertEqual(p['active_by_region']['ON'],1)
+  self.assertEqual(p['active_by_provider']['LinkedIn'],1)
+  self.assertEqual(len(p['queries']),20)
+  self.assertEqual(len(p['active_by_role']),15)
+  self.assertEqual(len(p['active_by_region']),14)
+ def test_expand_new_ats(self):
+  rows=[['Data Engineer','Example','Canada','https://example.pinpointhq.com/en/postings/123'],['Data Engineer','Another','Canada','https://another.recruitee.com/o/data-engineer'],['Data Engineer','Third','Canada','https://apply.workable.com/third/j/123']]
+  self.assertEqual(expand_sources([],rows),[['Example','pinpoint','example'],['Another','recruitee','another'],['Third','workable','third']])
