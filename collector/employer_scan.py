@@ -24,9 +24,10 @@ def safe_url(url):
 def encoded_url(url):
  # Quote non-ASCII paths/query values, not the scheme or host; preserve escapes.
  p=urllib.parse.urlsplit(url)
- return urllib.parse.urlunsplit((p.scheme,p.netloc,urllib.parse.quote(p.path,safe="/%:@!def raw(url):
+ return urllib.parse.urlunsplit((p.scheme,p.netloc,urllib.parse.quote(p.path,safe="/%:@!$&'()*+,;=-._~"),urllib.parse.quote(p.query,safe="=&%:/?+@!$'()*;,[-]._~"),''))
+def raw(url):
  if not safe_url(url):raise ValueError('nonpublic or unsupported URL')
- with OPENER.open(urllib.request.Request(url,headers='()*+,;=-._~"),urllib.parse.quote(p.query,safe="=&%:/?+@!{'User-Agent':UA,'Accept':'text/html,application/xhtml+xml,application/json,text/plain'}),timeout=7) as r:
+ with OPENER.open(urllib.request.Request(encoded_url(url),headers={'User-Agent':UA,'Accept':'text/html,application/xhtml+xml,application/json,text/plain'}),timeout=7) as r:
   return r.read(2_000_000).decode(r.headers.get_content_charset() or 'utf-8','replace')
 @lru_cache(maxsize=4096)
 def robots(origin):
