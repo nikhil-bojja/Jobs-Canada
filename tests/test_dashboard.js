@@ -30,6 +30,8 @@ const tick=()=>new Promise(resolve=>setImmediate(resolve));
  assert.equal(ids['ontario-total'].textContent,ont.length.toLocaleString('en-CA'));
  assert.equal(ids['quality-metrics'].children.length,5);
  assert.equal(ids['province-overview'].children.length,14);
+ assert.equal(ids['agent-kpis'].children.length,5);
+ assert.equal(ids['quick-actions'].children.length,5);
  assert.match(ids['quality-health'].textContent,/Latest source attempts/);
  assert.equal(Number(ids.metrics.children[0].children[0].textContent),ont.length);
  for(const [i,days] of [1,7,30].entries()){
@@ -44,7 +46,7 @@ const tick=()=>new Promise(resolve=>setImmediate(resolve));
   const browse=walk(details,n=>String(n.textContent).startsWith('Browse ')&&n.tag==='button');
   assert.ok(browse);browse.onclick();
   assert.equal(ids.result.textContent,c.active+' matching jobs');
-  assert.equal(ids.jobs.children.length,c.active);
+  assert.equal(ids.jobs.children.length,Math.min(c.active,36));
   const watch=walk(details,n=>n.textContent==='☆ Watch company');watch.onclick();
   assert.ok(JSON.parse(store.get('radar:company-watchlist')).includes(c.key));
   ids['clear-company-filter'].events.click();
@@ -53,6 +55,9 @@ const tick=()=>new Promise(resolve=>setImmediate(resolve));
  ids.region.value='all';ids.region.oninput();
  assert.equal(Number(ids.metrics.children[0].children[0].textContent),all.length);
  assert.equal(ids.result.textContent,all.length+' matching jobs');
+ assert.equal(ids.jobs.children.length,Math.min(all.length,36));
+ if(all.length>36){ids['next-page'].onclick();assert.match(ids['page-label'].textContent,/Page 2/);ids['prev-page'].onclick();assert.match(ids['page-label'].textContent,/Page 1/)}
+ ids['quick-actions'].children[1].onclick();assert.equal(ids.result.textContent,all.filter(j=>j.freshness==='observed_in_feed').length+' matching jobs');ids['reset-filters'].onclick();
  ids['freshness-filter'].value='observed_in_feed';ids['freshness-filter'].oninput();
  assert.equal(ids.result.textContent,all.filter(j=>j.freshness==='observed_in_feed').length+' matching jobs');
  ids['freshness-filter'].value='';ids['freshness-filter'].oninput();
