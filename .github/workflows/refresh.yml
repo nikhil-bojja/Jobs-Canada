@@ -17,6 +17,8 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      manifest: ${{ steps.manifest.outputs.hashes }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,12 +27,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s tests -v
+      - name: Validate discovery inputs
+        run: python -m collector.quality_gate input
+      - name: Unit, contract and regression tests
+        run: python -m unittest discover -s tests -v
+      - run: cp docs/data/jobs.json /tmp/career-radar-previous.json
       - run: python collector/collect.py
       - run: python collector/market.py
+      - name: Generated data quality gate
+        run: python -m collector.quality_gate output --previous /tmp/career-radar-previous.json
       - run: node --check docs/app.js && node --check docs/market.js && node --check docs/company.js
       - run: node tests/test_company.js
       - run: node tests/test_dashboard.js
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install -r tests/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Real browser desktop and mobile tests
+        run: python tests/browser_check.py
+      - name: Build deployment manifest
+        id: manifest
+        run: echo "hashes=$(python -m collector.quality_gate manifest)" >> "$GITHUB_OUTPUT"
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -39,6 +56,10 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m 'data: refresh monitored jobs'
             git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- collector tests .github/workflows docs/index.html docs/app.js docs/company.js docs/market.js; then
+              echo 'Concurrent input/code update detected; a fresh collection is required.'
+              exit 1
+            fi
             git rebase origin/main
             git push origin HEAD:main
           fi
@@ -55,15 +76,21 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: Verify public website and job feed
+        env:
+          EXPECTED_MANIFEST: ${{ needs.collect.outputs.manifest }}
         run: |
           python - <<'PY'
-          import json, time, urllib.request
+          import json, time, urllib.request, hashlib, os
           base = 'https://nikhil-bojja.github.io/Jobs-Canada/'
           for attempt in range(12):
               try:
-                  def get(path):
-                      with urllib.request.urlopen(base+path, timeout=15) as r:
-                          return r.read().decode()
+                  def raw(path):
+                      sep = '&' if '?' in path else '?'
+                      with urllib.request.urlopen(base+path+sep+'check='+str(time.time_ns()), timeout=15) as r:
+                          return r.read()
+                  def get(path): return raw(path).decode()
+                  for path, expected in json.loads(os.environ['EXPECTED_MANIFEST']).items():
+                      assert hashlib.sha256(raw(path)).hexdigest() == expected, 'Deployment differs from tested artifact: '+path
                   assert 'Career Radar' in get('')
                   assert 'function render' in get('app.js')
                   assert 'source-filter' in get('')
