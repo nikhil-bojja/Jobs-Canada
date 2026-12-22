@@ -275,5 +275,67 @@
     "summary": "19 public queries; Banyan verified and added, Guidepoint reconfirmed, OpenTable already present, Percona and Bankjoy application evidence unavailable. Ada replacement board shows no openings. Generated active records 337 versus 327 role-classified.",
     "next_action": "Investigate role classification gap and verify Brandt Regina official application; prioritize older non-expired discovery rows.",
     "commit": "9b29a3e1af15d732d26b6757e3f7a9ac72f47a3a"
+  },
+  {
+    "completed_at": "2026-12-22T16:49:34.852Z",
+    "by_provider": {
+      "Job Bank": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "CareerBeacon": {
+        "queries": 1,
+        "checked": 1,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 1
+      },
+      "Workopolis": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Jobillico": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Employer ATS": {
+        "queries": 2,
+        "checked": 1,
+        "new_urls": 1,
+        "new_vacancies": 1,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Official career page": {
+        "queries": 1,
+        "checked": 2,
+        "new_urls": 1,
+        "new_vacancies": 1,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 1
+      }
+    },
+    "summary": "Seven searches; Cloudflare and Clio added after cross-dataset comparison. Brandt direct lookup inaccessible; Optisigma older posting explicitly filled. Public dashboard and Actions web lookup inaccessible.",
+    "next_action": "Check CI for discovery commit, verify older employer postings and investigate Clio Workday source support without restricted endpoints.",
+    "commit": "b891f4ddd1eee7c6323436c77b5dbf41129bce17"
   }
 ]
