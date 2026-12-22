@@ -132,5 +132,148 @@
     "summary": "18 public queries; five employer postings inspected, three verified application forms committed, one of these a probable alternate link; Conviva rejected for conflicting US onsite requirement, Aleph application evidence insufficient.",
     "next_action": "Verify older December 7–10 rows and prioritize Saskatchewan and Atlantic Canada; inspect newly triggered CI.",
     "commit": "1ac0972912caccf6a3d6db8d49143a3a4cc114f9"
+  },
+  {
+    "completed_at": "2026-12-22T10:49:31.468Z",
+    "by_provider": {
+      "Workopolis": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Job Bank": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Jobillico": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Wellfound": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Glassdoor": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "ZipRecruiter": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Eluta": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Monster": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Talent.com": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "CareerBeacon": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Jobs.ca": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "LinkedIn": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Indeed": {
+        "queries": 1,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      },
+      "Employer ATS": {
+        "queries": 4,
+        "checked": 5,
+        "new_urls": 1,
+        "new_vacancies": 1,
+        "reconfirmed": 1,
+        "duplicates": 1,
+        "rejected": 2
+      },
+      "Official career page": {
+        "queries": 2,
+        "checked": 0,
+        "new_urls": 0,
+        "new_vacancies": 0,
+        "reconfirmed": 0,
+        "duplicates": 0,
+        "rejected": 0
+      }
+    },
+    "summary": "19 public queries; Banyan verified and added, Guidepoint reconfirmed, OpenTable already present, Percona and Bankjoy application evidence unavailable. Ada replacement board shows no openings. Generated active records 337 versus 327 role-classified.",
+    "next_action": "Investigate role classification gap and verify Brandt Regina official application; prioritize older non-expired discovery rows.",
+    "commit": "9b29a3e1af15d732d26b6757e3f7a9ac72f47a3a"
   }
 ]
