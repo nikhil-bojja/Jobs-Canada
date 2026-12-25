@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T18:43:03.241676+00:00",
+  "updated_at": "2026-12-25T01:20:54.853889+00:00",
   "candidate_count": 880,
   "checked_count": 880,
   "career_pages_found": 524,
   "working_sources": 61,
-  "deferred_sources": 815,
-  "scanned_this_run": 65,
+  "deferred_sources": 628,
+  "scanned_this_run": 202,
   "employers": [
     {
       "company": "Sagen",
@@ -3315,7 +3315,7 @@
       "career_url": "https://careers.omers.com/ca/en/cookiesettings",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:34.740178+00:00",
+      "checked_at": "2026-12-25T01:18:47.225797+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3326,7 +3326,7 @@
       "career_url": "https://jobs.newmont.com/us/en/support-services",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:34.968018+00:00",
+      "checked_at": "2026-12-25T01:18:47.578582+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3337,7 +3337,7 @@
       "career_url": "https://www.mindbridge.ai/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:35.038655+00:00",
+      "checked_at": "2026-12-25T01:18:48.766138+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3348,7 +3348,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:35.154679+00:00",
+      "checked_at": "2026-12-25T01:18:47.539705+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3359,7 +3359,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:35.186764+00:00",
+      "checked_at": "2026-12-25T01:18:47.435636+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3370,7 +3370,7 @@
       "career_url": "https://www.onex.com/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:35.245309+00:00",
+      "checked_at": "2026-12-25T01:18:47.134773+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3392,7 +3392,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:35.560419+00:00",
+      "checked_at": "2026-12-25T01:18:49.292196+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3414,7 +3414,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:36.284240+00:00",
+      "checked_at": "2026-12-25T01:18:48.800846+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3425,7 +3425,7 @@
       "career_url": "https://jobs.nshealth.ca/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:36.286565+00:00",
+      "checked_at": "2026-12-25T01:18:47.550714+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3433,10 +3433,10 @@
       "url": "https://www.iqmetrix.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.iqmetrix.com/company/careers?manage-preferences=true",
+      "career_url": "https://www.iqmetrix.com/company/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:36.412573+00:00",
+      "checked_at": "2026-12-25T01:18:49.251307+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3447,7 +3447,7 @@
       "career_url": "https://jobs.lundinmining.com/job/Alto-Horizonte-Banco-de-Talentos-Est%C3%A1gio-GO-76560-000/565231717/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:36.993795+00:00",
+      "checked_at": "2026-12-25T01:18:48.498183+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3469,7 +3469,7 @@
       "career_url": "https://basf.jobs/?addresses%2fcountry=Canada&locale=en_US",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:39.159258+00:00",
+      "checked_at": "2026-12-25T01:18:52.670785+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3491,7 +3491,7 @@
       "career_url": "https://join.cnh.com/content/early-careers/?locale=en_US",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:40.369512+00:00",
+      "checked_at": "2026-12-25T01:18:52.645042+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3499,10 +3499,10 @@
       "url": "https://careers.bureauveritas.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.bureauveritas.com/go/Our-job-offers/4113401/",
+      "career_url": "https://careers.bureauveritas.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_department=&optionsFacetsDD_shifttype=",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:40.382968+00:00",
+      "checked_at": "2026-12-25T01:18:51.989214+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3513,7 +3513,7 @@
       "career_url": "https://www.emera.com/careers-notice",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:40.939683+00:00",
+      "checked_at": "2026-12-25T01:18:51.620654+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3521,10 +3521,10 @@
       "url": "https://www.harriscomputer.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.harriscomputer.com/fr/careers",
+      "career_url": "https://www.harriscomputer.com/de/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:40.958982+00:00",
+      "checked_at": "2026-12-25T01:18:50.271528+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3535,7 +3535,7 @@
       "career_url": "https://www.rws.com/about/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:41.340803+00:00",
+      "checked_at": "2026-12-25T01:18:47.043694+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3546,7 +3546,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:43.057642+00:00",
+      "checked_at": "2026-12-25T01:18:47.807103+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3557,7 +3557,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:43.244483+00:00",
+      "checked_at": "2026-12-25T01:18:47.539108+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3565,10 +3565,10 @@
       "url": "https://www.cementation.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.cementation.com/fr/emplois/",
+      "career_url": "https://www.cementation.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:43.527246+00:00",
+      "checked_at": "2026-12-25T01:18:51.319230+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3579,7 +3579,7 @@
       "career_url": "https://www.peoplecorporation.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:43.849103+00:00",
+      "checked_at": "2026-12-25T01:18:47.769168+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3587,10 +3587,10 @@
       "url": "https://www.statcan.gc.ca/en/employment",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.statcan.gc.ca/fr/emploi/recrue/ec/ec",
+      "career_url": "https://www.statcan.gc.ca/fr/emploi/recrue/cs/cs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:43.872791+00:00",
+      "checked_at": "2026-12-25T01:18:53.934324+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3601,7 +3601,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:44.174059+00:00",
+      "checked_at": "2026-12-25T01:18:48.218487+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3612,7 +3612,7 @@
       "career_url": "https://careers.hpe.com/us/en/c/legal-jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:47.181709+00:00",
+      "checked_at": "2026-12-25T01:18:49.671070+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3620,10 +3620,10 @@
       "url": "https://www.mpi.mb.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.mpi.mb.ca/fr/carrieres/",
+      "career_url": "https://www.mpi.mb.ca/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:48.413550+00:00",
+      "checked_at": "2026-12-25T01:18:53.971085+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3634,7 +3634,7 @@
       "career_url": "https://www.helcim.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:55.321650+00:00",
+      "checked_at": "2026-12-25T01:18:55.508534+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3645,7 +3645,7 @@
       "career_url": "https://jobs.stemcell.com/search-jobs?acm=74947,36257,39255,39252,36261&alrpm=ALL&ascf=[%7B%22key%22:%22ALL%22,%22value%22:%22%22%7D]",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:56.141386+00:00",
+      "checked_at": "2026-12-25T01:19:00.098760+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3653,10 +3653,10 @@
       "url": "https://www.thoughtworks.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.thoughtworks.com/careers/romania",
+      "career_url": "https://www.thoughtworks.com/careers/our-process",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:56.283498+00:00",
+      "checked_at": "2026-12-25T01:19:14.661017+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3664,10 +3664,10 @@
       "url": "https://www.uwo.ca/hr/working/staff/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.uwo.ca/careers/living-in-london.html",
+      "career_url": "https://www.uwo.ca/careers/explore-careers/application-privacy.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:57.518218+00:00",
+      "checked_at": "2026-12-25T01:18:58.363014+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3675,21 +3675,21 @@
       "url": "https://www.powercorporation.com/en/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.powercorporation.com/en/other/careers/warning-fraudulent-employment-opportunities/",
+      "career_url": "https://www.powercorporation.com/fr/autre/carrieres/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:57.717185+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:04.691553+00:00",
+      "note": "No supported job data exposed in inspected pages"
     },
     {
       "company": "Trillium Health Partners",
       "url": "https://www.thp.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.thp.ca/careers/welcome/A/IEHP-Bridging-Program.html",
+      "career_url": "https://www.thp.ca/careers/welcome/A/Hiring-Process.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:58.104325+00:00",
+      "checked_at": "2026-12-25T01:18:59.350993+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3697,10 +3697,10 @@
       "url": "https://www.mohawkcollege.ca/about-mohawk/careers-at-mohawk",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.mohawkcollege.ca/career-services",
+      "career_url": "https://www.mohawkcollege.ca/career-centre/co-operative-education",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:59.244232+00:00",
+      "checked_at": "2026-12-25T01:19:15.261045+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3708,10 +3708,10 @@
       "url": "http://harmonicfundservices.com/careers/",
       "origin": "CanadianTech (MIT; legacy candidate)",
       "priority": false,
-      "career_url": "https://harmonicfundservices.com/careers/senior-fund-accountant/",
+      "career_url": "https://harmonicfundservices.com/careers/senior-fund-accountant-4/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:59.526736+00:00",
+      "checked_at": "2026-12-25T01:18:57.305249+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3722,7 +3722,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:59.538817+00:00",
+      "checked_at": "2026-12-25T01:18:49.924915+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3730,10 +3730,10 @@
       "url": "https://www.gsk.com/en-gb/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://be.gsk.com/en-be/careers/meet-your-colleagues/divyank-gutpa/",
+      "career_url": "https://be.gsk.com/en-be/careers/meet-your-colleagues/danai-dapola/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:02:59.860598+00:00",
+      "checked_at": "2026-12-25T01:19:17.210956+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3741,10 +3741,10 @@
       "url": "https://www.ubisoft.com/en-us/company/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.ubisoft.com/en-us/company/careers/interns-graduates/articles/claire-bodin-ux-design-annecy",
+      "career_url": "https://www.ubisoft.com/en-us/company/careers/interns-graduates/articles/develop-at-ubisoft-mentees-and-mentors-share-their-experience-",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:00.390114+00:00",
+      "checked_at": "2026-12-25T01:19:01.339449+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3752,10 +3752,10 @@
       "url": "https://floatfinancial.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://floatfinancial.com/fr/carrieres",
+      "career_url": "https://floatfinancial.com/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:00.670596+00:00",
+      "checked_at": "2026-12-25T01:19:01.149534+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3766,7 +3766,7 @@
       "career_url": "https://www.hydroone.com/careers/our-workplace",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:01.706707+00:00",
+      "checked_at": "2026-12-25T01:18:51.242656+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3777,7 +3777,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:01.941729+00:00",
+      "checked_at": "2026-12-25T01:18:51.058567+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3788,7 +3788,7 @@
       "career_url": "https://careers.opentext.com/us/en/c/professional-services-jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:02.684000+00:00",
+      "checked_at": "2026-12-25T01:18:51.931860+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3799,7 +3799,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:03.407382+00:00",
+      "checked_at": "2026-12-25T01:18:51.931723+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3807,10 +3807,10 @@
       "url": "https://www.experian.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.experian.com/EmailToFriend?id=6815&pagetype=job",
+      "career_url": "https://jobs.experian.com/job/gen-ai-software-engineer-senior-in-heredia-costa-rica-jid-5961",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:03.527086+00:00",
+      "checked_at": "2026-12-25T01:19:23.362970+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3821,7 +3821,7 @@
       "career_url": "https://careers.pcl.com/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:03.672146+00:00",
+      "checked_at": "2026-12-25T01:18:54.042000+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3832,7 +3832,7 @@
       "career_url": "https://www.optrust.com/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:03.699790+00:00",
+      "checked_at": "2026-12-25T01:18:54.435768+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3840,10 +3840,10 @@
       "url": "https://interfor.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://interfor.com/careers/equal-opportunity-employer/",
+      "career_url": "https://interfor.com/careers/find-your-fit/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:03.741605+00:00",
+      "checked_at": "2026-12-25T01:19:26.753802+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3854,7 +3854,7 @@
       "career_url": "https://careers.newfoundlandpower.com/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:04.280195+00:00",
+      "checked_at": "2026-12-25T01:18:53.485847+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3865,7 +3865,7 @@
       "career_url": "https://www.temenos.com/about-us/careers/candidate-faqs/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:04.735216+00:00",
+      "checked_at": "2026-12-25T01:19:13.038924+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3873,11 +3873,11 @@
       "url": "https://www.klaviyo.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": null,
-      "status": "error",
+      "career_url": "https://www.klaviyo.com/careers/search-jobs",
+      "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:04.907769+00:00",
-      "note": "No supported job data exposed in inspected pages"
+      "checked_at": "2026-12-25T01:19:37.064278+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Seneca Polytechnic",
@@ -3887,7 +3887,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:05.115810+00:00",
+      "checked_at": "2026-12-25T01:18:54.319982+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3898,7 +3898,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:06.029034+00:00",
+      "checked_at": "2026-12-25T01:18:54.129804+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3906,10 +3906,10 @@
       "url": "https://www.fsrao.ca/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.fsrao.ca/fr/propos-de-larsf/carrieres",
+      "career_url": "https://www.fsrao.ca/about-fsra/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:06.209579+00:00",
+      "checked_at": "2026-12-25T01:19:03.110319+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3920,7 +3920,7 @@
       "career_url": "https://jobs.bombardier.com/?locale=en_US",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:06.504851+00:00",
+      "checked_at": "2026-12-25T01:19:29.163116+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3928,10 +3928,10 @@
       "url": "https://careers.abb/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.abb/us/en/equal-employment-opportunity-and-affirmative-action",
+      "career_url": "https://careers.abb/us/en",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:06.601697+00:00",
+      "checked_at": "2026-12-25T01:19:01.432265+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3939,10 +3939,10 @@
       "url": "https://careers.icbc.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.icbc.com/go/All-Current-Job-Opportunities/2681517/",
+      "career_url": "https://careers.ICBC.com/go/All-Current-Job-Opportunities/2681517/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:07.721606+00:00",
+      "checked_at": "2026-12-25T01:19:29.971133+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -3953,7 +3953,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:08.137328+00:00",
+      "checked_at": "2026-12-25T01:18:55.514365+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -3961,10 +3961,10 @@
       "url": "https://careers.chewy.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.chewy.com/us/en/student-programs-jobs",
+      "career_url": "https://careers.chewy.com/us/en/internal-opportunities",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:08.436734+00:00",
+      "checked_at": "2026-12-25T01:18:58.838102+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3972,10 +3972,10 @@
       "url": "https://www.five9.com/about/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.five9.com/about/careers/e-verify",
+      "career_url": "https://www.five9.com/about/careers/jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:08.772568+00:00",
+      "checked_at": "2026-12-25T01:19:05.650969+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3983,10 +3983,10 @@
       "url": "https://mda.space/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://mda.space/fr/carrieres",
+      "career_url": "https://mda.space/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:08.983898+00:00",
+      "checked_at": "2026-12-25T01:19:00.592098+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -3997,7 +3997,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:09.013089+00:00",
+      "checked_at": "2026-12-25T01:18:56.719696+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4008,7 +4008,7 @@
       "career_url": "https://neo4j.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:09.147453+00:00",
+      "checked_at": "2026-12-25T01:19:03.628753+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4019,7 +4019,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:09.865150+00:00",
+      "checked_at": "2026-12-25T01:18:59.504039+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4030,7 +4030,7 @@
       "career_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:10.560365+00:00",
+      "checked_at": "2026-12-25T01:19:39.856068+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4038,10 +4038,10 @@
       "url": "https://www.epcor.com/about/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.epcor.com/us/en/careers/people-culture.html",
+      "career_url": "https://www.epcor.com/us/en/careers/jobs/career-fields.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:10.815605+00:00",
+      "checked_at": "2026-12-25T01:19:39.533695+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4049,10 +4049,10 @@
       "url": "https://carleton.ca/hr/career-opportunities/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://carleton.ca/career/contact/",
+      "career_url": "https://carleton.ca/career/competencies/what-are-carletons-career-competencies/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:10.929235+00:00",
+      "checked_at": "2026-12-25T01:19:39.307570+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4060,11 +4060,11 @@
       "url": "https://jobpostings.alberta.ca/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobpostings.alberta.ca/job/Edmonton-Senior-Data-Analyst/609094117/",
+      "career_url": "https://jobpostings.alberta.ca/go/All-Jobs-GoA/2617217/100/?q=&sortColumn=referencedate&sortDirection=desc",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:12.445983+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:37.968026+00:00",
+      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
     },
     {
       "company": "Oxford Properties",
@@ -4074,7 +4074,7 @@
       "career_url": "https://www.oxfordproperties.com/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:14.399080+00:00",
+      "checked_at": "2026-12-25T01:19:05.002412+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4082,10 +4082,10 @@
       "url": "https://www.databricks.com/company/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://docs.databricks.com/aws/en/data-engineering/procedural-vs-declarative",
+      "career_url": "https://docs.databricks.com/aws/en/data-engineering/concepts",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:17.498137+00:00",
+      "checked_at": "2026-12-25T01:19:10.430368+00:00",
       "note": "HTTP Error 404: Not Found; HTTP Error 404: Not Found; HTTP Error 404: Not Found; HTTP Error 404: Not Found; bounded page/time limit reached"
     },
     {
@@ -4093,10 +4093,10 @@
       "url": "https://www.cockroachlabs.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.cockroachlabs.com/careers/product-and-engineering/",
+      "career_url": "https://www.cockroachlabs.com/careers/open-positions/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:17.658017+00:00",
+      "checked_at": "2026-12-25T01:19:16.331836+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4104,21 +4104,21 @@
       "url": "https://www.vendasta.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.vendasta.com/company/careers/skip-the-line/",
+      "career_url": "https://www.vendasta.com/ai-employees/data-analyst/setup/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:19.291458+00:00",
-      "note": "No supported job data exposed in inspected pages"
+      "checked_at": "2026-12-25T01:19:42.925058+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Kijiji",
       "url": "https://www.kijiji.ca/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.kijiji.ca/b-jobs/city-of-toronto/c45l1700273",
+      "career_url": "https://www.kijiji.ca/b-construction-trades-jobs/city-of-toronto/c50l1700273",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:19.613879+00:00",
+      "checked_at": "2026-12-25T01:19:46.284914+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4126,10 +4126,10 @@
       "url": "https://sproutsocial.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://sproutsocial.com/careers/open-positions/8336294/",
+      "career_url": "https://sproutsocial.com/careers/open-positions/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:19.807132+00:00",
+      "checked_at": "2026-12-25T01:19:27.344041+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4137,10 +4137,10 @@
       "url": "https://careers.brp.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.brp.com/global/en/finland-jobs",
+      "career_url": "https://careers.brp.com/global/en/europe-jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:20.510237+00:00",
+      "checked_at": "2026-12-25T01:19:14.091123+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4151,7 +4151,7 @@
       "career_url": "https://block.xyz/careers/jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:21.750361+00:00",
+      "checked_at": "2026-12-25T01:19:06.762415+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4162,7 +4162,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:21.922366+00:00",
+      "checked_at": "2026-12-25T01:19:14.117427+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4173,7 +4173,7 @@
       "career_url": "https://www.shell.ca/en_ca/careers.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:21.969381+00:00",
+      "checked_at": "2026-12-25T01:19:08.000427+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4184,7 +4184,7 @@
       "career_url": "https://globalcareers.lge.com/jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:22.183642+00:00",
+      "checked_at": "2026-12-25T01:19:08.427282+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4192,10 +4192,10 @@
       "url": "https://www.lightspeedhq.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.lightspeedhq.com/ca-fr/carriere/embauche/",
+      "career_url": "https://www.lightspeedhq.com/ca-fr/carriere/postes/?department=marketing",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:22.931661+00:00",
+      "checked_at": "2026-12-25T01:19:48.113702+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4206,7 +4206,7 @@
       "career_url": "https://www.presidio.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.089607+00:00",
+      "checked_at": "2026-12-25T01:19:11.252786+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4217,7 +4217,7 @@
       "career_url": "https://www.stantec.com/en/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.165144+00:00",
+      "checked_at": "2026-12-25T01:19:10.749956+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4225,10 +4225,10 @@
       "url": "https://www.lightspeedhq.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.lightspeedhq.com/ca-fr/carriere/embauche/",
+      "career_url": "https://www.lightspeedhq.com/ca-fr/carriere/postes/?department=marketing",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.348164+00:00",
+      "checked_at": "2026-12-25T01:19:48.830361+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4239,7 +4239,7 @@
       "career_url": "https://careers.roche.com/global/en/search-results",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.487955+00:00",
+      "checked_at": "2026-12-25T01:19:12.816986+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4247,10 +4247,10 @@
       "url": "https://www.enghouse.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.enghouse.com/careers/careers-by-location/",
+      "career_url": "https://www.enghouse.com/careers/enghouse-recruiting-privacy-policy/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.807225+00:00",
+      "checked_at": "2026-12-25T01:19:19.140904+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4261,7 +4261,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.864702+00:00",
+      "checked_at": "2026-12-25T01:19:11.313894+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4269,10 +4269,10 @@
       "url": "https://www.cnrl.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.cnrl.com/careers/student-opportunities/scholarships/",
+      "career_url": "https://www.cnrl.com/careers/student-opportunities/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:23.969262+00:00",
+      "checked_at": "2026-12-25T01:19:33.449415+00:00",
       "note": "HTTP Error 404: Not Found; HTTP Error 404: Not Found"
     },
     {
@@ -4283,7 +4283,7 @@
       "career_url": "https://careers.snowflake.com/us/en",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:24.615719+00:00",
+      "checked_at": "2026-12-25T01:19:14.976801+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4305,7 +4305,7 @@
       "career_url": "https://www.payworks.ca/landing-pages/campaigns/career-alerts",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:24.804001+00:00",
+      "checked_at": "2026-12-25T01:19:15.428200+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4313,10 +4313,10 @@
       "url": "https://perimeterinstitute.ca/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://perimeterinstitute.ca/careers",
+      "career_url": "https://perimeterinstitute.ca/fr/formation/trajectoires-de-carriere",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:25.079426+00:00",
+      "checked_at": "2026-12-25T01:19:40.241910+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4335,21 +4335,21 @@
       "url": "https://careers.astrazeneca.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.astrazeneca.com/job/cambridge/summer-2027-lab-operations-and-insights-intern/7684/104659965200",
+      "career_url": "https://careers.astrazeneca.com/early-talent",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:25.529496+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:24.209041+00:00",
+      "note": "No supported job data exposed in inspected pages"
     },
     {
       "company": "Safe Software",
       "url": "https://www.safe.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.safe.com/student-opportunities/",
+      "career_url": "https://www.safe.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:25.796847+00:00",
+      "checked_at": "2026-12-25T01:19:19.318446+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4360,7 +4360,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:25.832792+00:00",
+      "checked_at": "2026-12-25T01:19:15.092626+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4368,10 +4368,10 @@
       "url": "https://www.qlik.com/us/company/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.qlik.com/ja-jp/di/capabilities/agentic-data-engineering",
+      "career_url": "https://www.qlik.com/de-de/di/capabilities/declarative-pipelines",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:26.967346+00:00",
+      "checked_at": "2026-12-25T01:19:52.551793+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4379,10 +4379,10 @@
       "url": "https://www.lifeatspotify.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.lifeatspotify.com/find-your-team/job-categories/engineering",
+      "career_url": "https://www.lifeatspotify.com/find-your-team/job-categories/design",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:27.025164+00:00",
+      "checked_at": "2026-12-25T01:19:36.340781+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4393,7 +4393,7 @@
       "career_url": "https://careers.staples.ca/hcmUI/CandidateExperience/en/sites/StaplesCanada",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:27.592725+00:00",
+      "checked_at": "2026-12-25T01:19:17.646906+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4404,7 +4404,7 @@
       "career_url": "https://careers.cisco.com/global/en/splunk/search-page",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.383120+00:00",
+      "checked_at": "2026-12-25T01:19:18.118034+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4415,7 +4415,7 @@
       "career_url": "https://careers.hcltech.com/go/NonTPDemand/9558355/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.591311+00:00",
+      "checked_at": "2026-12-25T01:19:21.658055+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4426,7 +4426,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.627337+00:00",
+      "checked_at": "2026-12-25T01:19:17.696394+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4434,10 +4434,10 @@
       "url": "https://www.mercor.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://work.mercor.com/jobs/list_AAABohp62k1gc8ue349JLqQK/insurance-experts?returnPath=/explore",
+      "career_url": "https://work.mercor.com/jobs/list_AAABofcbjmitKQUACNFDIrEv/recursive-self-improvement-rsi-ml-rl-research-eng-must-own-macbook?returnPath=/explore",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.756067+00:00",
+      "checked_at": "2026-12-25T01:19:41.088007+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4448,7 +4448,7 @@
       "career_url": "https://careers.yvr.ca/en/search-jobs?acm=8364736,8364768,8364704,8364720,8364784&alrpm=ALL&ascf=[%7B%22key%22:%22ALL%22,%22value%22:%22%22%7D]",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.927067+00:00",
+      "checked_at": "2026-12-25T01:19:36.007595+00:00",
       "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
     },
     {
@@ -4459,7 +4459,7 @@
       "career_url": "https://careers.softchoice.com/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:28.967672+00:00",
+      "checked_at": "2026-12-25T01:19:23.942365+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4470,7 +4470,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:29.409548+00:00",
+      "checked_at": "2026-12-25T01:19:20.610874+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4478,10 +4478,10 @@
       "url": "https://www.genesys.com/company/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.genesys.com/company/why-join-us",
+      "career_url": "https://www.genesys.com/company/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:29.630412+00:00",
+      "checked_at": "2026-12-25T01:19:36.784918+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4503,7 +4503,7 @@
       "career_url": "https://solace.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:30.793534+00:00",
+      "checked_at": "2026-12-25T01:19:28.357965+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4511,10 +4511,10 @@
       "url": "https://www.macdon.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.macdon.com/fr/carrières",
+      "career_url": "https://www.macdon.com/careers/accounting-administrator-9-month-term-red-deer-ab-2",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:30.831371+00:00",
+      "checked_at": "2026-12-25T01:19:49.424867+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4522,10 +4522,10 @@
       "url": "https://www.modernatx.com/en-US/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.modernatx.com/careers/life-at-moderna",
+      "career_url": "https://www.modernatx.com/careers/meet-our-changemakers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:30.935623+00:00",
+      "checked_at": "2026-12-25T01:19:27.479252+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4536,7 +4536,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:31.097555+00:00",
+      "checked_at": "2026-12-25T01:19:26.815719+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4544,10 +4544,10 @@
       "url": "https://hydroottawa.com/en/about-us/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://hydroottawa.com/fr/propos/careers/programme-de-stages-dete",
+      "career_url": "https://hydroottawa.com/en/about-us/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:31.372305+00:00",
+      "checked_at": "2026-12-25T01:19:41.591294+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4555,10 +4555,10 @@
       "url": "https://careers.bakerhughes.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.bakerhughes.com/global/en/Early-Careers-BakerHughes",
+      "career_url": "https://careers.bakerhughes.com/global/en/Experienced-Careers-Baker-Hughes",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:31.818608+00:00",
+      "checked_at": "2026-12-25T01:19:48.315997+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4569,7 +4569,7 @@
       "career_url": "https://careers.usask.ca/index.php",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:32.113325+00:00",
+      "checked_at": "2026-12-25T01:19:29.474983+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4577,10 +4577,10 @@
       "url": "https://careers.snap.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.snap.com/job?id=R0047141",
+      "career_url": "https://careers.snap.com/job?id=R0047006",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:32.319025+00:00",
+      "checked_at": "2026-12-25T01:20:06.878683+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4588,10 +4588,10 @@
       "url": "https://www.kruger.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/forgotID?org=KRUGER2&cws=77",
+      "career_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/jobSearch?org=KRUGER2&cws=77",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:32.552687+00:00",
+      "checked_at": "2026-12-25T01:19:34.074761+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4599,21 +4599,21 @@
       "url": "https://www.hubspot.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.hubspot.com/en/jobs/8175193/?gh_jid=8175193",
+      "career_url": "https://careers.hubspot.com/en/jobs/8044961/associate-corporate-development/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:33.136920+00:00",
-      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:56.745871+00:00",
+      "note": "HTTP Error 404: Not Found; HTTP Error 404: Not Found; bounded page/time limit reached"
     },
     {
       "company": "Hootsuite",
       "url": "https://www.hootsuite.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.hootsuite.com/jobs/customer-care-advocate-hoot-hiring-sprint-mexico-city-mexico",
+      "career_url": "https://careers.hootsuite.com/jobs/account-executive-enterprise-sales-english-spanish-and-portuguese-speaking-mexico-city-mexico",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:33.178211+00:00",
+      "checked_at": "2026-12-25T01:19:41.398366+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4624,7 +4624,7 @@
       "career_url": "https://careers.nttdata.com/global/en/cookiesettings",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:33.760215+00:00",
+      "checked_at": "2026-12-25T01:19:33.014947+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4632,32 +4632,32 @@
       "url": "https://careers.etsy.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.etsy.com/jobs/senior-product-manager-audience-and-signals-martech-brooklyn-new-york-united-states",
+      "career_url": "https://careers.etsy.com/jobs/senior-director-associate-general-counsel-product-brooklyn-new-york-united-states",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:33.882539+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:40.893544+00:00",
+      "note": "No supported job data exposed in inspected pages"
     },
     {
       "company": "McKesson Canada",
       "url": "https://careers.mckesson.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.mckesson.com/fr-ca/lieu-de-travail/cork/senior-data-platform-engineer/733/104467947984/817372",
+      "career_url": "https://careers.mckesson.com/en/job/cork/senior-data-platform-engineer/733/104467947984",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:34.529521+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:19:58.768173+00:00",
+      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
     },
     {
       "company": "Postmedia",
       "url": "https://www.postmedia.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.postmedia.com/careers/the-michelle-lang-fellowship/",
+      "career_url": "https://www.postmedia.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:35.535253+00:00",
+      "checked_at": "2026-12-25T01:19:38.681101+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4687,10 +4687,10 @@
       "url": "https://jobs.wawanesa.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.wawanesa.com/jobs/what-we-offer/career-development",
+      "career_url": "https://jobs.wawanesa.com/job/Calgary%2C-AB-%28Hybrid%29-Manager%2C-Underwriting-Operations%2C-Commercial-Middle-Market-AutoFleet-AB/609244117/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:38.192628+00:00",
+      "checked_at": "2026-12-25T01:19:49.828225+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4698,10 +4698,10 @@
       "url": "https://careers.stryker.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.stryker.com/jobs?filter[city][0]=Belfast",
+      "career_url": "https://careers.stryker.com/jobs?filter[country][0]=Argentina",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:38.198843+00:00",
+      "checked_at": "2026-12-25T01:19:56.414054+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4712,7 +4712,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:38.259991+00:00",
+      "checked_at": "2026-12-25T01:19:36.842301+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4723,7 +4723,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:38.322245+00:00",
+      "checked_at": "2026-12-25T01:19:36.935008+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4734,7 +4734,7 @@
       "career_url": "https://myprocom-portal.procomservices.com/jobs/privacy-impact-assessment-pia-specialist-senior-2-toronto-3183904e",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:39.638996+00:00",
+      "checked_at": "2026-12-25T01:19:38.008531+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4742,10 +4742,10 @@
       "url": "https://mailchimp.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://mailchimp.com/es/jobs/",
+      "career_url": "https://mailchimp.com/pt-br/jobs/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:39.705875+00:00",
+      "checked_at": "2026-12-25T01:20:17.180744+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4756,7 +4756,7 @@
       "career_url": "https://www.timhortons.ca/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:39.834178+00:00",
+      "checked_at": "2026-12-25T01:19:39.500003+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4767,7 +4767,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:39.995720+00:00",
+      "checked_at": "2026-12-25T01:19:38.181226+00:00",
       "note": "unsafe URL"
     },
     {
@@ -4775,10 +4775,10 @@
       "url": "https://www.canada.ca/en/services/jobs/opportunities/government.html",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.canada.ca/en/department-national-defence/corporate/job-opportunities/civilian-jobs/civilian-job-opportunities/students-and-new-grads/materiel-acquisition-support-officer-development-program.html",
+      "career_url": "https://www.canada.ca/en/department-national-defence/corporate/job-opportunities/civilian-jobs/governor-in-council-appointments.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:40.126896+00:00",
+      "checked_at": "2026-12-25T01:20:18.942755+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4786,10 +4786,10 @@
       "url": "https://www.sasktel.com/about-us/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.sasktel.com/go/Current-Opportunities/2684517/?q=&sortColumn=sort_department&sortDirection=desc",
+      "career_url": "https://jobs.sasktel.com/go/Current-Opportunities/2684517/?q=&sortColumn=referencedate&sortDirection=asc",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:41.674711+00:00",
+      "checked_at": "2026-12-25T01:19:58.950468+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4800,7 +4800,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:41.713970+00:00",
+      "checked_at": "2026-12-25T01:19:40.979391+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4808,10 +4808,10 @@
       "url": "https://fcr.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://fcr.ca/fr/carrieres/",
+      "career_url": "https://fcr.ca/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:43.130827+00:00",
+      "checked_at": "2026-12-25T01:19:57.803256+00:00",
       "note": "HTTP Error 404: Not Found; HTTP Error 404: Not Found"
     },
     {
@@ -4822,7 +4822,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:43.372143+00:00",
+      "checked_at": "2026-12-25T01:19:41.335901+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -4833,7 +4833,7 @@
       "career_url": "https://jobs.slalom.com/en_US/careersmarketplace/SearchJobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:44.507831+00:00",
+      "checked_at": "2026-12-25T01:19:42.247525+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4844,7 +4844,7 @@
       "career_url": "https://jobs.uber.com/en/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:44.631782+00:00",
+      "checked_at": "2026-12-25T01:19:42.517873+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4852,10 +4852,10 @@
       "url": "https://www.fivetran.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.fivetran.com/ja/careers",
+      "career_url": "https://www.fivetran.com/fr/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:45.677634+00:00",
+      "checked_at": "2026-12-25T01:19:53.271057+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4866,7 +4866,7 @@
       "career_url": "https://careers.rbi.com/global/en/c/finance-accounting-tax-jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:46.810752+00:00",
+      "checked_at": "2026-12-25T01:19:44.273019+00:00",
       "note": "HTTP Error 500: Internal Server Error"
     },
     {
@@ -4877,7 +4877,7 @@
       "career_url": "https://careers.justeattakeaway.com/global/en",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:46.998978+00:00",
+      "checked_at": "2026-12-25T01:19:45.397943+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4885,10 +4885,10 @@
       "url": "https://jobs.boeing.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.boeing.com/Meet-Pete-Kunz-Chief-Engineer",
+      "career_url": "https://jobs.boeing.com/Meet-Chad",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:47.265609+00:00",
+      "checked_at": "2026-12-25T01:20:34.561577+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4896,10 +4896,10 @@
       "url": "https://careers.trimble.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://trimblecareers.trimble.com/early-careers?filter%5Bcf_job_family_group%5D%5B0%5D=Intern&filter%5Bcf_job_family_group%5D%5B1%5D=Rotational%20Program",
+      "career_url": "https://trimblecareers.trimble.com/jobs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:47.468667+00:00",
+      "checked_at": "2026-12-25T01:19:59.161299+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -4921,7 +4921,7 @@
       "career_url": "https://paladinsecurity.com/wp-content/uploads/2022/12/Careers-Page-Progression-Video_4.mp4",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:49.494243+00:00",
+      "checked_at": "2026-12-25T01:19:49.410741+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4940,10 +4940,10 @@
       "url": "https://jobs.torontohydro.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.torontohydro.com/careers/darar-abdissa",
+      "career_url": "https://www.torontohydro.com/careers/mary-eapen",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:51.154882+00:00",
+      "checked_at": "2026-12-25T01:20:06.739848+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4954,7 +4954,7 @@
       "career_url": "https://jobs.kuehne-nagel.com/global/en",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:51.329585+00:00",
+      "checked_at": "2026-12-25T01:19:50.797651+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4965,7 +4965,7 @@
       "career_url": "https://jobs.thermofisher.com/global/en/cookiesettings",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:51.528688+00:00",
+      "checked_at": "2026-12-25T01:19:45.288184+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4976,7 +4976,7 @@
       "career_url": "https://unityhealth.to/get-involved/the-unity-experience/career-growth/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:52.371921+00:00",
+      "checked_at": "2026-12-25T01:20:04.484664+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -4987,7 +4987,7 @@
       "career_url": "https://careers.weatherford.com/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:52.747069+00:00",
+      "checked_at": "2026-12-25T01:19:47.335850+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5009,7 +5009,7 @@
       "career_url": "https://www.teksystems.com/content/dam/tek/library/documents/careers/lca/nop-siliconfailureanalysisengineer-austin-tx.pdf",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:53.737279+00:00",
+      "checked_at": "2026-12-25T01:19:48.618500+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5017,10 +5017,10 @@
       "url": "https://www.payments.ca/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.payments.ca/connect/payments-canada-careers",
+      "career_url": "https://www.payments.ca/connect/careers/diversity-equity-and-inclusion",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:54.068059+00:00",
+      "checked_at": "2026-12-25T01:19:55.806713+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5028,10 +5028,10 @@
       "url": "https://careers.starbucks.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.starbucks.com/discover-opportunities/international-careers/",
+      "career_url": "https://careers.starbucks.com/discover-opportunities/internships/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:55.761888+00:00",
+      "checked_at": "2026-12-25T01:20:16.256295+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5039,10 +5039,10 @@
       "url": "https://www.hydroquebec.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://emploi.hydroquebec.com/go/Emplois-pour-les-etudiants-et-etudiantes/2661517/",
+      "career_url": "https://emploi.hydroquebec.com/job/Plusieurs-villes-disponibles-Candidatures-spontan%C3%A9es-Emplois-pour-les-%C3%A9tudiants-et-%C3%A9tudiantes-QC/145983-fr_FR/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:56.940010+00:00",
+      "checked_at": "2026-12-25T01:20:00.786548+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5053,8 +5053,8 @@
       "career_url": "https://www.vonage.com/careers/search/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:57.360477+00:00",
-      "note": "No supported job data exposed in inspected pages"
+      "checked_at": "2026-12-25T01:20:31.525220+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Graham Construction",
@@ -5064,7 +5064,7 @@
       "career_url": "https://www.grahambuilds.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:57.621896+00:00",
+      "checked_at": "2026-12-25T01:19:58.235982+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5072,10 +5072,10 @@
       "url": "https://www.cameco.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.cameco.com/careers/frequently-asked-questions",
+      "career_url": "https://www.cameco.com/careers/meet-our-people/people/eugenie-lafleur",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:57.707444+00:00",
+      "checked_at": "2026-12-25T01:20:02.359984+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5083,10 +5083,10 @@
       "url": "https://www.nspower.ca/about-us/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.nspower.ca/careers/jobs-library",
+      "career_url": "https://www.nspower.ca/about-us/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:57.744239+00:00",
+      "checked_at": "2026-12-25T01:19:56.111940+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5097,7 +5097,7 @@
       "career_url": "https://solink.com/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:57.778720+00:00",
+      "checked_at": "2026-12-25T01:19:57.331555+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5105,10 +5105,10 @@
       "url": "https://www.symcor.ca/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.symcor.ca/fr/vie-chez-symcor/carrières",
+      "career_url": "https://www.symcor.ca/life-at-symcor/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:58.484388+00:00",
+      "checked_at": "2026-12-25T01:19:56.382006+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5119,7 +5119,7 @@
       "career_url": "https://careers.fctgcareers.com/en/job/533696/senior-ai-engineer-south-bank-qld",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:58.901798+00:00",
+      "checked_at": "2026-12-25T01:19:52.261525+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5130,7 +5130,7 @@
       "career_url": "https://www.axiomzen.co/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:03:59.025693+00:00",
+      "checked_at": "2026-12-25T01:19:53.899093+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5138,10 +5138,10 @@
       "url": "https://jobs.merck.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.merck.com/us/en",
+      "career_url": "https://jobs.merck.com/us/en/jointalentcommunity?applyType=JTC",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:00.273983+00:00",
+      "checked_at": "2026-12-25T01:20:24.089943+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5152,7 +5152,7 @@
       "career_url": "https://www.volvogroup.com/en/careers.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:00.915772+00:00",
+      "checked_at": "2026-12-25T01:19:54.920861+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5163,7 +5163,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:01.154545+00:00",
+      "checked_at": "2026-12-25T01:19:56.089762+00:00",
       "note": "HTTP Error 404: Not Found"
     },
     {
@@ -5171,10 +5171,10 @@
       "url": "https://www.firstnational.ca/about/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.firstnational.ca/about/careers/starting-your-career",
+      "career_url": "https://www.firstnational.ca/about/careers/stories",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:02.541391+00:00",
+      "checked_at": "2026-12-25T01:20:32.188296+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5185,7 +5185,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:03.794091+00:00",
+      "checked_at": "2026-12-25T01:19:56.911939+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5196,7 +5196,7 @@
       "career_url": "https://careers.wasteconnections.com/us/en/cookiesettings",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:05.426006+00:00",
+      "checked_at": "2026-12-25T01:19:57.366109+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5204,10 +5204,10 @@
       "url": "https://www.vertafore.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.vertafore.com/about/join-our-team",
-      "status": "unparsed",
+      "career_url": null,
+      "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:06.885115+00:00",
+      "checked_at": "2026-12-25T01:19:59.216021+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5218,7 +5218,7 @@
       "career_url": "https://jobs.citi.com/early-career-programs",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:07.346988+00:00",
+      "checked_at": "2026-12-25T01:20:11.709978+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5226,21 +5226,21 @@
       "url": "https://www.sickkids.ca/en/careers-volunteer/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.sickkids.ca/en/careers-volunteer/careers/workplace-inclusion/",
+      "career_url": "https://www.sickkids.ca/en/careers-volunteer/careers/why-work-at-sickkids/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:07.885578+00:00",
-      "note": "unsafe URL; unsafe URL; bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:20:34.605995+00:00",
+      "note": "unsafe URL; unsafe URL; unsafe URL; bounded page/time limit reached"
     },
     {
       "company": "York University",
       "url": "https://www.yorku.ca/jobs/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6DCFB16E83301006E0B7F188CE98D861F08081444811431043278B3A57C52AD8C89846BC7DA1EA98EDD79DFE4F779FA3EB9EFED599E0C71183FC205F3E18ECD044EB5D3B4CB88F966FDCAEE8AACD49C105CF05A79A81600258AE694F350090D61F508BAFA51AE2D16A7D11CCD3FE1C396E331E2B79AFB52ADAA6BEEFA128CBBE6E6E645DEDE32D9C661A68CA81CCC11B5C9626E224671FE23026C64FD3EAAC198E3B13B7DB8903C8887536F67D53BD054FFFDE82E3846E9529137FCF49E06546C53913675AD2FCA4680917AED4255515AB29D4BFE0E0CE8727010000",
+      "career_url": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6DCF4D6F84201006E07FE3D1808A1F070EA8D898341CD678E8C958769A25153080DDF8EF8B4D8F7B7B6726F364E67333D3C33E27E9ECB681A31FC99775122690415923560DB1E5BFE17C03D39F86D608154D5D9125470D8E055EF08C17845022EC050978FA7E0DD796B0CCC987FAB9723877B846F4C697968991DF62605D37F3F13D390E757F0967C5827056A264775682F763004D77EBC2BAA5D26A7D1825D7EBCED4443B3591489451619EC7FE2548FE3D0F9B0673D02CAFFE9EA3458B192E6B920D7CC02C1F0819FAB26ABA96A39C3703FB05696A307527010000",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:07.897381+00:00",
+      "checked_at": "2026-12-25T01:20:08.363588+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5251,7 +5251,7 @@
       "career_url": "https://careers.tranetechnologies.com/global/en/cookiesettings",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:08.625273+00:00",
+      "checked_at": "2026-12-25T01:19:58.273143+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5262,7 +5262,7 @@
       "career_url": null,
       "status": "error",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:09.184958+00:00",
+      "checked_at": "2026-12-25T01:20:07.355775+00:00",
       "note": "unsafe URL"
     },
     {
@@ -5270,10 +5270,10 @@
       "url": "https://www.home.sandvik/en/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.home.sandvik/en/careers/job-areas/finance/?Category=Finance",
+      "career_url": "https://www.home.sandvik/en/careers/job-areas/engineering/?Category=Engineering",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:09.347507+00:00",
+      "checked_at": "2026-12-25T01:20:38.830197+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5281,10 +5281,10 @@
       "url": "https://www.crowdstrike.com/en-us/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.crowdstrike.com/en-au/careers/",
+      "career_url": "https://www.crowdstrike.com/es-es/careers/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:09.410865+00:00",
+      "checked_at": "2026-12-25T01:20:41.051940+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5292,10 +5292,10 @@
       "url": "https://careers.pembina.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.pembina.com/job/Calgary-LNG-Logistics-Supervisor-AB-T2P-1G1/1458090500/",
+      "career_url": "https://www.pembina.com/careers/working-in-the-usa",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:09.780941+00:00",
+      "checked_at": "2026-12-25T01:20:39.179216+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5303,10 +5303,10 @@
       "url": "https://www.ig.ca/en/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.ig.ca/fr/carrieres/carrieres-de-conseiller-financier",
+      "career_url": "https://www.ig.ca/fr/carrieres/occasions-en-enterprise",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:13.916601+00:00",
+      "checked_at": "2026-12-25T01:20:42.084762+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5314,10 +5314,10 @@
       "url": "https://aecom.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://aecom.com/careers/graduates-and-early-careers/",
+      "career_url": "https://aecom.com/careers/career-paths/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:14.011121+00:00",
+      "checked_at": "2026-12-25T01:20:39.424518+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5325,10 +5325,10 @@
       "url": "https://www.uottawa.ca/about-us/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.uottawa.ca/about-us/careers/benefits",
+      "career_url": "https://www.uottawa.ca/about-us/careers/frequently-asked-questions",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:14.316847+00:00",
+      "checked_at": "2026-12-25T01:20:32.580822+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5336,10 +5336,10 @@
       "url": "https://jobs.canfor.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.canfor.com/job/El-Dorado-Machine-Operator-AR/1460403200/",
+      "career_url": "https://jobs.canfor.com/job/El-Dorado-Forklift-Operator-AR/1460408800/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:14.379881+00:00",
+      "checked_at": "2026-12-25T01:20:13.616087+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5347,10 +5347,10 @@
       "url": "https://www.torontomu.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.torontomu.ca/career-coop-student-success/career-coop/career-advice/",
+      "career_url": "https://www.torontomu.ca/career-coop-student-success/career-coop/career-resources/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:14.566217+00:00",
+      "checked_at": "2026-12-25T01:20:34.069315+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5358,10 +5358,10 @@
       "url": "https://jobs.mississauga.ca/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.mississauga.ca/job/Mississauga-Golf-Starter-ON/609121817/",
+      "career_url": "https://jobs.mississauga.ca/job/Mississauga-Golf-Attendant-Power-Carts-ON/609121917/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:15.141750+00:00",
+      "checked_at": "2026-12-25T01:20:19.346124+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5369,10 +5369,10 @@
       "url": "https://www.alteryx.com/about-us/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.alteryx.com/fr/about-us/careers",
+      "career_url": "https://www.alteryx.com/es/about-us/careers",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:16.371658+00:00",
+      "checked_at": "2026-12-25T01:20:44.262976+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5380,10 +5380,10 @@
       "url": "https://careers.caterpillar.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.cat.com/en_US/support/operations/jobsite-solutions.html",
+      "career_url": "https://www.cat.com/en_US/support/operations/jobsite-solutions/cat-job-site-solutions.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:17.045735+00:00",
+      "checked_at": "2026-12-25T01:20:31.285134+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5391,21 +5391,21 @@
       "url": "https://asana.com/jobs",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://asana.com/jobs/chicago",
+      "career_url": "https://asana.com/jobs/apply/6981655",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:17.918492+00:00",
-      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:20:47.007367+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Tetra Tech",
       "url": "https://www.tetratech.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.tetratech.com/careers/partner-organizations/",
+      "career_url": "https://www.tetratech.com/careers/recruitment-fraud-warning/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:18.025085+00:00",
+      "checked_at": "2026-12-25T01:20:43.778125+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5413,10 +5413,10 @@
       "url": "https://www.heidelbergmaterials.com/en/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://career.heidelbergmaterials.com/jobs/senior-enterprise-architect-f-m-d/139b0f97-8823-45e3-99c2-b8eb7a578194",
+      "career_url": "https://career.heidelbergmaterials.com/jobs/rechtsreferendar-w-m-d-wahlstation-arbeitsrecht-im-bereich-labour-law-labour-relations/eb867415-5dee-46fb-bef2-b98af0b2f9fd",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:18.174650+00:00",
+      "checked_at": "2026-12-25T01:20:33.322491+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -5424,10 +5424,10 @@
       "url": "https://jobs.utoronto.ca/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.utoronto.ca/go/Librarian-Opportunities/2678017/",
+      "career_url": "https://jobs.utoronto.ca/go/Faculty-Opportunities/2607417/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:18.754541+00:00",
+      "checked_at": "2026-12-25T01:20:42.556391+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5435,10 +5435,10 @@
       "url": "https://www.saputo.com/en/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.saputo.com/en/careers/millwright-stories?utm_source=saputo-com&utm_medium=internal-website&utm_campaign=careers-en-millwright-btn",
+      "career_url": "https://www.saputo.com/en/careers/maintenance-team-stories?utm_source=saputo-com&utm_medium=internal-website&utm_campaign=careers-en-usa-maintenance-btn",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:19.920193+00:00",
+      "checked_at": "2026-12-25T01:20:44.305636+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5446,10 +5446,10 @@
       "url": "https://www.kone.com/en/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.kone.com/global/en/careers/offices/asia-pacific-middle-east-africa.html",
+      "career_url": "https://www.kone.com/global/en/careers/teams.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:20.477863+00:00",
+      "checked_at": "2026-12-25T01:20:54.851482+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5457,21 +5457,21 @@
       "url": "https://www.finning.com/en_CA/company/careers.html",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.finning.com/en_CA/company/careers/our-people.html",
+      "career_url": "https://www.finning.com/en_CA/company/careers/life-at-finning.html",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:21.317973+00:00",
-      "note": "No supported job data exposed in inspected pages"
+      "checked_at": "2026-12-25T01:20:50.981271+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "Home Depot Canada",
       "url": "https://careers.homedepot.ca/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://careers.homedepot.ca/career-areas/loss-prevention-opportunities",
+      "career_url": "https://careers.homedepot.ca/career-areas/retail-management-opportunities",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:21.524714+00:00",
+      "checked_at": "2026-12-25T01:20:46.278512+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -5479,21 +5479,21 @@
       "url": "https://www.first-quantum.com/English/careers/default.aspx",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.first-quantum.com/careers/careers-faqs/",
+      "career_url": "https://www.first-quantum.com/careers/join-us/?job_id={{requisition_number}}",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:23.307331+00:00",
-      "note": "HTTP Error 404: Not Found; bounded page/time limit reached"
+      "checked_at": "2026-12-25T01:20:48.563772+00:00",
+      "note": "bounded page/time limit reached"
     },
     {
       "company": "EXP",
       "url": "https://www.exp.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://www.exp.com/careers/students-recent-graduates/",
+      "career_url": "https://www.exp.com/fr/carrieres/pourquoi-travailler-chez-exp/",
       "status": "unparsed",
       "matches": 0,
-      "checked_at": "2026-12-22T23:04:25.407936+00:00",
+      "checked_at": "2026-12-25T01:20:52.551625+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -8980,7 +8980,7 @@
       "career_url": "https://jobs.ashbyhq.com/wealthsimple",
       "status": "ok",
       "matches": 1,
-      "checked_at": "2026-12-24T18:42:54.712490+00:00"
+      "checked_at": "2026-12-25T01:20:24.090192+00:00"
     },
     {
       "company": "Jane",
@@ -8990,7 +8990,7 @@
       "career_url": "https://jobs.ashbyhq.com/jane",
       "status": "ok",
       "matches": 3,
-      "checked_at": "2026-12-24T18:42:54.712669+00:00"
+      "checked_at": "2026-12-25T01:20:24.090232+00:00"
     },
     {
       "company": "Mixpanel",
@@ -9000,7 +9000,7 @@
       "career_url": "https://job-boards.greenhouse.io/mixpanel",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.712698+00:00"
+      "checked_at": "2026-12-25T01:20:24.090258+00:00"
     },
     {
       "company": "StackAdapt",
@@ -9010,7 +9010,7 @@
       "career_url": "https://job-boards.greenhouse.io/stackadapt",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.712836+00:00"
+      "checked_at": "2026-12-25T01:20:24.090280+00:00"
     },
     {
       "company": "Hopper",
@@ -9020,7 +9020,7 @@
       "career_url": "https://jobs.ashbyhq.com/hopper/00393593-765a-44d7-8787-3226e40e1470",
       "status": "ok",
       "matches": 6,
-      "checked_at": "2026-12-24T18:42:54.712860+00:00"
+      "checked_at": "2026-12-25T01:20:24.090304+00:00"
     },
     {
       "company": "Geotab",
@@ -9030,7 +9030,7 @@
       "career_url": "https://job-boards.greenhouse.io/geotab/jobs/5440939008/",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713000+00:00",
+      "checked_at": "2026-12-25T01:20:24.090322+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9041,7 +9041,7 @@
       "career_url": "https://job-boards.greenhouse.io/grafanalabs",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713028+00:00",
+      "checked_at": "2026-12-25T01:20:24.090338+00:00",
       "note": "No supported job data exposed in inspected pages"
     },
     {
@@ -9052,7 +9052,7 @@
       "career_url": "https://jobs.ashbyhq.com/1password",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713207+00:00"
+      "checked_at": "2026-12-25T01:20:24.090355+00:00"
     },
     {
       "company": "Scale AI",
@@ -9062,7 +9062,7 @@
       "career_url": "https://job-boards.greenhouse.io/scaleai/jobs/4488520005",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713230+00:00"
+      "checked_at": "2026-12-25T01:20:24.090372+00:00"
     },
     {
       "company": "Fullscript",
@@ -9072,7 +9072,7 @@
       "career_url": "https://jobs.lever.co/fullscript/0011a5a5-66ef-4bb8-aca5-fc2e2294b1f2",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713248+00:00"
+      "checked_at": "2026-12-25T01:20:24.090389+00:00"
     },
     {
       "company": "Figma",
@@ -9082,7 +9082,7 @@
       "career_url": "https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713428+00:00"
+      "checked_at": "2026-12-25T01:20:24.090407+00:00"
     },
     {
       "company": "Reddit",
@@ -9092,7 +9092,7 @@
       "career_url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
       "status": "ok",
       "matches": 2,
-      "checked_at": "2026-12-24T18:42:54.713455+00:00"
+      "checked_at": "2026-12-25T01:20:24.090426+00:00"
     },
     {
       "company": "Cohere",
@@ -9102,7 +9102,7 @@
       "career_url": "https://jobs.ashbyhq.com/cohere",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.713609+00:00"
+      "checked_at": "2026-12-25T01:20:24.090465+00:00"
     },
     {
       "company": "GitLab",
@@ -9146,14 +9146,24 @@
       "checked_at": "2026-12-24T18:42:54.713855+00:00"
     },
     {
-      "company": "KOHO",
-      "url": "https://www.koho.ca/careers/",
+      "company": "Visier",
+      "url": "https://www.visier.com/company/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/koho",
+      "career_url": "https://jobs.ashbyhq.com/visier/",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.058575+00:00"
+      "checked_at": "2026-12-24T18:42:54.748211+00:00"
+    },
+    {
+      "company": "Visier Inc",
+      "url": "https://www.visier.com/about/careers/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false,
+      "career_url": "https://jobs.ashbyhq.com/visier/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:54.749729+00:00"
     },
     {
       "company": "Percona",
@@ -9164,6 +9174,27 @@
       "status": "ok",
       "matches": 0,
       "checked_at": "2026-12-24T18:42:54.772406+00:00"
+    },
+    {
+      "company": "Redgate",
+      "url": "https://www.red-gate.com/our-company/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/red-gate/5f52d499-4518-42fc-81c8-22e2e3cc1b4b/application",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:54.780345+00:00",
+      "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Netlify",
+      "url": "https://www.netlify.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://boards.greenhouse.io/netlify/jobs/4224129002",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:54.783282+00:00"
     },
     {
       "company": "Starburst",
@@ -9187,44 +9218,24 @@
       "note": "bounded page/time limit reached"
     },
     {
-      "company": "Netlify",
-      "url": "https://www.netlify.com/careers/",
+      "company": "Yugabyte",
+      "url": "https://www.yugabyte.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://boards.greenhouse.io/netlify/jobs/4224129002",
+      "career_url": "https://boards.greenhouse.io/yugabyte",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.783282+00:00"
+      "checked_at": "2026-12-24T18:42:54.862221+00:00"
     },
     {
-      "company": "Visier Inc",
-      "url": "https://www.visier.com/about/careers/",
-      "origin": "CanadianTech (MIT; legacy candidate)",
-      "priority": false,
-      "career_url": "https://jobs.ashbyhq.com/visier/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.749729+00:00"
-    },
-    {
-      "company": "Acquia",
-      "url": "https://www.acquia.com/careers",
+      "company": "BenchSci",
+      "url": "https://www.benchsci.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/acquia/jobs/8000008",
+      "career_url": "https://jobs.ashbyhq.com/benchsci",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.887435+00:00"
-    },
-    {
-      "company": "Visier",
-      "url": "https://www.visier.com/company/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/visier/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.748211+00:00"
+      "checked_at": "2026-12-24T18:42:54.873328+00:00"
     },
     {
       "company": "Ahrefs",
@@ -9237,15 +9248,14 @@
       "checked_at": "2026-12-24T18:42:54.885254+00:00"
     },
     {
-      "company": "Redgate",
-      "url": "https://www.red-gate.com/our-company/careers/",
+      "company": "Acquia",
+      "url": "https://www.acquia.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/red-gate/5f52d499-4518-42fc-81c8-22e2e3cc1b4b/application",
+      "career_url": "https://job-boards.greenhouse.io/acquia/jobs/8000008",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.780345+00:00",
-      "note": "No supported job data exposed in inspected pages"
+      "checked_at": "2026-12-24T18:42:54.887435+00:00"
     },
     {
       "company": "Miro",
@@ -9259,16 +9269,6 @@
       "note": "bounded page/time limit reached"
     },
     {
-      "company": "Dataiku",
-      "url": "https://www.dataiku.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/dataiku",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.029520+00:00"
-    },
-    {
       "company": "REDSpace",
       "url": "https://www.redspace.com",
       "origin": "CanadianTech (MIT; legacy candidate)",
@@ -9280,24 +9280,14 @@
       "note": "No supported job data exposed in inspected pages"
     },
     {
-      "company": "BenchSci",
-      "url": "https://www.benchsci.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/benchsci",
+      "company": "deepgenomics",
+      "url": "https://www.deepgenomics.com/",
+      "origin": "CanadianTech (MIT; legacy candidate)",
+      "priority": false,
+      "career_url": "https://jobs.lever.co/deepgenomics",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.873328+00:00"
-    },
-    {
-      "company": "Yugabyte",
-      "url": "https://www.yugabyte.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://boards.greenhouse.io/yugabyte",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.862221+00:00"
+      "checked_at": "2026-12-24T18:42:54.928882+00:00"
     },
     {
       "company": "SingleStore",
@@ -9310,17 +9300,6 @@
       "checked_at": "2026-12-24T18:42:54.948235+00:00"
     },
     {
-      "company": "NielsenIQ",
-      "url": "https://nielseniq.com/global/en/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165801743-software-engineer-nodejs-java-spring-boot-",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.043628+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
       "company": "Continental",
       "url": "https://jobs.continental.com/",
       "origin": "Independently curated employer website candidate",
@@ -9330,6 +9309,16 @@
       "matches": 0,
       "checked_at": "2026-12-24T18:42:55.022396+00:00",
       "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Dataiku",
+      "url": "https://www.dataiku.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/dataiku",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.029520+00:00"
     },
     {
       "company": "Similarweb",
@@ -9353,6 +9342,17 @@
       "note": "bounded page/time limit reached"
     },
     {
+      "company": "NielsenIQ",
+      "url": "https://nielseniq.com/global/en/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165801743-software-engineer-nodejs-java-spring-boot-",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.043628+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
       "company": "Tripadvisor",
       "url": "https://careers.tripadvisor.com/",
       "origin": "Independently curated employer website candidate",
@@ -9363,24 +9363,14 @@
       "checked_at": "2026-12-24T18:42:55.052149+00:00"
     },
     {
-      "company": "Verint",
-      "url": "https://www.verint.com/careers/",
+      "company": "KOHO",
+      "url": "https://www.koho.ca/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/verint",
+      "career_url": "https://jobs.ashbyhq.com/koho",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.339540+00:00"
-    },
-    {
-      "company": "deepgenomics",
-      "url": "https://www.deepgenomics.com/",
-      "origin": "CanadianTech (MIT; legacy candidate)",
-      "priority": false,
-      "career_url": "https://jobs.lever.co/deepgenomics",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:54.928882+00:00"
+      "checked_at": "2026-12-24T18:42:55.058575+00:00"
     },
     {
       "company": "Relay",
@@ -9393,6 +9383,58 @@
       "checked_at": "2026-12-24T18:42:55.168706+00:00"
     },
     {
+      "company": "Paramount",
+      "url": "https://careers.paramount.com/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/skydance/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.170591+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Versapay",
+      "url": "https://www.versapay.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/versapay",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.247555+00:00"
+    },
+    {
+      "company": "AltaML",
+      "url": "https://altaml.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/altaml/",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.302007+00:00"
+    },
+    {
+      "company": "Talkdesk",
+      "url": "https://www.talkdesk.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/7613717",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.304445+00:00"
+    },
+    {
+      "company": "Smartsheet",
+      "url": "https://www.smartsheet.com/careers",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8399893",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.327106+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
       "company": "Borrowell",
       "url": "https://borrowell.com/careers",
       "origin": "Independently curated employer website candidate",
@@ -9402,6 +9444,26 @@
       "matches": 0,
       "checked_at": "2026-12-24T18:42:55.338618+00:00",
       "note": "No supported job data exposed in inspected pages"
+    },
+    {
+      "company": "Verint",
+      "url": "https://www.verint.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.ashbyhq.com/verint",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.339540+00:00"
+    },
+    {
+      "company": "Pelmorex",
+      "url": "https://www.pelmorex.com/careers/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://jobs.lever.co/pelmorex",
+      "status": "ok",
+      "matches": 0,
+      "checked_at": "2026-12-24T18:42:55.344243+00:00"
     },
     {
       "company": "Hugging Face",
@@ -9425,25 +9487,14 @@
       "checked_at": "2026-12-24T18:42:55.410846+00:00"
     },
     {
-      "company": "Talkdesk",
-      "url": "https://www.talkdesk.com/careers/",
+      "company": "Plooto",
+      "url": "https://www.plooto.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/7613717",
+      "career_url": "https://jobs.lever.co/plooto",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.304445+00:00"
-    },
-    {
-      "company": "SAP",
-      "url": "https://jobs.sap.com/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165850659-sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc?oga=true",
-      "status": "ok",
-      "matches": 1,
-      "checked_at": "2026-12-24T18:42:55.611586+00:00",
-      "note": "bounded page/time limit reached"
+      "checked_at": "2026-12-24T18:42:55.505552+00:00"
     },
     {
       "company": "Eventbase",
@@ -9457,16 +9508,6 @@
       "note": "No supported job data exposed in inspected pages"
     },
     {
-      "company": "Plooto",
-      "url": "https://www.plooto.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/plooto",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.505552+00:00"
-    },
-    {
       "company": "Xero",
       "url": "https://www.xero.com/careers/",
       "origin": "Independently curated employer website candidate",
@@ -9477,25 +9518,15 @@
       "checked_at": "2026-12-24T18:42:55.598725+00:00"
     },
     {
-      "company": "Smartsheet",
-      "url": "https://www.smartsheet.com/careers",
+      "company": "SAP",
+      "url": "https://jobs.sap.com/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8399893",
+      "career_url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165850659-sap-customer-success-ixp-intern-sap-innovation-experience-customer-engagement-support-nyc?oga=true",
       "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.327106+00:00",
+      "matches": 1,
+      "checked_at": "2026-12-24T18:42:55.611586+00:00",
       "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Versapay",
-      "url": "https://www.versapay.com/careers",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/versapay",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.247555+00:00"
     },
     {
       "company": "Tecsys",
@@ -9509,14 +9540,14 @@
       "note": "bounded page/time limit reached"
     },
     {
-      "company": "Notion",
-      "url": "https://www.notion.com/careers",
+      "company": "Long View Systems",
+      "url": "https://www.longviewsystems.com/careers/",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.ashbyhq.com/notion/00960f3c-46b6-4ad5-ae6b-4175035b3cb9",
+      "career_url": "https://jobs.lever.co/lvs1",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:56.322336+00:00"
+      "checked_at": "2026-12-24T18:42:55.760387+00:00"
     },
     {
       "company": "City of Ottawa",
@@ -9527,17 +9558,6 @@
       "status": "ok",
       "matches": 0,
       "checked_at": "2026-12-24T18:42:55.827592+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Paramount",
-      "url": "https://careers.paramount.com/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/skydance/",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.170591+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9552,14 +9572,14 @@
       "note": "No supported job data exposed in inspected pages"
     },
     {
-      "company": "AltaML",
-      "url": "https://altaml.com/careers/",
+      "company": "Notion",
+      "url": "https://www.notion.com/careers",
       "origin": "Independently curated employer website candidate",
       "priority": true,
-      "career_url": "https://jobs.lever.co/altaml/",
+      "career_url": "https://jobs.ashbyhq.com/notion/00960f3c-46b6-4ad5-ae6b-4175035b3cb9",
       "status": "ok",
       "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.302007+00:00"
+      "checked_at": "2026-12-24T18:42:56.322336+00:00"
     },
     {
       "company": "Export Development Canada",
@@ -9583,27 +9603,6 @@
       "checked_at": "2026-12-24T18:42:56.489186+00:00"
     },
     {
-      "company": "Cognizant",
-      "url": "https://careers.cognizant.com/ca-en/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://careers.cognizant.com/ca-fr/offres-demploi/00071617951/senior-ai-engineer-python/",
-      "status": "partial",
-      "matches": 8,
-      "checked_at": "2026-12-24T18:43:00.888134+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Pelmorex",
-      "url": "https://www.pelmorex.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/pelmorex",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.344243+00:00"
-    },
-    {
       "company": "Stripe",
       "url": "https://stripe.com/jobs",
       "origin": "Independently curated employer website candidate",
@@ -9612,6 +9611,28 @@
       "status": "partial",
       "matches": 1,
       "checked_at": "2026-12-24T18:43:00.855590+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Cognizant",
+      "url": "https://careers.cognizant.com/ca-en/",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.cognizant.com/emea-de/arbeitsplaetze/00071617951/senior-ai-engineer-python/",
+      "status": "partial",
+      "matches": 8,
+      "checked_at": "2026-12-25T01:19:04.097168+00:00",
+      "note": "bounded page/time limit reached"
+    },
+    {
+      "company": "Intact",
+      "url": "https://careers.intactfc.com/jobs",
+      "origin": "Independently curated employer website candidate",
+      "priority": true,
+      "career_url": "https://careers.intactfc.com/business-development-manager-community-services-intact-public-entities/job/R157386",
+      "status": "partial",
+      "matches": 2,
+      "checked_at": "2026-12-25T01:18:58.912987+00:00",
       "note": "bounded page/time limit reached"
     },
     {
@@ -9624,27 +9645,6 @@
       "matches": 2,
       "checked_at": "2026-12-24T18:43:03.240248+00:00",
       "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Intact",
-      "url": "https://careers.intactfc.com/jobs",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://careers.intactfc.com/claims-advisor-specialty/job/R157366",
-      "status": "partial",
-      "matches": 2,
-      "checked_at": "2026-12-24T18:43:02.775191+00:00",
-      "note": "bounded page/time limit reached"
-    },
-    {
-      "company": "Long View Systems",
-      "url": "https://www.longviewsystems.com/careers/",
-      "origin": "Independently curated employer website candidate",
-      "priority": true,
-      "career_url": "https://jobs.lever.co/lvs1",
-      "status": "ok",
-      "matches": 0,
-      "checked_at": "2026-12-24T18:42:55.760387+00:00"
     }
   ]
 }
