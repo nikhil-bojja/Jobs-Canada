@@ -41,6 +41,18 @@ def run():
      page.locator('#region').select_option('all')
      page.locator('#tracking').select_option('Saved')
      expect(page.locator('#result')).to_have_text('1 matching jobs')
+    aged=[j for j in feed['jobs'] if not j['active'] and j.get('freshness')=='needs_verification' and not j.get('duplicate_of')]
+    if aged:
+     page.locator('#tracking').select_option('')
+     page.locator('#freshness-filter').select_option('needs_verification')
+     expect(page.locator('#result')).to_have_text(f'{len(aged)} matching jobs')
+     expect(page.locator('#jobs article').first).to_contain_text('Needs verification')
+     expect(page.locator('#canada-total')).to_have_text(f'{len(active):,}')
+     page.locator('#jobs article select').first.select_option('Applied')
+     page.locator('#freshness-filter').select_option('')
+     page.locator('#tracking').select_option('Applied')
+     expect(page.locator('#result')).to_have_text('1 matching jobs')
+     expect(page.locator('#jobs article').first).to_contain_text('Needs verification')
     # Network failure must retain a valid inventory.
     page.route('**/data/jobs.json?*',lambda route:route.abort())
     page.locator('#refresh-jobs').click()

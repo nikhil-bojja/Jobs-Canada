@@ -1,6 +1,11 @@
 import unittest
 from collector.collect import role,canadian,clean,validate_snapshot,expired,expand_sources,canonical_posting_url,deduplicate_active_urls,resolve_job_id,url_index,quality_summary
 from datetime import datetime,timezone
+from tempfile import TemporaryDirectory
+from pathlib import Path
+from unittest.mock import patch
+import json
+from collector.collect import search_discoveries,retain_unobserved
 class TestCollector(unittest.TestCase):
  def test_roles(self):
   self.assertEqual(role('Senior Data Engineer'),'Data Engineer')
@@ -64,4 +69,40 @@ class TestCollector(unittest.TestCase):
   with self.assertRaises(ValueError):validate(dict(job,deadline='2026-12-08'))
   validate(dict(job,deadline='2026-12-08',active=False))
   self.assertFalse(expired(dict(deadline='2026-12-09'),datetime.fromisoformat(stamp)))
+ def test_discovery_ageout_preserves_history(self):
+  start='2026-12-07'
+  stamp=start+'T00:00:00+00:00'
+  url='https://example.com/job/1'
+  row=['Data Engineer','Example','Toronto, Ontario',url,None,'Data Engineer',start]
+  with TemporaryDirectory() as tmp:
+   root=Path(tmp);(root/'collector').mkdir()
+   manifest=root/'collector/search_discoveries.json'
+   manifest.write_text(json.dumps([row]))
+   with patch('collector.collect.ROOT',root):
+    aged=set()
+    first_day=datetime.fromisoformat('2026-12-21T12:00:00+00:00')
+    jobs,health=search_discoveries(now=first_day,aged_urls=aged)
+    self.assertEqual(len(jobs),1)
+    self.assertFalse(aged)
+    old=dict(jobs[0],first_seen=stamp,last_seen=stamp,active=True)
+    cutoff=datetime.fromisoformat('2026-12-22T00:00:00+00:00')
+    jobs,health=search_discoveries(now=cutoff,aged_urls=aged)
+    self.assertEqual(jobs,[])
+    self.assertEqual(aged,{url})
+    kept=retain_unobserved(old,cutoff,{health['board']},aged)
+    self.assertFalse(kept['active'])
+    self.assertEqual(kept['freshness'],'needs_verification')
+    for key in ['id','first_seen','last_seen','url','discovered_at']:
+     self.assertEqual(kept[key],old[key])
+    self.assertTrue(old['active'])
+    self.assertEqual(retain_unobserved(kept,cutoff,{health['board']},aged)['freshness'],'needs_verification')
+    self.assertEqual(retain_unobserved(dict(old,deadline='2026-12-21'),cutoff,{health['board']},aged)['freshness'],'inactive')
+    self.assertEqual(retain_unobserved(dict(old,duplicate_of='other'),cutoff,{health['board']},aged)['freshness'],'inactive')
+    self.assertEqual(retain_unobserved(old,cutoff,{health['board']},set())['freshness'],'inactive')
+    # Explicitly refreshed evidence is an eligible input; it retains the same ID.
+    row[-1]='2026-12-22';manifest.write_text(json.dumps([row]))
+    aged.clear()
+    jobs,health=search_discoveries(now=cutoff,aged_urls=aged)
+    self.assertEqual(jobs[0]['id'],old['id'])
+    self.assertFalse(aged)
 if __name__=='__main__':unittest.main()

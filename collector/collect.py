@@ -254,11 +254,11 @@ def deduplicate_active_urls(found):
    keep['source_urls']=sorted(job_urls(keep)|job_urls(j))
    j['active']=False;j['duplicate_of']=keep['id']
  return found
-def search_discoveries(old=None):
+def search_discoveries(old=None,now=None,aged_urls=None):
  old=old or {}
  path=ROOT/'collector/search_discoveries.json'
  jobs=[]
- today=datetime.now(timezone.utc).date()
+ today=(now or datetime.now(timezone.utc)).date()
  if not path.exists():return jobs,dict(company='Web search',board='web:manual',status='ok',matches=0)
  for title,company,loc,url,deadline,*override in json.loads(path.read_text()):
   if deadline and today>datetime.fromisoformat(deadline).date():continue
@@ -268,10 +268,12 @@ def search_discoveries(old=None):
   discovered=override[1] if len(override)>1 and override[1] else old.get(key,{}).get('first_seen','2026-12-07')
   try: discovered_date=datetime.fromisoformat(discovered).date()
   except (ValueError,TypeError):continue
-  if today>discovered_date+timedelta(days=14):continue
   host=urllib.parse.urlparse(url).hostname or 'unknown'
   provider='LinkedIn' if host.endswith('linkedin.com') else 'Indeed' if host.endswith('indeed.com') else 'Job Bank' if host.endswith('jobbank.gc.ca') else 'Jobillico' if host.endswith('jobillico.com') else 'Eluta' if host.endswith('eluta.ca') else 'Glassdoor' if host.endswith('glassdoor.ca') or host.endswith('glassdoor.com') else 'Monster' if host in ('monster.ca','monster.com') or host.endswith(('.monster.ca','.monster.com')) else 'ZipRecruiter' if host in ('ziprecruiter.com','ziprecruiter.ca') or host.endswith(('.ziprecruiter.com','.ziprecruiter.ca')) else 'Talent.com' if host=='talent.com' or host.endswith('.talent.com') else 'Wellfound' if host=='wellfound.com' or host.endswith('.wellfound.com') else 'Workopolis' if host=='workopolis.com' or host.endswith('.workopolis.com') else host
   if not url.startswith('https://') or not canadian(loc):continue
+  if today>discovered_date+timedelta(days=14):
+   if aged_urls is not None:aged_urls.add(canonical_posting_url(url))
+   continue
   jobs.append(dict(id=key,title=title,role=r,company=company,location=loc,url=url,source=provider,board='web:manual',posted_at=None,skills=[],gta=bool(re.search(GTA,loc,re.I)),ontario=bool(re.search(ONTARIO,loc,re.I)),remote='remote' in loc.lower(),deadline=deadline,verification='Indexed web discovery; confirm open on source',discovered_at=discovered_date.isoformat()))
  return jobs,dict(company='Web search discoveries',board='web:manual',status='ok',matches=len(jobs))
 def parse_time(value):
@@ -285,6 +287,25 @@ def expired(job,now):
  if not value:return False
  try:return datetime.fromisoformat(str(value).replace('Z','+00:00')).date()<now.date()
  except ValueError:return False
+def retain_unobserved(job,now,good,aged_urls):
+ # An aged indexed discovery is not evidence of employer closure. Keep its original
+ # tracking ID and dates; only an eligible new observation can reactivate it.
+ j=dict(job)
+ if j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:','himalayas:')):
+  if datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=3):j['active']=False
+ elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
+ deadline_passed=expired(j,now)
+ if deadline_passed:j['active']=False
+ if j.get('active'):
+  j['freshness']='cached_unconfirmed'
+  j['verification']='Not observed in latest collection; confirm availability on source'
+ elif (not deadline_passed and not j.get('duplicate_of') and j.get('board')=='web:manual'
+       and any(canonical_posting_url(url) in aged_urls for url in job_urls(j))):
+  j['freshness']='needs_verification'
+  j['verification']='Discovery evidence is older than 14 days; availability has not been verified'
+ else:
+  j['freshness']='inactive'
+ return j
 def validate_snapshot(snapshot):
  now=parse_time(snapshot['updated_at'])
  if not now:raise ValueError('Missing collection timestamp')
@@ -323,7 +344,8 @@ def main():
    return [dict(j) for j in jobs],dict(health)
   return board(src)
  results=list(direct_results)
- results.append(search_discoveries(old))
+ aged_urls=set()
+ results.append(search_discoveries(old,now,aged_urls))
  try:
   from employer_scan import scan
   results.extend(scan(employer_board,role,canadian,clean,GTA,ONTARIO,SKILLS,real_vacancy))
@@ -363,15 +385,7 @@ def main():
  for k,j in old.items():
   first=parse_time(j.get('first_seen'))
   if k not in found and first and first>now-timedelta(days=400):
-   if j.get('board','').startswith(('jobicy:','remoteok:','arbeitnow:','himalayas:')):
-    if datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=3):j['active']=False
-   elif j.get('board') in good or datetime.fromisoformat(j.get('last_seen',j['first_seen']))<now-timedelta(days=7):j['active']=False
-   if expired(j,now):j['active']=False
-   if j.get('active'):
-    j['freshness']='cached_unconfirmed'
-    j['verification']='Not observed in latest collection; confirm availability on source'
-   else:j['freshness']='inactive'
-   found[k]=j
+   found[k]=retain_unobserved(j,now,good,aged_urls)
  deduplicate_active_urls(found)
  enrich_jobs(found.values())
  OUT.parent.mkdir(parents=True,exist_ok=True)
